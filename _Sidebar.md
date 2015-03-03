@@ -1,4 +1,4 @@
 # Table of Contents
 
-[[Intro|Home]]
-[[Features & Goals|Features]]
+* [[Intro|Home]]
+* [[Features & Goals|Features]]
