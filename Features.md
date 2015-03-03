@@ -1,5 +1,5 @@
 # Goals of Kripton
-Kripton is build to:
+Kripton was build to:
 * Have a simple method to convert Java POJO in XML and JSON format and viceversa.
 * Build smallest footprint binder library for Android and generic Java environment.
 * Have a library without dependencies except platform default libraries (android and jdk libs).
