@@ -2,7 +2,7 @@
 Kripton is build to:
 * Have a simple method to convert Java POJO in XML and JSON format and viceversa.
 * Build smallest footprint binder library for Android and generic Java environment.
-* Have a library without outer dependency except platform default libraries (android and jdk libs).
+* Have a library without dependencies except platform default libraries (android and jdk libs).
 * Have a simple methods to define binding rules
 * Have good performances
 
