@@ -9,5 +9,5 @@ Kripton is build to:
 # Supported platform
 There are two platform: the android environment and generic Java environment.
 
-## Why different version of library for android and generic java platform?
+### Why different version of library for android and generic java platform?
 The main differences between them, from Kripton's point of view are the libraries included in the default platform libraries. Android already include a json library and xml parser library. Java JDK does not include a json library and have different xml parser libraries.
