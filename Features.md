@@ -1,9 +1,12 @@
+Kripton is small footprint library with the aim to provide a simple method to persist java classes in xml and json format.
+
+In this wiki you will find necessary inforamtion to understand how use Kripton.
+
 # Goals of Kripton
 Kripton was build to:
-* Have a simple method to convert Java POJO in XML and JSON format and viceversa.
+* Have a simple method to convert Java POJO in XML and JSON format and viceversa with shared rules based on java annotations.
 * Build smallest footprint binder library for Android and generic Java environment.
 * Have a library without dependencies except platform default libraries (android and jdk libs).
-* Have a simple methods to define binding rules
 * Have good performances
 
 # Supported platforms
