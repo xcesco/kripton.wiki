@@ -1,3 +1,3 @@
 # Table of Contents
 
-* [[Welcome|Welcome]]
+* [[Home|Home]]
