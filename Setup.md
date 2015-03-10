@@ -9,6 +9,7 @@ For generic java project, just include in project dependency:
     <artifactId>kripton</artifactId>
     <version>1.0.0</version>   
 </dependency>
+```
 
 For android project, include in project dependency:
 
@@ -19,5 +20,5 @@ For android project, include in project dependency:
     <version>1.0.0</version>
     <type>aar</type>
 </dependency>
-
+```
 You need to config [Android Maven Plugin](http://simpligility.github.io/android-maven-plugin/index.html) too.
