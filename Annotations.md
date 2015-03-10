@@ -1,8 +1,8 @@
-Binding rules are defined throws java annotations. Those annotations are used either for JSON either for XML rapresentation. Some attributes of annotation are useless for XML rapresentation and others are useless for JSON. We see them soon. 
+The binding rules are defined through java annotations. Those annotations are used either for JSON than for XML rapresentation. Some attributes of the annotations are useless for XML rapresentation and others are useless for JSON. We see them next.
 
-At class declaration level it's possible to use the following annotation:
+At class declaration's level it's possible to use the following annotation:
 
- - **BindDefault**: indicates every field of the class (and its parent classes) are mapped in JSON/XML element. If you use this annotation, it is not necessary to use other annotations on fields.
+ - **BindDefault**: indicates that every field of the class (and its parent classes) are mapped in JSON/XML element. If you use this annotation, it is not necessary to use other annotations on fields.
  - **BindRoot**: indicates a root XML/JSON element.
 
 At field level you can use the following annotations:
