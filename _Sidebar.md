@@ -2,3 +2,4 @@
 
 * [[Home|Home]]
 * [[Annotations|Annotations]]
+* [[Setup|Setup]]
