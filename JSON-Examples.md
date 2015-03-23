@@ -22,3 +22,27 @@ An example of JSON output is
     ]
 }
 ```
+
+### Explicit bind
+For java class
+```java
+public class Employee {
+
+	@Bind
+	public Date birthday;
+	
+	@Bind
+	public String name;
+
+	@Bind
+	public String surname;
+}
+```
+An example of JSON output is
+```json
+{
+    "birthday": "1965-07-11T23:39:59.856Z",
+    "name": "Tonj",
+    "surname": "Manero"
+}
+```
