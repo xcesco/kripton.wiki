@@ -46,8 +46,10 @@ dependencies {
 ### Android Library ###
 To use kripton library like an android library project in Eclipse (or AndroidStudio), just download source code from [KriptonAndroidLibrary on github](https://github.com/xcesco/kripton/tree/master/KriptonAndroidLibrary).
 
+Source code already contains configuration for eclipse. After download it, just link project to android project as usually.
 
-### Android Library ###
+
+### Maven ###
 To use **android project** with maven, include in project dependency:
 
 ``` xml
