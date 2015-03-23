@@ -1,0 +1,1 @@
+It's time for some examples of JSON and XML binding. When you create binder you can specify if binders have pretty print or simply write out text without formatting before.
