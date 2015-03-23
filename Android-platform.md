@@ -44,4 +44,18 @@ dependencies {
 ```
 
 ### Android Library ###
-To use kripton library like an android library project in Eclipse (or AndroidStudio), just download source code from [KriptonAndroidLibrary on github](https://github.com/xcesco/kripton/tree/master/KriptonAndroidLibrary)
+To use kripton library like an android library project in Eclipse (or AndroidStudio), just download source code from [KriptonAndroidLibrary on github](https://github.com/xcesco/kripton/tree/master/KriptonAndroidLibrary).
+
+
+### Android Library ###
+To use **android project** with maven, include in project dependency:
+
+``` xml
+<dependency>
+    <groupId>com.abubusoft</groupId>
+    <artifactId>kripton-android-library</artifactId>
+    <version>1.0.0</version>
+    <type>aar</type>
+</dependency>
+```
+You need to config [Android Maven Plugin](http://simpligility.github.io/android-maven-plugin/index.html) to support aar format too.
