@@ -4,6 +4,7 @@ There are two artifact you can use: one is for android platform and one for gene
 ### Prerequisite ###
 Kripton is build over JDK 1.7.
 
+
 ## Android Library ##
 In this section we will see how to use **kripton-android-library** in android projects. The gradle configuration is tested over **Android Studio 1.0**. The "android library mode" is tested in **Eclipse IDE**.
 
@@ -11,7 +12,7 @@ In this section we will see how to use **kripton-android-library** in android pr
 In this configuration included necessary configuration to include source code too. First step is to include in file
 **build.gradle** of project the plugin and its repository to read source:
 
-```json
+```gradle
 buildscript {
     repositories {
 		...
@@ -31,7 +32,7 @@ buildscript {
 ```
 The second step is include in gradle configuration file of the module with kripton dependency:
 
-```json
+```gradle
 ...
 android {
     ...
