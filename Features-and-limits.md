@@ -14,7 +14,7 @@ Supported file formats are:
  - xml binding (since 1.0.0)
  - json binding (since 1.0.0)
 
-## Platforms ## 
+## Platforms ##
 Supported platforms:
  - Android 4.x (since 1.0.0)
  - Generic java platform (since 1.0.0)
