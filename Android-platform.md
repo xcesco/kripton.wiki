@@ -7,17 +7,12 @@ In this configuration included necessary configuration to include source code to
 ```gradle
 buildscript {
     repositories {
-		...
         maven {
             url 'https://raw.github.com/xujiaao/mvn-repository/master/releases'
         }
-        ...
-
     }
     dependencies {
-        ...
         classpath 'com.github.xujiaao:aarLinkSources:1.0.0'
-        ...
     }
 }
 ...
@@ -25,21 +20,12 @@ buildscript {
 The second step is include in gradle configuration file of the module with kripton dependency:
 
 ```gradle
-...
-android {
-    ...
-        }
-    ...
-}
-...
 
 apply plugin: 'aar-link-sources'
 
 dependencies {
-	...
     compile 'com.abubusoft:kripton-android-library:1.0.0@aar'
     aarLinkSources 'com.abubusoft:kripton-android-library:1.0.0:sources@jar'
-    ...
 }
 ```
 
