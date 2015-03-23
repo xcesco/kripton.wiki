@@ -1,0 +1,48 @@
+## Android Library ##
+In this section we will see how to use **kripton-android-library** in android projects. The gradle configuration is tested over **Android Studio 1.0**. The "android library mode" is tested in **Eclipse IDE**.
+
+### Gradle ###
+In this configuration included necessary configuration to include source code too. First step is to include in file
+**build.gradle** of project the plugin and its repository to read source:
+
+```gradle
+buildscript {
+    repositories {
+		...
+        maven {
+            url 'https://raw.github.com/xujiaao/mvn-repository/master/releases'
+        }
+        ...
+
+    }
+    dependencies {
+        ...
+        classpath 'com.github.xujiaao:aarLinkSources:1.0.0'
+        ...
+    }
+}
+...
+```
+The second step is include in gradle configuration file of the module with kripton dependency:
+
+```gradle
+...
+android {
+    ...
+        }
+    ...
+}
+...
+
+apply plugin: 'aar-link-sources'
+
+dependencies {
+	...
+    compile 'com.abubusoft:kripton-android-library:1.0.0@aar'
+    aarLinkSources 'com.abubusoft:kripton-android-library:1.0.0:sources@jar'
+    ...
+}
+```
+
+### Android Library ###
+To use kripton library like an android library project in Eclipse (or AndroidStudio), just download source code from [KriptonAndroidLibrary on github](https://github.com/xcesco/kripton/tree/master/KriptonAndroidLibrary)
