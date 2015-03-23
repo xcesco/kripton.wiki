@@ -55,18 +55,6 @@ dependencies {
 To use kripton library like an android library project in Eclipse (or AndroidStudio), just download source code from [KriptonAndroidLibrary on github](https://github.com/xcesco/kripton/tree/master/KriptonAndroidLibrary)
 
 
-## Generic java platform ##
-For jar version of kripton i used **Eclipse IDE**. In different IDE, configuration done with maven is the same.
 
-### Maven ###
-In a maven context, you can include the following dependency to use the jar artifact.
-
-```xml
-<dependency>
-    <groupId>com.abubusoft</groupId>
-    <artifactId>kripton-android-library</artifactId>
-    <version>1.0.0</version>
-</dependency>
-```
 
 
