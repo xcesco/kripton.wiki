@@ -15,7 +15,6 @@ buildscript {
         classpath 'com.github.xujiaao:aarLinkSources:1.0.0'
     }
 }
-...
 ```
 The second step is include in gradle configuration file of the module with kripton dependency:
 
