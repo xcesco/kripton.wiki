@@ -2,4 +2,4 @@
 
 * [[Home|Home]]
 * [[Annotations|Annotations]]
-* [[Setup|Setup]]
+* [[Usage|Usage]]
