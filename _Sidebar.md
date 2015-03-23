@@ -3,4 +3,4 @@
 * [[Home|Home]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
- * [[AndroidPlatform|AndroidPlatform]]
+ * [[Android Platform|Android-Platform]]
