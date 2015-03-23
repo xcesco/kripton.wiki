@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Home|Home]]
-* [[Features|Features]]
+* [[Features and limits|Features and limits]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
