@@ -35,7 +35,7 @@ Source code already contains configuration for eclipse. After download it, just 
 
 
 ### Maven ###
-To use **android project** with maven, include in project dependency:
+To use android version of kripton with maven, include in project dependency:
 
 ``` xml
 <dependency>
