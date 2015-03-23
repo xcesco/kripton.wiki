@@ -1,4 +1,3 @@
-## Android Library ##
 In this section we will see how to use **kripton-android-library** in android projects. The gradle configuration is tested over **Android Studio 1.0**. The "android library mode" is tested in **Eclipse IDE**.
 
 ### Gradle ###
