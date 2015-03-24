@@ -46,3 +46,13 @@ To use android version of kripton with maven, include in project dependency:
 </dependency>
 ```
 You need to config [Android Maven Plugin](http://simpligility.github.io/android-maven-plugin/index.html) to support aar format too.
+
+### Proguard
+To obfuscate your code with Kripton, you have to add the following code in proguard configuration:
+```
+-keepnames @com.abubusoft.kripton.annotation.BindType class *
+-keepnames @com.abubusoft.kripton.annotation.BindTypeXml class *
+-keepnames @com.abubusoft.kripton.annotation.BindAllFields class *
+-keepclassmembernames class * { @com.abubusoft.kripton.annotation.Bind *; }
+-keepclassmembernames class * { @com.abubusoft.kripton.annotation.BindXml *; }
+```
