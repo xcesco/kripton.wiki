@@ -1,8 +1,6 @@
-Usually, when you write a program, you have to define a data model. In java world, you define it tipically with java classes. This kind of rapresentation, most of time, have to be saved in a file with standard format, or in a local database or remotely.
+**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours.
 
-**Kripton** is a java library with the aim to provide a simple and uniform method to persist java classes in different ways.
-
-In this wiki you will find necessary inforamtion to understand how to use Kripton.
+In this wiki you will find necessary information to understand how to use Kripton.
 
 # Goals of Kripton
 Kripton was build to:
