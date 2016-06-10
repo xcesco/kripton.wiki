@@ -1,4 +1,4 @@
-**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. 
+**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. The configuration of persistence tasks is done by annotation.
 
 In this wiki you will find necessary information to understand how to use Kripton.
 
