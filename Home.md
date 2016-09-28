@@ -1,4 +1,17 @@
-**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. The configuration of persistence tasks is done by annotation.
+During development of an Android App, the developer has to persist some java class in different ways.
+
+**Kripton** is a java library that was build with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. 
+
+![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
+
+This flavours are:
+
+* xml format
+* json format
+* Shared preference
+* SQLite database
+
+To avoid boilerplate-code, i decide to use the power of annotatio processor.
 
 In this wiki you will find necessary information to understand how to use Kripton.
 
