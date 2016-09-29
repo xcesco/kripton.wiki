@@ -1,5 +1,5 @@
 
-# Persistence with SQLite
+# Persist with SQLite
 There are many ORM or ORM-light libraries. But i need a *really* simple method to work with SQLite. So if we define the follow interfaces:
 
 ```java
