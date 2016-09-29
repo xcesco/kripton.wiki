@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [[Home|Home]]
+* [[Simple examples|Simple examples]]
 * [[Features and limits|Features-and-limits]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
