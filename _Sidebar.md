@@ -6,7 +6,7 @@
  * [[Persist in JSON format|Persist in JSON format]]
  * [[Persist with SQLite|Persist with SQLite]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
- * [[Persist example with SharedPreference|Persist example with SharedPreference]]
+ * [[Persist with SharedPreference|Persist with SharedPreference]]
 * [[Features and limits|Features-and-limits]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
