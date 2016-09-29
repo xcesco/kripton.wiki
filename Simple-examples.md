@@ -10,29 +10,6 @@ public class User  {
     public String username;
 }
 ```
-## XML and JSON format
-The annotation @BindType allow to persist the class User in the follow xml format
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<user>
-    <email>dummy@test.org</email>
-    <name>Tonj</name>
-    <surname>Manero</surname>
-    <username>1234</username>
-</user>
-```
-
-And in the follow json format
-
-```json
-{
-    "email": "dummy@test.org",
-    "name": "Tonj",
-    "surname": "Manero",
-    "username": "1234
-}
-```
 
 # Persistence with SQLite
 There are many ORM or ORM-light libraries. But i need a *really* simple method to work with SQLite. So if you define the follow interfaces:
