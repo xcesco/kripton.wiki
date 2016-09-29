@@ -1,6 +1,6 @@
 
 # Persistence with SQLite
-There are many ORM or ORM-light libraries. But i need a *really* simple method to work with SQLite. So if you define the follow interfaces:
+There are many ORM or ORM-light libraries. But i need a *really* simple method to work with SQLite. So if we define the follow interfaces:
 
 ```java
 @BindDao(User.class)
