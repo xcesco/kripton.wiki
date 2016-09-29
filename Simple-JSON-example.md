@@ -1,4 +1,4 @@
-## Simple JSON example
+## JSON format
 The User class can be transalte in the follow json format
 
 ```json
