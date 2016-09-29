@@ -9,7 +9,7 @@ public class User  {
     public String username;
 }
 ```
-## Xml and Json format
+## XML and JSON format
 The annotation @BindType allow to persist the class User in the follow xml format
 
 ```xml
