@@ -26,9 +26,9 @@ And in the follow json format
 
 ```json
 {
-    email: "dummy@test.org",
-    name: "Tonj",
-    surname: "Manero",
-    username: "1234
+    "email": "dummy@test.org",
+    "name": "Tonj",
+    "surname": "Manero",
+    "username": "1234
 }
 ```
