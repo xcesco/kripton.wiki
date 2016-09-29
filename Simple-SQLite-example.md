@@ -23,7 +23,7 @@ public interface DummyDataSource {
 }
 ```
 
-The Kripton Annotation Processor will generate for you necessary code to create a SQLite database and all the necessary code to store and retrieve User entity from/to database.
+The Kripton Annotation Processor will generate for us necessary code to create a SQLite database and all the necessary code to store and retrieve User entity from/to database.
 
 ```java
 public class BindDummyDataSource extends AbstractDataSource implements BindDummyDaoFactory {
