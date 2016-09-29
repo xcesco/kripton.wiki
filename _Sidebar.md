@@ -2,11 +2,12 @@
 
 * [[Home|Home]]
 * [[Simple examples|Simple examples]]
+ * [[Simple XML example|Simple XML example]]
+ * [[Simple JSON examples|Simple JSON example]]
 * [[Features and limits|Features-and-limits]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
  * [[Java Platform|Java-Platform]]
 * [[Examples|Examples]]
- * [[JSON Examples|JSON-Examples]]
- * [[XML Examples|XML-Examples]]
+
