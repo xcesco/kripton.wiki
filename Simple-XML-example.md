@@ -1,5 +1,5 @@
 
-## XML and JSON format
+## XML format
 The annotation @BindType allow to persist the class User in the follow xml format
 
 ```xml
@@ -10,15 +10,4 @@ The annotation @BindType allow to persist the class User in the follow xml forma
     <surname>Manero</surname>
     <username>1234</username>
 </user>
-```
-
-And in the follow json format
-
-```json
-{
-    "email": "dummy@test.org",
-    "name": "Tonj",
-    "surname": "Manero",
-    "username": "1234
-}
 ```
