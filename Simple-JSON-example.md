@@ -1,5 +1,5 @@
 ## JSON format
-The User class can be transalte in the follow json format
+The annotation `@BindType` allow to persist the class `User `in the follow json format
 
 ```json
 {
