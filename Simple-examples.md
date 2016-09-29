@@ -247,4 +247,4 @@ public class BindDaoUser extends DaoBase implements DaoUser {
     bean.id=result;
   }
 }
-```java
+```
