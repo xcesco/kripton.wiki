@@ -25,10 +25,10 @@ The annotation @BindType allow to persist the class User in the follow xml forma
 And in the follow json format
 
 ```json
-user>
-    <email>dummy@test.org</email>
-    <name>Tonj</name>
-    <surname>Manero</surname>
-    <username>1234</username>
-</user>
+{
+    email: "dummy@test.org",
+    name: "Tonj",
+    surname: "Manero",
+    username: "1234
+}
 ```
