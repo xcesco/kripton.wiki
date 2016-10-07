@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Home|Home]]
-* [[Examples|Examples]]
+* [[Examples|Examples0]]
  * [[Persist in XML format|Persist in XML format]]
  * [[Persist in JSON format|Persist in JSON format]]
  * [[Persist with SQLite|Persist with SQLite]]
