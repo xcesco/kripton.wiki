@@ -61,7 +61,7 @@ Or, if you need to work with transaction:
 
 ```java
 final User user=new User();
-		
+...
 BindSecurityDataSource dataSource=BindSecurityDataSource.instance();		
 dataSource.execute(new Transaction() {			
   @Override
