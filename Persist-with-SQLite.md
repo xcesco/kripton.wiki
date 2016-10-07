@@ -48,7 +48,7 @@ public interface DaoUser {
 }
 ```
 
-The Kripton Annotation Processor will generate for us classes `BindDaoUsercode` and `BindSecurityDataSource` to work with SQLite database. In this way, after run annotation processor to generate classes associated to data source and dao, to work with database we will use this code:
+The Kripton Annotation Processor will generate for us `BindDaoUsercode` and `BindSecurityDataSource` to work with SQLite database. In this way, after run annotation processor to generate classes associated to data source and dao, to work with database we will use this code:
 
 ```java
 final User user=new User();
