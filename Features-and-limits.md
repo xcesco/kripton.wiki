@@ -1,4 +1,7 @@
+Obviously Kripton library has different features and many limitations. In next releases, i will try to reduce limits, but some of them will be never removed.
+
 ##Features##
+Kritpon is composed by a runtime-library and a java annotation processor. Some persistences methods are supported with annotation processor. Other methods is implemented only in the runtime library.
 
 # Supported field types ##
  - All primitive types (bool, int, long, float, etc..)
@@ -9,10 +12,13 @@
  - Array collections
  - POJO bean type.
 
-## Supported file formats ##
-Supported file formats are:
- - xml binding (since 1.0.0)
- - json binding (since 1.0.0)
+## Supported persistence methods ##
+Supported persistence methods are:
+ - xml (since 1.0.0)
+ - json (since 1.0.0)
+ - SQLite (since 1.2.0). Implemented with annotation processor in the compile time
+ - Shared preferences (since 1.2.0). Implemented with annotation processor in the compile time.
+  
 
 ## Platforms ##
 Supported platforms:
@@ -21,7 +27,7 @@ Supported platforms:
 
 
 ###Limits###
-Kripton is a small and simple library. It has some limitations:
+Kripton is a small and simple library. Some its limitations:
 
- - No cyclic support: in 1.0.0 it's not possible bind object with cyclic references.
+ - No cyclic support: it's not possible bind object with cyclic references.
  - No complex generic type was tested: for simple and quite complex generic type there should be no problems.
