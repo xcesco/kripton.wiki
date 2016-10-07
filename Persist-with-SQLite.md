@@ -15,7 +15,7 @@ public class User  {
 }
 ```
 
-The SQLite data source definition is done a simple interface like:
+The SQLite data source definition is done with a simple interface:
 
 ```java
 @BindDataSource(fileName = "security.db" , value={DaoUser.class})
