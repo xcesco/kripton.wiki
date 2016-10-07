@@ -24,7 +24,7 @@ public class SecurityPreferences {
 }
 ```
 
-The Kripton Annotation Processor will generate for us `BindSecurityPreferences` to work with shared preferences. In this way, after run kripton annotation processor, to work with shared preferences we will write:
+The Kripton Annotation Processor will generate for us `BindSecurityPreferences` to work with shared preferences. In this way, after run the annotation processor, to work with shared preferences we will write:
 
 ```java
 final User bean=new User();
