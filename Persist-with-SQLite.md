@@ -1,4 +1,4 @@
-There are many ORM or ORM-light libraries. But i need a *really* simple method to work with SQLite. To work with SQLite means that you need to define the database and methods, grouped by DAO to work with bean types supported. 
+There are many ORM or ORM-light libraries. But i want a *really* simple method to work with SQLite. To work with SQLite means that you need to define the database and methods, grouped by DAO to work with bean types supported. 
 
 Kritpon uses an annotation processor to generate boilerplate code necessary to interact with SQLite database.
 
