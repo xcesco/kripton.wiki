@@ -47,3 +47,8 @@ dependencies {
 ```
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_03.png)
+
+## Check Gradle console when compile
+To verify that java annotation processor works correctly, just check gradle console: for each class generated, a note info will be displayed indicating its name, its package and which annotation generated it.
+
+![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_04.png)
