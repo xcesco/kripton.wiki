@@ -6,6 +6,18 @@ In this file you have to setup support for annotation processor, if you don't al
 classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
 ```
 
+And add maven repository support
+
+```
+allprojects {
+    repositories {
+        jcenter()
+        mavenLocal()
+        mavenCentral()
+    }
+}
+```
+
 ![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_01.png)
 
 ## Module's build gradle
