@@ -6,14 +6,14 @@ During development of an Android App, the developer has to persist some java cla
 
 Supported persistence format are:
 
-* xml format
-* json format
+* xml format (no annotation processor suppport for now)
+* json format (no annotation processor suppport for now)
 
 Moreover, there are other persistence mechanism supported:
 
-* Shared preference
-* SQLite database
-* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration
+* Shared preference (requires kripton annotation processor)
+* SQLite database (requires kripton annotation processor)
+* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration (no annotation processor support for now)
 
 To avoid boilerplate-code, Kripton use the power of annotation processor. With this power, is possible create code to persist a java class, simply with an annotation. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
