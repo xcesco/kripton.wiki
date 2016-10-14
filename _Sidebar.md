@@ -9,6 +9,8 @@
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Features and limits|Features-and-limits]]
 * [[Annotations|Annotations]]
+* [[IDE configuration|IDE configuration]]
+ * [[Android Studio configuration|Android Studio configuration]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
  * [[Java Platform|Java-Platform]]
