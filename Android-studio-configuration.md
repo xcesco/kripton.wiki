@@ -37,11 +37,11 @@ Then add annotation processor (1) and dependencies (2), and optionally retrofit 
 dependencies {
     ...
     // annotation processors
-    apt "com.abubusoft:kripton-processor:1.2.66-SNAPSHOT"
+    apt "com.abubusoft:kripton-processor:1.3.0"
     ...
     // dependencies
-    compile "com.abubusoft:kripton-android-library:1.2.66-SNAPSHOT"
-    compile "com.abubusoft:retrofit-converter-kripton:1.0.0-SNAPSHOT"
+    compile "com.abubusoft:kripton-android-library:1.3.0"
+    compile "com.abubusoft:retrofit-converter-kripton:1.3.0"
     ...
 }
 ```
