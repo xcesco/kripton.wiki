@@ -13,6 +13,7 @@
  * [[Persist with SharedPreference|Persist with SharedPreference]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Features|Features]]
+* [[Performance|Performance]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
