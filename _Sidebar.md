@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [[Home|Home]]
+* [[Introduction|Home]]
 * [[Examples|Examples0]]
  * [[Persist in XML format|Persist in XML format]]
  * [[Persist in JSON format|Persist in JSON format]]
