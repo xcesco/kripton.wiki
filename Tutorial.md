@@ -6,4 +6,5 @@ So let's start. We have the following domain model:
 
 ![system model](https://github.com/xcesco/wikis/blob/master/kripton/System.png)
 
-We don't need to 
+First of all, the
+
