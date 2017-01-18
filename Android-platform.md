@@ -1,16 +1,5 @@
 In this section we will see how to use **kripton-android-library** in android projects. The gradle configuration is tested over **Android Studio 1.0**. The "android library mode" is tested in **Eclipse IDE**.
 
-### Configure proguard
-To obfuscate your code with Kripton, you have to add the following code in proguard configuration:
-```
--keepnames @com.abubusoft.kripton.annotation.BindType class *
--keepnames @com.abubusoft.kripton.annotation.BindTypeXml class *
--keepnames @com.abubusoft.kripton.annotation.BindAllFields class *
--keepclassmembernames class * { @com.abubusoft.kripton.annotation.Bind *; }
--keepclassmembernames class * { @com.abubusoft.kripton.annotation.BindXml *; }
-```
-
-
 ### Gradle ###
 In this configuration included necessary configuration to include source code too. First step is to include in file
 **build.gradle** of project the plugin and its repository to read source:
