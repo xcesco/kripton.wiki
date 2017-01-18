@@ -6,5 +6,178 @@ So let's start. We have the following domain model:
 
 ![system model](https://github.com/xcesco/wikis/blob/master/kripton/System.png)
 
-First of all, the
+First of all, define class model:
 
+```java
+@BindType
+public class Address {
+    public String street;
+    public String suite;
+    public String city;
+    public String zipcode;
+    public Geo geo;
+}
+```
+
+```java
+@BindType
+public class Comment {
+    public long postId;
+    public long id;
+    public String name;
+    public String email;
+    public String body;
+}
+```
+
+```java
+@BindType
+public class Company {
+    public String name;
+    public String catchPhrase;
+    public String bs;
+}
+```
+
+```java
+@BindType
+public class Geo {
+    public String lat;
+    public String lng;
+}
+```
+
+```java
+@BindType
+public class Post {
+    public long userId;
+    public long id;
+    public String title;
+    public String body;
+}
+```
+
+```java
+@BindType
+public class Todo {
+    public long id;
+    public long userId;
+    public String title;
+    public boolean completed;
+}
+```
+
+```java
+@BindType
+public class User {
+    public long id;
+    public String name;
+    public String username;
+    public String email;
+    public Address address;
+    public String phone;
+    public String website;
+    public Company company;
+}
+```
+
+You will find Retrofit configuration and full code of this example in [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart), so the next step is define SQLite persistence interface. To bind model class to SQLite, just write interfaces for SQLite datasource and for entity DAOs:
+
+```java
+@BindDataSource(dao={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db", cursor = false)
+public interface QuickStartDataSource {
+}
+```
+
+```java
+@BindDao(Album.class)
+public interface AlbumDao {
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(Album bean);
+
+    @BindSqlSelect(where="userId = ${value}")
+    List<Album> selectByUserId(@BindSqlParam("value") long userId);
+
+    @BindSqlSelect(where="id = ${value}")
+    Album selectOneByUserId(@BindSqlParam("value") long userId);
+
+}
+```
+
+```java
+@BindDao(Comment.class)
+public interface CommentDao {
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(Comment bean);
+
+    @BindSqlSelect(where="postId = ${value}")
+    List<Comment> selectByPostId(@BindSqlParam("value") long postId);
+
+    @BindSqlSelect(where="id = ${value}")
+    Comment selectOneByPostId(@BindSqlParam("value") long postId);
+
+}
+```
+
+```java
+@BindDao(Photo.class)
+public interface PhotoDao {
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(Photo bean);
+
+    @BindSqlSelect(where="albumId = ${value}")
+    List<Photo> selectByUserId(@BindSqlParam("value") long albumId);
+
+    @BindSqlSelect(where="id = ${value}")
+    Photo selectOneByUserId(@BindSqlParam("value") long albumId);
+
+}
+```
+
+```java
+@BindDao(Post.class)
+public interface PostDao {
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(Post bean);
+
+    @BindSqlSelect(where="userId = ${value}")
+    List<Post> selectByUserId(@BindSqlParam("value") long userId);
+
+    @BindSqlSelect(where="id = ${value}")
+    Post selectOneByUserId(@BindSqlParam("value") long userId);
+
+}
+```
+
+```java
+@BindDao(Todo.class)
+public interface TodoDao {
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(Todo bean);
+
+    @BindSqlSelect(where="userId = ${value}")
+    List<Todo> selectByUserId(@BindSqlParam("value") long userId);
+
+    @BindSqlSelect(where="id = ${value}")
+    Todo selectOneByUserId(@BindSqlParam("value") long userId);
+
+}
+```
+
+```java
+@BindDao(User.class)
+public interface UserDao {
+
+    @BindSqlInsert(includePrimaryKey = true)
+    void insert(User bean);
+
+    @BindSqlSelect(orderBy = "username asc")
+    List<User> selectAll();
+
+    @BindSqlSelect(where="id = ${value}")
+    User selectById(@BindSqlParam("value") long id);
+
+}
+```
+
+That's it. After compile project and the execution of Annotation Processor it ca
