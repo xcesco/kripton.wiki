@@ -6,11 +6,11 @@ During development of an Android App, the developer has to persist some java cla
 
 Supported persistence format are:
 
-* json
-* xml
+* JSON
+* XML
 * (java) properties
-* cbor
-* yaml
+* CBOR
+* YAML
 
 For Android platform, there are other persistence mechanism supported:
 
