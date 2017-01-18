@@ -7,7 +7,7 @@
  * [[Persist with SQLite|Persist with SQLite]]
  * [[Persist with SharedPreference|Persist with SharedPreference]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
-* [[Features and limits|Features-and-limits]]
+* [[Features|Features]]
 * [[Annotations|Annotations]]
 * [[IDE configuration|IDE configuration]]
  * [[Android Studio|Android Studio configuration]]
