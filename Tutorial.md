@@ -6,7 +6,7 @@ So let's start. We have the following domain model:
 
 ![system model](https://github.com/xcesco/wikis/blob/master/kripton/System.png)
 
-First of all, define class model:
+First of all, we define class model:
 
 ### Address.java
 ```java
