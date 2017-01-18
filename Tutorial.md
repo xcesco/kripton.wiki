@@ -81,7 +81,7 @@ public class User {
 }
 ```
 
-Now define interface to consume REST service throught Retrofit:
+Now define interface to consume REST service with Retrofit:
 
 ```java
 public interface QuickStartService {
@@ -118,8 +118,10 @@ service = retrofit.create(QuickStartService.class);
 ```
 
 
-You will find Retrofit configuration and full code of this example in [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart), so the next step is define SQLite persistence interface. To bind model class to SQLite, just write interfaces for SQLite datasource and for entity DAOs:
+You will find Retrofit configuration and full code of this example in [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart), 
+Next step is define SQLite persistence interface. To bind model class to SQLite, just define interface for SQLite datasource:
 
+### QuickStartDataSource.java
 ```java
 @BindDataSource(dao={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, 
      AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db", cursor = false)
@@ -127,6 +129,9 @@ public interface QuickStartDataSource {
 }
 ```
 
+And the DAO's interface for the managed entities:
+
+### AlbumDao.java
 ```java
 @BindDao(Album.class)
 public interface AlbumDao {
@@ -142,6 +147,7 @@ public interface AlbumDao {
 }
 ```
 
+### CommentDao.java
 ```java
 @BindDao(Comment.class)
 public interface CommentDao {
@@ -157,6 +163,7 @@ public interface CommentDao {
 }
 ```
 
+### PhotoDao.java
 ```java
 @BindDao(Photo.class)
 public interface PhotoDao {
@@ -172,6 +179,7 @@ public interface PhotoDao {
 }
 ```
 
+### PostDao.java
 ```java
 @BindDao(Post.class)
 public interface PostDao {
@@ -187,6 +195,7 @@ public interface PostDao {
 }
 ```
 
+### TodoDao.java
 ```java
 @BindDao(Todo.class)
 public interface TodoDao {
@@ -202,6 +211,7 @@ public interface TodoDao {
 }
 ```
 
+### UserDao.java
 ```java
 @BindDao(User.class)
 public interface UserDao {
@@ -218,4 +228,46 @@ public interface UserDao {
 }
 ```
 
-That's it. After compile project and the execution of Annotation Processor it ca
+These interfaces allow to generate the following database schema:
+
+![database_schema](https://github.com/xcesco/wikis/blob/master/kripton/kripton.quickstart_schema.png)
+
+
+That's it. During compilation, Kripton will generate necessary code for:
+* management of JSON/XML persistence of bean marked with @BindType annotation 
+* management of SQLite database and associated DAO's
+* AsyncTask class to execute asycn operation with datasource
+
+Just for example, the following code retrieve user list from SQLite:
+
+```java
+// SQLite instance's name wil be 'Bind<Data_source_name>'
+BindQuickStartDataSource dataSource=BindQuickStartDataSource.instance();
+dataSource.openDatabase(); // open database
+UserDaoImpl dao=dataSource.getUserDao();
+List<User> userList=dao.selectAll(); // execute SELECT id, name, username, email, address, phone, website, company FROM user WHERE 1=1 ORDER BY username asc
+dataSource.close(); // close database
+```
+
+Moreover, all database operation is logged on logcat (you can disable it), so when application start, you will see in you log about DDL:
+
+```SQL
+CREATE TABLE user (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, username TEXT, email TEXT, address BLOB, phone TEXT, website TEXT, company BLOB);
+CREATE TABLE todo (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER, title TEXT, completed INTEGER, FOREIGN KEY(user_id) REFERENCES user(id));
+CREATE TABLE post (user_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, body TEXT, FOREIGN KEY(user_id) REFERENCES user(id));
+CREATE TABLE comment (post_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, email TEXT, body TEXT, FOREIGN KEY(post_id) REFERENCES post(id));
+CREATE TABLE album (user_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, FOREIGN KEY(user_id) REFERENCES user(id));
+CREATE TABLE photo (album_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, url TEXT, thumbnail_url TEXT, FOREIGN KEY(album_id) REFERENCES album(id));
+```
+
+And log about SQL execution:
+
+```SQL
+SELECT id, name, username, email, address, phone, website, company FROM user WHERE 1=1 ORDER BY username asc
+```
+
+or 
+
+```SQL
+INSERT INTO user (id, name, username, email, address, phone, website, company) VALUES ('1', 'Leanne Graham', 'Bret', 'Sincere@april.biz', '{"city":"Gwenborough","geo":{"lat":"-37.3159","lng":"81.1496"...', '1-770-736-8031 x56442', 'hildegard.org', '{"bs":"harness real-time e-markets","catchPhrase":"Multi-laye...')
+```
