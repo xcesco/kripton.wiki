@@ -1,4 +1,4 @@
-In this tutorial it will be show how easy is use Kripton Persistence Library to retrieve JSON data retrieved from REST service and manage it in a SQLite database. 
+In this tutorial it will be show how easy is use Kripton Persistence Library to retrieve JSON data retrieved from REST service and manage it in a SQLite database.  You can download the Android Studio full project from [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart).
 
 The REST service used in this tutorial is hosted by [jsonplaceholder](https://jsonplaceholder.typicode.com/).
 
@@ -117,8 +117,6 @@ Retrofit retrofit = new Retrofit.Builder()
 service = retrofit.create(QuickStartService.class);
 ```
 
-
-You will find Retrofit configuration and full code of this example in [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart), 
 Next step is define SQLite persistence interface. To bind model class to SQLite, just define interface for SQLite datasource:
 
 ### QuickStartDataSource.java
@@ -233,10 +231,10 @@ These interfaces allow to generate the following database schema:
 ![database_schema](https://github.com/xcesco/wikis/blob/master/kripton/kripton.quickstart_schema.png)
 
 
-That's it. During compilation, Kripton will generate necessary code for:
-* management of JSON/XML persistence of bean marked with @BindType annotation 
-* management of SQLite database and associated DAO's
-* AsyncTask class to execute asycn operation with datasource
+That's it. During compilation, Kripton will generate:
+* Necessary code for JSON/XML persistence management of bean marked with @BindType annotation 
+* Necessary code for SQLite management database, associated DAO's, specialized cursor for each DAO (optional)
+* AsyncTask class to execute asycn operation with datasource (optional)
 
 Just for example, the following code retrieve user list from SQLite:
 
