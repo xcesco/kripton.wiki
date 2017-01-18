@@ -9,9 +9,7 @@ classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
 ![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_01.png)
 
 ## Module's build gradle
-Your project have al least one module. In case you have more than one, just modify module with java classes with kripton annotations.
-
-First of all, add support for apt-plugin at the begin of the file
+In module gradle config file you have to add support for apt-plugin at the begin of the file
 
 ```
 apply plugin: 'com.neenbedankt.android-apt'
