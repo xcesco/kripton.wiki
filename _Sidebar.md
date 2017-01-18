@@ -11,6 +11,7 @@
 * [[Annotations|Annotations]]
 * [[Setup|IDE configuration]]
  * [[Android Studio|Android Studio configuration]]
+   * [[Proguard configuration|Proguard configuration]]
  * [[Maven|Maven configuration]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
