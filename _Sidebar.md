@@ -5,6 +5,7 @@
  * [[Android Studio|Android Studio configuration]]
  * [[Proguard|Proguard configuration]]
  * [[Maven|Maven configuration]]
+* [[Tutorial|Tutorial]]
 * [[Examples|Examples0]]
  * [[Persist in XML format|Persist in XML format]]
  * [[Persist in JSON format|Persist in JSON format]]
