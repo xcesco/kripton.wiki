@@ -1,6 +1,6 @@
 During development of an Android App, the developer has to persist some java class in different ways.
 
-**Kripton** is a java library that was build with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. 
+**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. 
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
 
@@ -12,7 +12,7 @@ Supported persistence format are:
 * cbor
 * yaml
 
-Moreover, there are other persistence mechanism supported:
+For Android platform, there are other persistence mechanism supported:
 
 * Shared preference
 * SQLite database
