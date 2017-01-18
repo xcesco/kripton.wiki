@@ -11,7 +11,7 @@
 * [[Annotations|Annotations]]
 * [[IDE configuration|IDE configuration]]
  * [[Android Studio|Android Studio configuration]]
- * [[Eclipse|Eclipse configuration]]
+ * [[Eclipse|Eclipse/Maven configuration]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
  * [[Java Platform|Java-Platform]]
