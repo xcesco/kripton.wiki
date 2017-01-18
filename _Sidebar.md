@@ -14,6 +14,7 @@
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Features|Features]]
 * [[Performance|Performance]]
+* [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
