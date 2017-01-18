@@ -1,0 +1,43 @@
+Kritpon was build with perfomance in mind. This is one of the reasons that prompted me to use Annotation Processor. As already state, Kripton use [Jackon](https://github.com/FasterXML/jackson) parser/serializer at low level to transform Java bean in persistence format like JSON, CBOR, YAML, PROPERTIES.
+
+The Xml parser/serializer was copied from [xmlpull.org](http://xmlpull.org/).
+
+At the moment, i test only JSON performance. To accoplish this, i extended benchmark application of [LoganSquare](https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
+
+You will find Kripton Benchmark Application here. You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github.com/bluelinelabs/LoganSquare/tree/development/BenchmarkDemo).
+
+**The results are fantastic!!!!**
+
+**Krypton wins in almost all tests (although in some cases it is very close to the second)!**
+
+# Nexus 10 - Android 5.1 (OS API Level 22)
+###Parse result
+![Nexus10_parse](https://github.com/xcesco/wikis/blob/master/kripton/Nexus10_parse_1.png)
+
+###Serialize result
+![Nexus10_serialize](https://github.com/xcesco/wikis/blob/master/kripton/Nexus10_serialize_1.png)
+
+# MiPad (inside is like Nexus 9) - Android 4.4 (OS API Level 19)
+###Parse result
+![MiPad_Parse](https://github.com/xcesco/wikis/blob/master/kripton/mipad_parse_1.png)
+
+###Serialize result
+![MiPad_Serialize](https://github.com/xcesco/wikis/blob/master/kripton/mipad_serialize_1.png)
+
+# Nexus 7 - Android 5.1 (OS API Level 22)
+###Parse result
+![Nexus7_parse](https://github.com/xcesco/wikis/blob/master/kripton/nexus7_parse_1.png)
+
+###Serialize result
+![Nexus7_serialize](https://github.com/xcesco/wikis/blob/master/kripton/nexus7_serialize_1.png)
+
+# Samsung S3 Mini - Android 4.1 (OS API Level 16)
+###Parse result
+![s3mini_parse_1](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_parse_1.png)
+![s3mini_parse_2](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_parse_2.png)
+
+###Serialize result
+![s3mini_serialize_1](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_serialize_1.png)
+![s3mini_serialize_2](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_serialize_2.png)
+
+
