@@ -16,7 +16,7 @@ For Android platform, there are other persistence mechanism supported:
 * SQLite database
 * REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration, managed at runtime
 
-Kripton use the power of annotation processor. With this tool, is possible to create java classes persistence code simply with an annotation. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
+Kripton use the power of annotation processors. With this tool, is possible to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
 # Supported platforms
 There are two platform: the android environment and generic Java environment. For each platform there is a version of library. Android platform already include a json library and xml parser library. Java JDK does not include a json library and have different xml parser libraries.
