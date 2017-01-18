@@ -1,6 +1,4 @@
-During development of an Android App, the developer has to persist some java class in different ways.
-
-**Kripton** is a java library with the aim to provide a simple and uniform way to manage persistence of Java classes in different flavours. 
+**Krypton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
 
