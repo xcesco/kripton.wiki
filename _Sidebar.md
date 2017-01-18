@@ -1,6 +1,10 @@
 # Table of Contents
 
 * [[Introduction|Home]]
+* [[Quickstart|IDE configuration]]
+ * [[Android Studio|Android Studio configuration]]
+ * [[Proguard|Proguard configuration]]
+ * [[Maven|Maven configuration]]
 * [[Examples|Examples0]]
  * [[Persist in XML format|Persist in XML format]]
  * [[Persist in JSON format|Persist in JSON format]]
@@ -9,10 +13,6 @@
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Features|Features]]
 * [[Annotations|Annotations]]
-* [[Setup|IDE configuration]]
- * [[Android Studio|Android Studio configuration]]
-   * [[Proguard configuration|Proguard configuration]]
- * [[Maven|Maven configuration]]
 * [[Usage|Usage]]
  * [[Android Platform|Android-Platform]]
  * [[Java Platform|Java-Platform]]
