@@ -1,7 +1,7 @@
 Obviously Kripton library has different features and many limitations. In next releases, i will try to reduce limits, but some of them will be never removed.
 
 ##Features##
-Kritpon is composed by two runtime-libraries and a java annotation processor. Annotation processor generates code which is based on runtime library: `kripton-android-library` and `kripton-library`.
+Kritpon is composed by two runtime-libraries and a java annotation processor. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
 
 # Supported field types ##
  - All primitive types (bool, int, long, float, etc..)
