@@ -8,6 +8,7 @@ So let's start. We have the following domain model:
 
 First of all, define class model:
 
+### Address.java
 ```java
 @BindType
 public class Address {
@@ -19,6 +20,7 @@ public class Address {
 }
 ```
 
+### Comment.java
 ```java
 @BindType
 public class Comment {
@@ -30,6 +32,7 @@ public class Comment {
 }
 ```
 
+### Comment.java
 ```java
 @BindType
 public class Company {
@@ -39,6 +42,7 @@ public class Company {
 }
 ```
 
+### Geo.java
 ```java
 @BindType
 public class Geo {
@@ -47,6 +51,7 @@ public class Geo {
 }
 ```
 
+### Post.java
 ```java
 @BindType
 public class Post {
@@ -57,6 +62,7 @@ public class Post {
 }
 ```
 
+### Todo.java
 ```java
 @BindType
 public class Todo {
@@ -67,6 +73,7 @@ public class Todo {
 }
 ```
 
+### User.java
 ```java
 @BindType
 public class User {
@@ -83,6 +90,7 @@ public class User {
 
 Now define interface to consume REST service with Retrofit:
 
+### QuickStartService.java
 ```java
 public interface QuickStartService {
 	
@@ -233,7 +241,7 @@ These interfaces allow to generate the following database schema:
 
 That's it. During compilation, Kripton will generate:
 * Necessary code for JSON/XML persistence management of bean marked with @BindType annotation 
-* Necessary code for SQLite management database, associated DAO's, specialized cursor for each DAO (optional)
+* Necessary code for SQLite database management, associated DAO's, transaction management and specialized cursor for each DAO (optional)
 * AsyncTask class to execute asycn operation with datasource (optional)
 
 Just for example, the following code retrieve user list from SQLite:
@@ -247,15 +255,60 @@ List<User> userList=dao.selectAll(); // execute SELECT id, name, username, email
 dataSource.close(); // close database
 ```
 
-Moreover, all database operation is logged on logcat (you can disable it), so when application start, you will see in you log about DDL:
+Moreover, all database operation is logged on logcat (you can disable it), so when application start, you will see in you log about DDL (text is indented for readability):
 
 ```SQL
-CREATE TABLE user (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, username TEXT, email TEXT, address BLOB, phone TEXT, website TEXT, company BLOB);
-CREATE TABLE todo (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER, title TEXT, completed INTEGER, FOREIGN KEY(user_id) REFERENCES user(id));
-CREATE TABLE post (user_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, body TEXT, FOREIGN KEY(user_id) REFERENCES user(id));
-CREATE TABLE comment (post_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, email TEXT, body TEXT, FOREIGN KEY(post_id) REFERENCES post(id));
-CREATE TABLE album (user_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, FOREIGN KEY(user_id) REFERENCES user(id));
-CREATE TABLE photo (album_id INTEGER, id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, url TEXT, thumbnail_url TEXT, FOREIGN KEY(album_id) REFERENCES album(id));
+CREATE TABLE user (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT, 
+  username TEXT, 
+  email TEXT, 
+  address BLOB, 
+  phone TEXT, 
+  website TEXT, 
+  company BLOB
+);
+
+CREATE TABLE todo (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, 
+  user_id INTEGER, 
+  title TEXT, 
+  completed INTEGER, 
+  FOREIGN KEY(user_id) REFERENCES user(id)
+);
+
+CREATE TABLE post (
+  user_id INTEGER, 
+  id INTEGER PRIMARY KEY AUTOINCREMENT, 
+  title TEXT, 
+  body TEXT, 
+  FOREIGN KEY(user_id) REFERENCES user(id)
+);
+
+CREATE TABLE comment (
+  post_id INTEGER, 
+  id INTEGER PRIMARY KEY AUTOINCREMENT, 
+  name TEXT, 
+  email TEXT, 
+  body TEXT, 
+  FOREIGN KEY(post_id) REFERENCES post(id)
+);
+
+CREATE TABLE album (
+  user_id INTEGER, 
+  id INTEGER PRIMARY KEY AUTOINCREMENT, 
+  title TEXT, 
+  FOREIGN KEY(user_id) REFERENCES user(id)
+);
+
+CREATE TABLE photo (
+  album_id INTEGER, 
+  id INTEGER PRIMARY KEY AUTOINCREMENT, 
+  title TEXT, 
+  url TEXT, 
+  thumbnail_url TEXT, 
+  FOREIGN KEY(album_id) REFERENCES album(id)
+);
 ```
 
 And log about SQL execution:
@@ -264,8 +317,14 @@ And log about SQL execution:
 SELECT id, name, username, email, address, phone, website, company FROM user WHERE 1=1 ORDER BY username asc
 ```
 
-or 
+or (text is indented for readability)
 
 ```SQL
-INSERT INTO user (id, name, username, email, address, phone, website, company) VALUES ('1', 'Leanne Graham', 'Bret', 'Sincere@april.biz', '{"city":"Gwenborough","geo":{"lat":"-37.3159","lng":"81.1496"...', '1-770-736-8031 x56442', 'hildegard.org', '{"bs":"harness real-time e-markets","catchPhrase":"Multi-laye...')
+INSERT INTO user 
+  (id, name, username, email, address, phone, website, company) 
+  VALUES 
+  ('1', 'Leanne Graham', 'Bret', 'Sincere@april.biz', 
+   '{"city":"Gwenborough","geo":{"lat":"-37.3159","lng":"81.1496"...', '1-770-736-8031 x56442', 'hildegard.org',
+   '{"bs":"harness real-time e-markets","catchPhrase":"Multi-laye...'
+  )
 ```
