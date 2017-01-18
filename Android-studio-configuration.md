@@ -25,16 +25,16 @@ Then add annotation processor (1) and dependencies (2), and optionally retrofit 
 dependencies {
     ...
     // annotation processors
-    apt "com.abubusoft:kripton-processor:1.3.0"
+    apt "com.abubusoft:kripton-processor:1.5.0"
     ...
     // dependencies
-    compile "com.abubusoft:kripton-android-library:1.3.0"
-    compile "com.abubusoft:retrofit-converter-kripton:1.3.0"
+    compile "com.abubusoft:kripton-android-library:1.5.0"
+    compile "com.abubusoft:kripton-retrofit-converter:1.5.0"
     ...
 }
 ```
 
-![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_03.png)
+Dependency `kripton-retrofit-converter` is needed only if you need to use retrofit too.
 
 ## Check Gradle console when compile
 To verify that java annotation processor works correctly, just check gradle console: for each class generated, a note info will be displayed indicating its name, its package and which annotation generated it.
