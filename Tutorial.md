@@ -81,10 +81,48 @@ public class User {
 }
 ```
 
+Now define interface to consume REST service throught Retrofit:
+
+```java
+public interface QuickStartService {
+	
+	@GET("posts")
+	Call<List<Post>> listPosts(@Query("userId") long userId);
+
+	@GET("todos")
+	Call<List<Todo>> listTodos(@Query("userId") long userId);
+
+	@GET("comments")
+	Call<List<Comment>> listComments(@Query("postId") long postId);
+
+	@GET("albums")
+	Call<List<Album>> listAlbums(@Query("userId") long userId);
+
+	@GET("photos")
+	Call<List<Photo>> listPhotos(@Query("albumId") long albumId);
+
+	@GET("users")
+	Call<List<User>> listUsers();
+}
+```
+
+The integration between Retrofit and Kripton can be done with the following lines of code
+
+```java
+Retrofit retrofit = new Retrofit.Builder()
+  .baseUrl("https://jsonplaceholder.typicode.com/")
+  .addConverterFactory(KriptonBinderConverterFactory.create())
+  .build();
+
+service = retrofit.create(QuickStartService.class);
+```
+
+
 You will find Retrofit configuration and full code of this example in [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart), so the next step is define SQLite persistence interface. To bind model class to SQLite, just write interfaces for SQLite datasource and for entity DAOs:
 
 ```java
-@BindDataSource(dao={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db", cursor = false)
+@BindDataSource(dao={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, 
+     AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db", cursor = false)
 public interface QuickStartDataSource {
 }
 ```
