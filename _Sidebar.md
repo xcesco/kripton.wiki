@@ -13,7 +13,7 @@
  * [[(Java) Properties|Persist in (Java) Properties]]
  * [[CBOR|Persist in CBOR format]]
  * [[SQLite|Persist with SQLite]]
- * [[SharedPreferences|Persist with SharedPreference]]
+ * [[SharedPreferences|Persist with SharedPreferences]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Features|Features]]
 * [[Benchmark|Performance]]
