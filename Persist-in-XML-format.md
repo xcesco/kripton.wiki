@@ -16,7 +16,7 @@ Before serialize/deserialize java object in xml format, you need to registry, Xm
 KriptonBinder.registryBinder(new KriptonXmlContext());
 ```
 
-Code to generate an xml version of `User `instance class:
+Code to generate an xml version of `User` instance class:
 
 ```java
 BinderContext binderContext=KriptonBinder.bind(BinderType.XML);
