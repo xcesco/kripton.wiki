@@ -8,6 +8,7 @@ To obfuscate your code with Kripton, usually you have to modify `proguard-rules.
 -keepnames @com.abubusoft.kripton.annotation.BindTypeXml class *
 -keepclassmembernames class * { @com.abubusoft.kripton.annotation.Bind *; }
 -keepclassmembernames class * { @com.abubusoft.kripton.annotation.BindXml *; }
+-dontwarn okio.**
 ```
 
 If project uses [Retrofit](https://square.github.io/retrofit/), you need to configure proguard for Retrofit:
@@ -15,7 +16,6 @@ If project uses [Retrofit](https://square.github.io/retrofit/), you need to conf
 ```
 # Retrofit
 
--dontwarn okio.**
 -dontwarn retrofit2.**
 -dontwarn org.codehaus.mojo.**
 -keep class retrofit2.** { *; }
