@@ -1,6 +1,8 @@
 # Table of Contents
 
 * [[Introduction|Home]]
+* [[Features|Features]]
+* [[Benchmark|Performance]]
 * [[Quickstart|IDE configuration]]
  * [[Android Studio|Android Studio configuration]]
  * [[Proguard|Proguard configuration]]
@@ -15,8 +17,6 @@
  * [[SQLite|Persist with SQLite]]
  * [[SharedPreferences|Persist with SharedPreferences]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
-* [[Features|Features]]
-* [[Benchmark|Performance]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
 * [[Usage|Usage]]
