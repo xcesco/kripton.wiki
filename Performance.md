@@ -18,7 +18,9 @@ You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github
 
 **The results are fantastic!!!!**
 
-**Krypton wins in almost all tests (although in some cases it is very close to the second)!**
+**Krypton wins in almost many tests (although in some cases it is very close to the second)!**
+
+**The reason to use Kripton instead of other persistence libraries is that no other library allow you to manage persistence through JSON, XML, etc, SQLite and SharedPreferences with an unique and coherent set of annotation and interfaces.**
 
 ## How to read numbers
 There are some test both for serialization and deserialization. Each test is repeated 20 times. For each library there's a bar. Kripton's bar color is yellow. For each test you will find mediumn, max time and min execution time. The bar rapresents medium values. Lower, obiousily is better.
