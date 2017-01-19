@@ -6,7 +6,13 @@ At the moment, i test only JSON performance. To accoplish this, i extended bench
 
 You will find compiled version of Kripton Benchmark on Play store.
 
-<a href='https://play.google.com/store/apps/details?id=com.abubusoft.kripton.benchmark&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play'  style='width: 200px' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
+QR code
+
+<img src="http://api.qrserver.com/v1/create-qr-code/?color=000000&amp;bgcolor=FFFFFF&amp;data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.abubusoft.kripton.benchmark&amp;qzone=1&amp;margin=0&amp;size=200x200&amp;ecc=L" alt="Kripton Library Benchmark" />
+
+Direct link 
+
+<a href='https://play.google.com/store/apps/details?id=com.abubusoft.kripton.benchmark&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' width='200px' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
 
 You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github.com/bluelinelabs/LoganSquare/tree/development/BenchmarkDemo).
 
