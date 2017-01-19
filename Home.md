@@ -6,7 +6,7 @@ For both Java and Android platform, supported persistence format are:
 
 * JSON
 * XML
-* (java) properties
+* (Java) properties
 * CBOR
 * YAML
 * REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration
