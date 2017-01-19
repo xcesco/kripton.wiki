@@ -1,5 +1,5 @@
 ## XML format
-The annotation `@BindType` allow to persist Java class instance. For `User` class
+The annotation `@BindType` allows to persist Java class instance. For `User` class
 ```java
 @BindType
 public class User {
