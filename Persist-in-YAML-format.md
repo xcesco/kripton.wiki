@@ -19,6 +19,8 @@ username: "1234"
 
 As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
 
+It's supposed that you already include `kripton-android-library` or `kripton-librart` in your dependencies.
+
 Before serialize/deserialize java object in YAML format, you need to include `kripton-dataformat-yaml` in project's dependency via maven:
 ```xml
 <dependency>
