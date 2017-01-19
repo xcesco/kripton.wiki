@@ -8,7 +8,7 @@ public class User {
   public String surname;
 }
 ```
-When is converted by Kripton, produce YAML similar to:
+When it is converted by Kripton, it will be converted in a YAML rapresentation similar to:
 ```yaml
 ---
 email: "dummy@test.org"
