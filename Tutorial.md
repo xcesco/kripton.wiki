@@ -244,6 +244,8 @@ These interfaces allow to generate the following database schema:
 
 ![database_schema](https://github.com/xcesco/wikis/blob/master/kripton/kripton.quickstart_schema.png)
 
+Foreach DAO interface definition will be generated a DAO implementation. `UserDao` will be associated to `UserDaoImpl `class, `TodoDao `interface to `TodoDaoImpl `class and so on. Every DAO will be avaiable throw data source interface implementation that Kripton will generate.
+
 
 That's it. During compilation, Kripton will generate:
 * Necessary code for JSON/XML persistence management of bean marked with @BindType annotation 
