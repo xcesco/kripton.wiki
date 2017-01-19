@@ -2,21 +2,21 @@
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
 
-Supported persistence format are:
+For both Java and Android platform, supported persistence format are:
 
 * JSON
 * XML
 * (java) properties
 * CBOR
 * YAML
+* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration
 
 For Android platform, there are other persistence mechanism supported:
 
-* Shared preference
 * SQLite database
-* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration,
+* Shared preference
 
 Kripton use the power of annotation processors. With this tool, is possible to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
 # Supported platforms
-There are two platform: the android environment and generic Java environment. For each platform there is a version of library. Android platform already include a json library and xml parser library. Java JDK does not include a json library and have different xml parser libraries.
+There are two platform: the Android environment and generic Java environment. For each platform there is a version of library.
