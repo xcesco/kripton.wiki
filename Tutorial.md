@@ -1,5 +1,11 @@
 In this tutorial it will be show how easy is use Kripton Persistence Library to retrieve JSON data retrieved from REST service and manage it in a SQLite database.  You can download the Android Studio full project from [KriptonQuickStart](https://github.com/xcesco/kripton/tree/master/KriptonQuickStart).
 
+A compiled version of App showed in this tutorial is available though Google play store
+
+<img src="http://api.qrserver.com/v1/create-qr-code/?color=000000&amp;bgcolor=FFFFFF&amp;data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.abubusoft.kripton.kripton.quickstart&amp;qzone=1&amp;margin=0&amp;size=200x200&amp;ecc=L" alt="qr code" />
+
+<a href='https://play.google.com/store/apps/details?id=com.abubusoft.kripton.kripton.quickstart&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' width='200px' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
+
 The REST service used in this tutorial is hosted by [jsonplaceholder](https://jsonplaceholder.typicode.com/).
 
 So let's start. We have the following domain model:
@@ -32,7 +38,7 @@ public class Comment {
 }
 ```
 
-### Comment.java
+### Company.java
 ```java
 @BindType
 public class Company {
