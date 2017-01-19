@@ -37,7 +37,7 @@ Generated xml will be similar to:
 
 Kripton does not support (in current release) pretty printing, so output will be a inline xml. I format xml for readability reason.
 
-Code to parse xml and create a `User `istance:
+Code to parse xml and create a `User` instance:
 
 ```java
 User user=binderContext.parse(result, User.class);
