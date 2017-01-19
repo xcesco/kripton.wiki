@@ -4,11 +4,18 @@ The Xml parser/serializer was copied from [xmlpull.org](http://xmlpull.org/).
 
 At the moment, i test only JSON performance. To accoplish this, i extended benchmark application of [LoganSquare](https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
 
-You will find Kripton Benchmark Application here. You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github.com/bluelinelabs/LoganSquare/tree/development/BenchmarkDemo).
+You will find compiled version of Kripton Benchmark on Play store.
+
+<a href='https://play.google.com/store/apps/details?id=com.abubusoft.kripton.benchmark&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play'  style='width: 200px' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
+
+You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github.com/bluelinelabs/LoganSquare/tree/development/BenchmarkDemo).
 
 **The results are fantastic!!!!**
 
 **Krypton wins in almost all tests (although in some cases it is very close to the second)!**
+
+## How to read numbers
+There are some test both for serialization and deserialization. Each test is repeated 20 times. For each library there's a bar. Kripton's bar color is yellow. For each test you will find mediumn, max time and min execution time. The bar rapresents medium values. Lower, obiousily is better.
 
 # Nexus 10 - Android 5.1 (OS API Level 22)
 ###Parse result
@@ -17,7 +24,7 @@ You will find Kripton Benchmark Application here. You will find original benchma
 ###Serialize result
 ![Nexus10_serialize](https://github.com/xcesco/wikis/blob/master/kripton/Nexus10_serialize_1.png)
 
-# MiPad (inside is like Nexus 9) - Android 4.4 (OS API Level 19)
+# MiPad (it has same tegra soc like Nexus 9) - Android 4.4 (OS API Level 19)
 ###Parse result
 ![MiPad_Parse](https://github.com/xcesco/wikis/blob/master/kripton/mipad_parse_1.png)
 
