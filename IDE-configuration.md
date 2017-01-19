@@ -1,1 +1,1 @@
-Now you will be shown how to set up your IDE in order to use the library
+In this section you will see how to set up your IDE in order to use the library
