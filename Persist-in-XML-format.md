@@ -28,9 +28,9 @@ Generated xml will be similar to:
     <username>1234</username>
 </user>
 ```
-Kripton does not support (in current release) pretty printing, so output will be a inline xml. I format xml for readability reason.
+Kripton does not support (in current release) pretty printing, so output will be a inline XML. Code if formatted for readability reason.
 
-Code to parse xml and create a `User` instance:
+Code to parse XML and create a `User` instance:
 
 ```java
 User user=binderContext.parse(result, User.class);
