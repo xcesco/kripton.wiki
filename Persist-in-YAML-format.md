@@ -8,7 +8,7 @@ public class User {
   public String surname;
 }
 ```
-When is converted by Kripton, produce XML similar to:
+When is converted by Kripton, produce YAML similar to:
 ```yaml
 ---
 email: "dummy@test.org"
@@ -18,7 +18,20 @@ username: "1234"
 ```
 
 As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
-Before serialize/deserialize java object in YAML format, you need to registry the YAML context:
+
+Before serialize/deserialize java object in YAML format, you need to include `kripton-dataformat-yaml` in project's dependency via maven:
+```xml
+<dependency>
+  <groupId>com.abubusoft</groupId>
+  <artifactId>kripton-dataformat-yaml</artifactId>
+  <version>1.5.0</version>
+</dependency>
+```
+Or via gradle
+```gradle
+  compile 'com.abubusoft:kripton-dataformat-yaml:1.5.0'
+```
+Moreover, you need to registry the YAML context:
 ```java
 KriptonBinder.registryBinder(new KriptonYamlContext());
 ```
