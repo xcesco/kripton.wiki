@@ -26,8 +26,8 @@ Supported persistence methods are:
 
 ## Platforms ##
 Supported platforms:
- - Android 4.x (since 1.0.0)
- - Generic java platform (since 1.0.0)
+ - Android 4.x+ (since 1.0.0)
+ - Generic Java 1.7+ platform (since 1.0.0)
 
 
 ###Limits###
@@ -35,3 +35,5 @@ Kripton is a small and simple library. Some its limitations:
 
  - No cyclic support: it's not possible bind object with cyclic references.
  - No complex generic type was tested: for simple and quite complex generic type there should be no problems.
+ - In SQLite tables need to have a long primary key.
+ - DAO does not support inner join between table.
