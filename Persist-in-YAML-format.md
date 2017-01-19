@@ -1,0 +1,38 @@
+## YAML format
+The annotation `@BindType` allows to persist Java class instance. For `User` class
+```java
+@BindType
+public class User {
+  public String email;
+  public String name;
+  public String surname;
+}
+```
+When is converted by Kripton, produce XML similar to:
+```yaml
+---
+email: "dummy@test.org"
+name: "Tonj"
+surname: "Manero"
+username: "1234"
+```
+
+As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
+Before serialize/deserialize java object in YAML format, you need to registry the YAML context:
+```java
+KriptonBinder.registryBinder(new KriptonYamlContext());
+```
+
+### Serialize from Java bean instance
+Code to generate an YAML version of `User` instance class:
+```java
+BinderContext binderContext=KriptonBinder.bind(BinderType.YAML);
+String result = binderContext.serialize(bean);
+```
+
+### Parse to Java bean instance
+Code to parse YAML and create a `User` instance:
+
+```java
+User user=binderContext.parse(result, User.class);
+```
