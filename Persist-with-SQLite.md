@@ -24,7 +24,7 @@ public interface SecurityDataSource {
 }
 ```
 
-In the datasource definition there is a DAO definition named DaoUser. This DAO have to define methods to do CRUD operations: read, write, insert and update a bean in the SQLite database. 
+In the datasource definition there is a DAO definition named `DaoUser`. This DAO have to define methods to do CRUD operations: read, write, insert and update a bean in the SQLite database. 
 
 ```java
 @BindDao(User.class)
