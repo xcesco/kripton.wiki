@@ -8,12 +8,12 @@ public class User {
   public String surname;
 }
 ```
-As default behaviour, `@BindType` annotation bind all public fields and attribute with getter/setter.
+As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
 Before serialize/deserialize java object in XML format, you need to registry the XML context:
 ```java
 KriptonBinder.registryBinder(new KriptonXmlContext());
 ```
-Code to generate an xml version of `User` instance class:
+Code to generate an XML version of `User` instance class:
 ```java
 BinderContext binderContext=KriptonBinder.bind(BinderType.XML);
 String result = binderContext.serialize(bean);
