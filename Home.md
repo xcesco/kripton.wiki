@@ -14,7 +14,7 @@ For Android platform, there are other persistence mechanism supported:
 
 * Shared preference
 * SQLite database
-* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration, managed at runtime
+* REST service, throws [Retrofit library](http://square.github.io/retrofit/) integration,
 
 Kripton use the power of annotation processors. With this tool, is possible to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
