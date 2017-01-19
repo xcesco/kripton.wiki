@@ -1,5 +1,5 @@
 ## XML format
-The annotation `@BindType` allow to persist Java class instance in its XML rapresentation
+The annotation `@BindType` allow to persist Java class instance. For `User` class
 ```java
 @BindType
 public class User {
@@ -8,17 +8,7 @@ public class User {
   public String surname;
 }
 ```
-As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
-Before serialize/deserialize java object in XML format, you need to registry the XML context:
-```java
-KriptonBinder.registryBinder(new KriptonXmlContext());
-```
-Code to generate an XML version of `User` instance class:
-```java
-BinderContext binderContext=KriptonBinder.bind(BinderType.XML);
-String result = binderContext.serialize(bean);
-```
-Generated xml will be similar to:
+When is converted by Kripton, produce XML similar to:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <user>
@@ -30,6 +20,20 @@ Generated xml will be similar to:
 ```
 Kripton does not support (in current release) pretty printing, so output will be a inline XML. Code if formatted for readability reason.
 
+As default behaviour, `@BindType` annotation persists all public fields and attribute with getter/setter.
+Before serialize/deserialize java object in XML format, you need to registry the XML context:
+```java
+KriptonBinder.registryBinder(new KriptonXmlContext());
+```
+
+### Serialize from Java bean instance
+Code to generate an XML version of `User` instance class:
+```java
+BinderContext binderContext=KriptonBinder.bind(BinderType.XML);
+String result = binderContext.serialize(bean);
+```
+
+### Parse to Java bean instance
 Code to parse XML and create a `User` instance:
 
 ```java
