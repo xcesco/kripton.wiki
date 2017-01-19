@@ -8,7 +8,7 @@ You will find compiled version of Kripton Benchmark on Play store.
 
 QR code
 
-<img src="http://api.qrserver.com/v1/create-qr-code/?color=000000&amp;bgcolor=FFFFFF&amp;data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.abubusoft.kripton.benchmark&amp;qzone=1&amp;margin=0&amp;size=200x200&amp;ecc=L" alt="Kripton Library Benchmark" />
+<img src="http://api.qrserver.com/v1/create-qr-code/?color=000000&amp;bgcolor=FFFFFF&amp;data=http%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.abubusoft.kripton.benchmark&amp;qzone=1&amp;margin=0&amp;size=200x200&amp;ecc=L" alt="Kripton Library Benchmark" />
 
 Direct link 
 
