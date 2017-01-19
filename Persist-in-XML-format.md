@@ -1,5 +1,5 @@
 ## XML format
-The annotation `@BindType` allow to persist the class `User` in the follow xml format
+The annotation `@BindType` allow to persist Java class instance in its XML rapresentation
 ```java
 @BindType
 public class User {
@@ -8,23 +8,17 @@ public class User {
   public String surname;
 }
 ```
-
-For default, `@BindType` annotation will bind all public fields and attribute with getter/setter.
-Before serialize/deserialize java object in xml format, you need to registry, Xml context:
-
+As default behaviour, `@BindType` annotation bind all public fields and attribute with getter/setter.
+Before serialize/deserialize java object in XML format, you need to registry the XML context:
 ```java
 KriptonBinder.registryBinder(new KriptonXmlContext());
 ```
-
 Code to generate an xml version of `User` instance class:
-
 ```java
 BinderContext binderContext=KriptonBinder.bind(BinderType.XML);
 String result = binderContext.serialize(bean);
 ```
-
 Generated xml will be similar to:
-
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <user>
@@ -34,7 +28,6 @@ Generated xml will be similar to:
     <username>1234</username>
 </user>
 ```
-
 Kripton does not support (in current release) pretty printing, so output will be a inline xml. I format xml for readability reason.
 
 Code to parse xml and create a `User` instance:
