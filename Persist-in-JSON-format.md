@@ -1,5 +1,5 @@
 ## JSON format
-The annotation `@BindType` allow to persist the class `User`
+The annotation `@BindType` allow to persist a class instance.
 ```java
 @BindType
 public class User {
@@ -8,17 +8,13 @@ public class User {
   public String surname;
 }
 ```
-
-For default, `@BindType` annotation will bind all public fields and attribute with getter/setter.
+As default, `@BindType` annotation bind all public fields and attribute with getter/setter.
 JSON persistence context is the only available context for default, so you does not need to registry it.
-
 Code to generate an JSON version of `User` instance class:
-
 ```java
 BinderContext binderContext=KriptonBinder.jsonBind();
 String result = binderContext.serialize(bean);
 ```
-
 Generated JSON will be similar to:
 
 ```json
