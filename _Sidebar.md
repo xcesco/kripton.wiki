@@ -11,6 +11,7 @@
  * [[Work with XML format|Persist in XML format]]
  * [[Work with YAML format|Persist in YAML format]]
  * [[Work with Properties|Persist in (Java) Properties]]
+ * [[Work with CBOR format|Persist in CBOR format]]
  * [[Persist with SQLite|Persist with SQLite]]
  * [[Persist with SharedPreference|Persist with SharedPreference]]
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
