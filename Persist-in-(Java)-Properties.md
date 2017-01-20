@@ -48,5 +48,6 @@ String result = binderContext.serialize(bean);
 Code to parse (Java) Properties and create a `User` instance:
 
 ```java
+BinderContext binderContext=KriptonBinder.bind(BinderType.PROPERTIES);
 User user=binderContext.parse(result, User.class);
 ```
