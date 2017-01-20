@@ -8,7 +8,7 @@
  * [[Proguard|Proguard configuration]]
  * [[Maven|Maven configuration]]
 * [[Tutorial|Tutorial]]
-* [[Examples|Examples0]]
+* [[Usage|Usage]]
  * [[JSON|Persist in JSON format]]
  * [[XML|Persist in XML format]]
  * [[YAML|Persist in YAML format]]
