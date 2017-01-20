@@ -49,5 +49,6 @@ We can not use `serialize` method that produce directly a string value. We need 
 Code to parse CBOR and create a `User` instance:
 
 ```java
+BinderContext binderContext=KriptonBinder.bind(BinderType.CBOR);
 User user=binderContext.parse(buffer.getByteBufferCopy(), User.class);
 ```
