@@ -19,8 +19,5 @@
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
-* [[Usage|Usage]]
- * [[Android Platform|Android-Platform]]
- * [[Java Platform|Java-Platform]]
 * [[Examples|Examples]]
 
