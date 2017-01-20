@@ -1,0 +1,1 @@
+In this section it is showed some example on how use Kripton to convert java bean from/to different formats.
