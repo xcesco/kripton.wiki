@@ -49,5 +49,6 @@ String result = binderContext.serialize(bean);
 Code to parse YAML and create a `User` instance:
 
 ```java
+BinderContext binderContext=KriptonBinder.bind(BinderType.YAML);
 User user=binderContext.parse(result, User.class);
 ```
