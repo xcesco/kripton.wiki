@@ -2,27 +2,39 @@ To use Kripton within a maven project, you need to configure the plugin compilat
 
 ### pom.xml
 ```xml
+<dependencies>
+  ...
+  <dependency>
+    <groupId>com.abubusoft</groupId>
+    <artifactId>kripton</artifactId>
+    <version>1.5.0</version>
+  </dependency>
+  ...
+</dependecis>
+...
 <build>
-	<pluginManagement>
-		<plugins>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.6.0</version>
-				<configuration>
-					<source>1.7</source>
-					<target>1.7</target>
-					<annotationProcessorPaths>
-						<path>
-							<groupId>com.abubusoft</groupId>
-							<artifactId>kripton-processor</artifactId>
-							<version>1.5.0</version>
-						</path>
-					</annotationProcessorPaths>
-				</configuration>
-			</plugin>
-		</plugins>
-	</pluginManagement>
+  <pluginManagement>
+  ...
+  <plugins>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-compiler-plugin</artifactId>
+      <version>3.6.0</version>
+      <configuration>
+        <source>1.7</source>
+        <target>1.7</target>
+        <annotationProcessorPaths>
+          <path>
+            <groupId>com.abubusoft</groupId>
+            <artifactId>kripton-processor</artifactId>
+            <version>1.5.0</version>
+          </path>
+        </annotationProcessorPaths>
+      </configuration>
+    </plugin>
+    ...
+    </plugins>
+  </pluginManagement>
 </build>
 ```
 
