@@ -7,7 +7,7 @@
  * [[Android Studio|Android Studio configuration]]
  * [[Proguard|Proguard configuration]]
  * [[Maven|Maven configuration]]
-* [[Tutorial|Tutorial]]
+* [[Quickstart|Tutorial]]
 * [[Usage|Usage]]
  * [[JSON|Persist in JSON format]]
  * [[XML|Persist in XML format]]
