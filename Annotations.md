@@ -1,7 +1,4 @@
-The binding rules are defined through java annotations. There are two kind of annotations:
-
- - **Generic binding annotation**: these annotations define binding features valid for all kind of persist format. For example **@BindType** belong to this category.
- - **Specific-format binding annotation**: these annotations define features valid for specific persist format. For example, **@BindTypeXml** is a specific-format annotation.
+The binding rules are defined through Java annotations. In this section there's a brief description of annotations defined in Kripton.
 
 ##Annotations for classes##
 You can decorate both class and field with generic and specific-format annotation. At class declaration's level it's possible to use the following annotation:
