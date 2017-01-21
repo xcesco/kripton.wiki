@@ -19,5 +19,6 @@
  * [[Persist on network (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
+ * [[@BindType|@BindType]]
 * [[Examples|Examples]]
 
