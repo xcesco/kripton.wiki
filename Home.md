@@ -18,7 +18,7 @@ For Android platform, there are other persistence mechanism supported:
 
 Kripton use the power of annotation processors. With this tool, is possible to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
-Kripton was built to be SIMPLE and FAST. How it is SIMPLE will be showed in this documentations. How it is FAST is showed in [[Benchmarks|Benchmarks]], which show that KRIPTON is one (maybe the first) JSON persistence binder for ANDROID!
+Kripton was built to be SIMPLE and FAST. How it is SIMPLE will be showed in this documentations. How it is FAST is showed in [[Benchmarks|Performance]], which show that KRIPTON is one (maybe the first) JSON persistence binder for ANDROID!
 
 Performance is gained thanks to annotation processing and [Jackson library](https://github.com/FasterXML/jackson).
 
