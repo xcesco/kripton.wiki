@@ -74,4 +74,18 @@ String buffer=...
 Friend result=KriptonBinder.jsonBind().parse(buffer, Friend.class);
 ```
 
+Persistence on XML format is similar to persist on JSON or other format, just change bind context:
+```java
+Friend input=new Friend();
+...
+String result=KriptonBinder.bind(BinderType.XML).serialize(input);
+```
 
+To deserialize a Friend class from its JSON rapresentation:
+
+```java
+String buffer=...
+...
+Friend result=KriptonBinder.bind(BinderType.XML).parse(buffer, Friend.class);
+```
+For other format like YAML or CBOR or (Java) Properties, it's necessary to include relative context:
