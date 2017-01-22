@@ -56,7 +56,7 @@ public class ImageBindMap extends AbstractMapper<Image> {
 }
 ```
 
-In client application, there is no reason to use directly the generated bind mapper class. This class is showed just for understand how Kripton Annotation Processor works. 
+This kink of class will be used by binder contexts to do serialize o deserialize Java bean. This class is showed just for understand how Kripton Annotation Processor works. 
 
 To persist Friend class in JSON:
 
