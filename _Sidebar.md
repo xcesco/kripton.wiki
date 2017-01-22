@@ -21,7 +21,6 @@
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
  * [[@BindType|@BindType]]
- * [[@BindTypeXml|@BindTypeXml]]
  * [[@Bind|@Bind]]
  * [[@BindDisabled|@BindDisabled]]
  * [[@BindXml|@BindXml]]
