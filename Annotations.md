@@ -4,7 +4,6 @@ The binding rules are defined through Java annotations. In this section there's 
 You can decorate both class and field with generic and specific-format annotation. At class declaration's level it's possible to use the following annotation:
 
  - **@BindType**: indicates class is binded. You have to use this annotation if you decorate same class with a specific-format binding annotation (i.e.: **@BindTypeXml**).
- - **@BindTypeXml**: indicates a root XML element. It allow to define specific features valid only for xml format. If you define this annotation without **@BindType**, an exception will be throw.
  - **@BindTable** (Android platform): allow to define database name binded to annotated Java class.
 
 ##Annotations for interfaces##
