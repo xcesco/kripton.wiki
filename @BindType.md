@@ -1,4 +1,4 @@
-This is the key annotation for Kripton. It is used to generate for annotated Java classes a `BinderMapper`.
+This is the key annotation for Kripton. It is used to generate for annotated Java classes a `BinderMapper`. It's used on class definitions.
 
 ### Attributes
 Defined attributes are:
