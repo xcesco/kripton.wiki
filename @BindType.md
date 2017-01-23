@@ -86,7 +86,7 @@ String result=KriptonBinder.xmlBind().serialize(input);
 To deserialize a Friend class from its JSON rapresentation:
 
 ```java
-String buffer="{"id":23,"name":"dummy name"}";
+String buffer="{\"id\":23,\"name\":\"dummy name\"}";
 ...
 Friend result=KriptonBinder.xmlBind().parse(buffer, Friend.class);
 ```
