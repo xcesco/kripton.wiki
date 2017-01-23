@@ -97,8 +97,10 @@ public class DaoBean03Impl extends AbstractDao implements DaoBean03 {
     // build where condition
     String[] args={String.valueOf(id)};
 
-    Logger.info(StringUtils.formatSQL("SELECT id, text FROM bean03 WHERE id='%s'"),(Object[])args);
-    Cursor cursor = database().rawQuery("SELECT id, text FROM bean03 WHERE id=?", args);
+    Logger.info(StringUtils.formatSQL("SELECT id, text FROM bean03 WHERE id='%s'"),
+      (Object[])args);
+    Cursor cursor = database().rawQuery("SELECT id, text FROM bean03 WHERE id=?", 
+      args);
     Logger.info("Rows found: %s",cursor.getCount());
 
     Bean03 resultBean=null;
