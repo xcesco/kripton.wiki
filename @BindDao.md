@@ -146,4 +146,4 @@ public class DaoBean03Impl extends AbstractDao implements DaoBean03 {
 }
 ```
 
-DAO implementations contains null checks and javadoc for every method that are present in DAO interface and log for executed query (if in [[DataSource|@DataSource]] attribute **log** is set to **true**).
+DAO implementations contains null checks and javadoc for every method that are present in DAO interface and log for executed query (if in [[DataSource|@BindDataSource]] attribute **log** is set to **true**).
