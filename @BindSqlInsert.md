@@ -46,6 +46,8 @@ There are two kind of INSERT:
 
  - **Case 2 - method use its parameters like bean properties**: The other way to define an `INSERT` query is using a bean as input parameter. You can use attribute value to define which property insert into query or you can use attribute `excludedFields` to avoid to insert some fields, but you can not use both attributes in the same method definition. Values of this attribute will be used like bean property name. At the end of the insert, bean will have id value set to last row id used to insert bean into table. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains same value like row id.
 
+For interface `PersonDAO`, Kripton annotation processor will generate the following Person DAO implementation:
+
 ```java
 /**
  * <p>
