@@ -1,0 +1,61 @@
+Every supported java type in Kripton has a specific rapresentation in its persisted state.
+This annotation allow to persist a field of a specific type in  can be applied to a public field or a field with getter and setter.
+
+For example:
+
+```java
+@BindType
+public class Bean {
+
+  @BindXml(xmlType = XmlType.ATTRIBUTE)
+  public String description;
+
+  @BindXml(xmlType = XmlType.ATTRIBUTE)
+  public int id;
+  
+  public Date date;
+}
+```
+
+Its rapresentation in JSON:
+```json
+{"date":"2017-01-23T00:35:24.728Z","description":"hello","id":0}
+```
+
+Its rapresentation in XML (indented for readibility reasons):
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bean description="hello" id="0">
+  <date>2017-01-23T00:35:24.728Z</date>
+</bean>
+```
+
+As you notice, field `date` is persisted like a string `2017-01-23T00:35:24.728Z`. To persist date as a long, just change annotations and write an adapter class named DateAdapter:
+
+```java
+@BindType
+public class Bean {
+
+  @BindXml(xmlType = XmlType.ATTRIBUTE)
+  public String description;
+
+  @BindXml(xmlType = XmlType.ATTRIBUTE)
+  public int id;
+  
+  @BindAdapter(adapter = DateAdapter.class, dataType = Long.class)
+  public Date date;
+}
+```
+
+Its rapresentation in JSON:
+```json
+{"date":1485132009409,"description":"hello","id":0}
+```
+
+Its rapresentation in XML (indented for readibility reasons):
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bean description="hello" id="0">
+  <date>1485132009409</date>
+</bean>
+```
