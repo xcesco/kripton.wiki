@@ -74,18 +74,37 @@ String buffer=...
 Friend result=KriptonBinder.jsonBind().parse(buffer, Friend.class);
 ```
 
-Persistence on XML format is similar to persist on JSON or other format, just change bind context:
+Persistence on XML format is similar to persist on JSON or other format, registry XML binder context before persist bean.
+
 ```java
 Friend input=new Friend();
 ...
-String result=KriptonBinder.bind(BinderType.XML).serialize(input);
+String result=KriptonBinder.xmlBind().serialize(input);
+...
 ```
 
 To deserialize a Friend class from its JSON rapresentation:
 
 ```java
-String buffer=...
+String buffer="{"id":23,"name":"dummy name"}";
 ...
-Friend result=KriptonBinder.bind(BinderType.XML).parse(buffer, Friend.class);
+Friend result=KriptonBinder.xmlBind().parse(buffer, Friend.class);
 ```
-For other format like YAML or CBOR or (Java) Properties, it's necessary to include relative context:
+For other format like YAML or CBOR or (Java) Properties, before use parsing or serialize an object, you have to registry specific binding context. To enable the optional persistence context:
+
+```java
+// registry CBOR context
+KriptonBinder.registryBinder(new KriptonCborContext());
+
+// registry YAML context
+KriptonBinder.registryBinder(new KriptonYamlContext());
+
+// registry (Java) Properties context
+KriptonBinder.registryBinder(new KriptonPropertiesContext());
+```
+
+Every context can be used only if you include relative dependencies:
+
+ - **kripton-dataformat-yaml** for YAML format
+ - **kripton-dataformat-properties** for (Java) properties
+ - **kripton-dataformat-cbor** for CBOR format
