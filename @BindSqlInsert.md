@@ -10,7 +10,7 @@ Allow to insert a bean into database. You can use bean as the unique method para
 Suppose we want to persist bean Person defined as follow:
 
 ```java
-@BindType(Person.class)
+@BindType
 public class Person {
   public long id;
   public String name;
