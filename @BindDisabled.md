@@ -10,10 +10,10 @@ public class Bean {
   public long id;
 
   @BindDisabled
-  public String ignore;
+  public String dummy;
 
   public String name;
 }
 ```
 
-In `Bean` definition, for example, `field` ignore will be excluded from every persist convertion.
+In `Bean` definition, for example, field `dummy` will be excluded from every persist convertion.
