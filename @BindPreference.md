@@ -1,4 +1,4 @@
-This annotation allow to specify behaviour for specific field when it is persisted to a SharedPreference with [[@BindSharedPreference|@BindSharedPreference]] annotation.
+This annotation allow to specify behaviour for specific field when it is persisted to a SharedPreference with [[@BindSharedPreferences|@BindSharedPreferences]] annotation.
 
 ## Attributes
 
