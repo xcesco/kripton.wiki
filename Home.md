@@ -1,6 +1,6 @@
 ![logo](https://github.com/xcesco/wikis/blob/master/kripton/logo320_120.png)
 
-**Krypton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
+**Kripton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
 
 For both Java and Android platform, supported persistence format are:
 
