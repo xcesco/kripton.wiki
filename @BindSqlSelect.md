@@ -16,9 +16,9 @@ There are many return type allowed for method which define a query:
  - a DAO's associated bean instance 
  - list of associated bean 
  - set of associated bean 
- - [Cursor](https://developer.android.com/reference/android/database/Cursor.html): it is possible to wrap cursor with the cursor wrapper generated for bean associated to DAO. For example, given a Person and PersonDAO, will be generated BindPersonCursor.
- - It is possible to set return type as Void and define a OnReadBeanListener which a method void onRead(E bean, int row, int rowCount) allow to manage each row of result with only one bean (reused) instance. 
- - It is possible to set return type as Void and define a OnReadCursorListener which a method void onRead(Cursor cursor) allows to manage resultset iteration with a cursor.
+ - [Cursor](https://developer.android.com/reference/android/database/Cursor.html): it is possible to wrap cursor with the cursor wrapper generated for bean associated to DAO. For example, given a Person and PersonDAO, will be generated `BindPersonCursor`.
+ - It is possible to set return type as Void and define a `OnReadBeanListener` which a method `void onRead(E bean, int row, int rowCount)` allow to manage each row of result with only one bean (reused) instance. 
+ - It is possible to set return type as Void and define a OnReadCursorListener which a method `void onRead(Cursor cursor)` allows to manage resultset iteration with a cursor.
 
 ### Example
 Given a Java class definition:
