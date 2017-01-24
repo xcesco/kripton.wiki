@@ -35,7 +35,7 @@ security.edit().putUser(bean).commit();
 
 There some feature of generated shared preference that we want to underline:
 
- - it derives from Shared Preference, so it inherit all its method and its 'style of work'.
+ - it derives from Shared Preference, so it inherit all its method and its "way of working".
  - it's a singleton.
  - it contains a [Editor](https://developer.android.com/reference/android/content/SharedPreferences.Editor.html) specialized to work with `SecurityPreferences` fields.
 
