@@ -1,1 +1,6 @@
-This annotation mark a class like a shared preference. Kripton required all classes annotated with @BindSharedPreferences must have prefix `SharedPreferences` or `Preferences`.
+This annotation allow to specify behaviour for specific field when it is persisted to a SharedPreference with [[@BindSharedPreference|@BindSharedPreference]] annotation.
+
+## Attributes
+
+ - **enabled**: if true, means field must bind persisted on shared preferences.
+ - **name**: preference name. Default name is attribute name.
