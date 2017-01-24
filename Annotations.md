@@ -25,12 +25,12 @@ You can decorate only fields. No setter or getter annotation is defined. You can
 ##Annotations for (interface) methods##
 There are some interface method's annotations:
 
- - **[[@SqlSelect|@SqlSelect]]**: create a method to execute a SELECT SQL.
- - **[[@SqlInsert|@SqlInsert]]**: create a method to execute a INSERT SQL.
- - **[[@SqlUpdate|@SqlUpdate]]**: create a method to execute a UPDATE SQL.
- - **[[@SqlDelete|@SqlDelete]]**: create a method to execute a DELETE SQL.
+ - **[[@BindSqlSelect|@BindSqlSelect]]**: create a method to execute a SELECT SQL.
+ - **[[@BindSqlInsert|@BindSqlInsert]]**: create a method to execute a INSERT SQL.
+ - **[[@BindSqlUpdate|@BindSqlUpdate]]**: create a method to execute a UPDATE SQL.
+ - **[[@BindSqlDelete|@BindSqlDelete]]**: create a method to execute a DELETE SQL.
 
 ##Annotations for (interface) method's parameters##
 There is only one annotations that you can use on method parameters:
 
- - **[[@SqlParam|@SqlParam]]**: allow to define SQL parameter name.
+ - **[[@BindSqlParam|@BindSqlParam]]**: allow to define SQL parameter name.
