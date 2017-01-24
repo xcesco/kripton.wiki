@@ -18,6 +18,7 @@
  * [[SQLite|Persist with SQLite]]
  * [[SharedPreferences|Persist with SharedPreferences]]
  * [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
+* [[Which JAR?|Which JAR?]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
  * [[@Bind|@Bind]]
