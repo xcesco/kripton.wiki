@@ -1,6 +1,6 @@
-**Krypton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
+![logo](https://github.com/xcesco/wikis/blob/master/kripton/logo320_120.png)
 
-![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
+**Krypton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
 
 For both Java and Android platform, supported persistence format are:
 
@@ -15,6 +15,8 @@ For Android platform, there are other persistence mechanism supported:
 
 * SQLite database
 * Shared preference
+
+![](https://github.com/xcesco/wikis/blob/master/kripton/immagine01.png)
 
 Kripton use the power of annotation processors. With this tool, is possible to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an unique set of annotation and mechanism.
 
