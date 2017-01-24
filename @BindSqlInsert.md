@@ -20,33 +20,31 @@ public class Person {
 }
 ```
 
-The associated DAO interface is 
+There are two kind of INSERT: 
+
+ - **Raw insert: method parameters are directly used like table column**: all method parameter's name are used are transformed in column with same name. It is possibile define an alias with [[@BindSqlParam|@BindSqlParam]]. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the inserted row's id. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. Moreover, you can use `boolean` as return type, just to receive `true` if insert operation was completed (row id != -1).
+
+ - **Managed bean update: method has only one managed bean as parameter**: method accepts only one managed bean type parameter. It is possible to use `excludedFields` attribute to avoid to update some fields, or you can use `includeFields` attribute to include only specific fields. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains updated rows count, or boolean to receive a true value if insert statement was successfully completed (row id != -1).
+
+So define a DAO interface for class `Person`: 
 
 ```java
 @BindDao(Person.class)
 public interface PersonDAO {
  
-  // case 1 - Method use a bean type parameter
+  // raw insert - Method use a bean type parameter
   @BindSqlInsert
   void insertOne(String name, String surname, String birthCity, Date birthDay);
  
-  // case 1 - Method use a bean type parameter
+  // raw insert - Method use a bean type parameter
   @BindSqlInsert
   long insertTwo(String name, String surname, String birthCity, @BindSqlParam("birthDay") Date date);
 
-  // case 2 - method use its parameters like bean properties
+  // managed bean insert - method use its parameters like bean properties
   @BindSqlInsert(excludedFields={"name", "surname"})
   void insertThree(Person bean);
 }
 ```
-
-There are two kind of INSERT: 
-
-There are two kind of UPDATE: 
-
- - **Raw insert: method parameters are directly used like table column**: all method parameter's name are used are transformed in column with same name. It is possibile define an alias with [[@BindSqlParam|@BindSqlParam]]. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the inserted row's id. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. Moreover, you can use `boolean` as return type, just to receive `true` if insert operation was completed (row id != -1).
-
- - **Managed bean update: method has only one managed bean as parameter**: method accepts only one managed bean type parameter. It is possible to use `excludedFields` attribute to avoid to update some fields, or you can use `includeFields` attribute to include only specific fields. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains updated rows count, or boolean to receive a true value if insert statement was successfully completed (row id != -1).
 
 For interface `PersonDAO`, Kripton annotation processor will generate the following Person DAO implementation:
 
