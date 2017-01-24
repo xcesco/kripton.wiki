@@ -305,3 +305,36 @@ public class PersonDAOImpl extends AbstractDao implements PersonDAO {
   }
 }
 ```
+
+So, the code to execute query selection:
+
+```java
+// open database
+instance.openReadOnlyDatabase();
+
+// select 1
+Set<Person> list=instance.getPersonDAO().selectAll("name");
+
+// select 2
+instance.getPersonDAO().selectBeanListener(new OnReadBeanListener<Person>() {
+  
+  @Override
+  public void onRead(Person bean, int row, int rowCount) {
+    // work with 
+    
+  }
+});
+
+// select 3
+instance.getPersonDAO().selectCursorListener(new OnReadCursorListener() {
+  
+  @Override
+  public void onRead(Cursor cursor) {
+    // work directly with cursor
+    
+  }
+});
+
+// close database
+instance.close();
+```
