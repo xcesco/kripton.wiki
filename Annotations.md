@@ -11,8 +11,8 @@ You can decorate both class and field with generic and specific-format annotatio
 
 Kripton decorate interface to create SQLite database, DAO and its queries and SharedPreference.
 
- - **[[@BindDataSource|@BindDataSource]** (Android platform): defines a data source based on SQLite database.
- - **[[@BindDao|@BindDao]** (Android platform): defines a DAO to manage a specific database's table.
+ - **[[@BindDataSource|@BindDataSource]]** (Android platform): defines a data source based on SQLite database.
+ - **[[@BindDao|@BindDao]]** (Android platform): defines a DAO to manage a specific database's table.
 
 ##Annotations for fields##
 You can decorate only fields. No setter or getter annotation is defined. You can decorate field regardless its accessor. The annotations are:
