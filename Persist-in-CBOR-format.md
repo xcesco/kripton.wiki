@@ -18,7 +18,7 @@ As default behaviour, `@BindType` annotation persists all public fields and attr
 
 It's supposed that you already include `kripton-android-library` or `kripton-library` in your dependencies.
 
-Before serialize/deserialize java object in YAML format, you need to include `kripton-dataformat-cbor` in project's dependency via maven:
+Before serialize/deserialize java object in CBOR format, you need to include `kripton-dataformat-cbor` in project's dependency via maven:
 ```xml
 <dependency>
   <groupId>com.abubusoft</groupId>
@@ -43,7 +43,7 @@ BinderContext binderContext=KriptonBinder.bind(BinderType.CBOR);
 KriptonByteArrayOutputStream buffer = new KriptonByteArrayOutputStream();
 binderContext.serialize(user, buffer);
 ```
-We can not use `serialize` method that produce directly a string value. We need to use an output stream as target.
+We can not use `serialize` method that produce directly a string value for CBOR format. We need to use an output stream as target.
 
 ### Parse to Java bean instance
 Code to parse CBOR and create a `User` instance:
@@ -52,3 +52,4 @@ Code to parse CBOR and create a `User` instance:
 BinderContext binderContext=KriptonBinder.bind(BinderType.CBOR);
 User user=binderContext.parse(buffer.getByteBufferCopy(), User.class);
 ```
+For CBOR format you can not use parse method with String input parameter, because it's a binary format. We need to use an stream as input.
