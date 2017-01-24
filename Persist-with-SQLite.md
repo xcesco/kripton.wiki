@@ -45,7 +45,15 @@ public interface DaoUser {
 	public List<User> selectById(String name);
 }
 ```
+## Primary key
+Kripton require that every database table has a primary key. For performance reason, table's id have to be of type `long`.
 
+It's possible to define a primary key for a table in differente ways:
+
+ - define in the associated bean a `long `or `Long` field named `id`.
+ - define in the associated bean a `long `or `Long` field annotated with `@BindColumn(columnType=ColumnType.PRIMARY_KEY)`
+
+## Usage
 The Kripton Annotation Processor will generate for us `BindDaoUsercode` and `BindSecurityDataSource` to work with SQLite database. In this way, after run annotation processor to generate classes associated to data source and dao, to work with database we will use this code:
 
 ```java
