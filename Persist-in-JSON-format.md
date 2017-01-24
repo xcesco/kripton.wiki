@@ -1,5 +1,5 @@
 ## JSON format
-The annotation `@BindType` allow to persist a class instance.
+The annotation `@BindType` allows to persist a class instance.
 ```java
 @BindType
 public class User {
