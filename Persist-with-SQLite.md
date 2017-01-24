@@ -2,7 +2,7 @@ There are many ORM or ORM-light libraries. But i want a *really* simple method t
 
 Kritpon uses an annotation processor to generate boilerplate code necessary to interact with SQLite database.
 
-## Setup
+## Kripton initialization
 Before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
 the following code to `Application` class (tipically on method onCreate):
 
