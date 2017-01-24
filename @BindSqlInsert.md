@@ -6,7 +6,7 @@ Allow to insert a bean into database. You can use bean as the unique method para
  - **includePrimaryKey**: Allow to include primary key into INSERT command. **To use only if method have only one parameter and its type is the same of supported bean**.
  - **excludedFields**: properties to exclude into INSERT command. **To use only if method have only one parameter and its type is the same of supported bean**.
 
-### Example
+### Usage
 Suppose we want to persist bean Person defined as follow:
 
 ```java
@@ -42,9 +42,11 @@ public interface PersonDAO {
 
 There are two kind of INSERT: 
 
- - **Case 1 - Method use a bean type parameter**: It's possible define a `INSERT` query with annotation `@BindSqlInsert`. It is possibile to define query parameter simply using method parameter with same name of the bean property. Each method parameter will be use like input parameter for query. The name of parameters will be used to map field bean and then the column name of the associated table. If you specify a return type for methods (like method `insertTwo`), it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the id value of just inserted row. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to bean field. 
+There are two kind of UPDATE: 
 
- - **Case 2 - method use its parameters like bean properties**: The other way to define an `INSERT` query is using a bean as input parameter. You can use attribute value to define which property insert into query or you can use attribute `excludedFields` to avoid to insert some fields, but you can not use both attributes in the same method definition. Values of this attribute will be used like bean property name. At the end of the insert, bean will have id value set to last row id used to insert bean into table. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains same value like row id.
+ - **Raw insert: method parameters are directly used like table column**: all method parameter's name are used are transformed in column with same name. It is possibile define an alias with [[@BindSqlParam|@BindSqlParam]]. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the inserted row's id. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. Moreover, you can use `boolean` as return type, just to receive `true` if insert operation was completed (row id != -1).
+
+ - **Managed bean update: method has only one managed bean as parameter**: method accepts only one managed bean type parameter. It is possible to use `excludedFields` attribute to avoid to update some fields, or you can use `includeFields` attribute to include only specific fields. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains updated rows count, or boolean to receive a true value if insert statement was successfully completed (row id != -1).
 
 For interface `PersonDAO`, Kripton annotation processor will generate the following Person DAO implementation:
 
