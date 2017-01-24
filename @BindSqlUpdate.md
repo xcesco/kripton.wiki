@@ -6,7 +6,7 @@ This annotation allows to update a bean into database. You can use bean as the u
  - **excludedFields**: properties to exclude into UPDATE command. **To use only if method have only one parameter and its type is the same of supported bean**.
  - **where**: where condition.
 
-### Example
+### Usage
 Suppose we want to persist bean Person defined as follow:
 
 ```java
