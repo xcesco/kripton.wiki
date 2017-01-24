@@ -1,0 +1,1 @@
+Kripton support differents type of data format: JSON, CBOR, YAML e (Java) properties are based on [Jackson library](https://github.com/FasterXML/jackson). XML parser/serializer derive from [XML pull](http://xmlpull.org/).
