@@ -1,0 +1,1 @@
+This annotation mark a class like a shared preference. Kripton required all classes annotated with @BindSharedPreferences must have prefix `SharedPreferences` or `Preferences`.
