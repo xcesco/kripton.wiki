@@ -1,7 +1,5 @@
-Obviously Kripton library has different features and many limitations. In next releases, i will try to reduce limits, but some of them will be never removed.
-
 ##Features##
-Kritpon is composed by two runtime-libraries and a java annotation processor. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
+Kritpon is composed by two runtime-libraries (one for Android plaftorm and one for Java plaftform)  and a java annotation processor. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
 
 # Supported field types ##
  - All primitive types (bool, int, long, float, etc..)
@@ -15,10 +13,10 @@ Kritpon is composed by two runtime-libraries and a java annotation processor. An
 
 ## Supported persistence methods ##
 Supported persistence methods are:
- - xml (since 1.0.0)
- - json (since 1.0.0)
- - yaml (since 1.5.0)
- - cbor (since 1.5.0)
+ - XML (since 1.0.0)
+ - JSON (since 1.0.0)
+ - YAML (since 1.5.0)
+ - CBOR (since 1.5.0)
  - (java) properties (since 1.5.0)
  - SQLite (since 1.2.0). Implemented with annotation processor in the compile time
  - Shared preferences (since 1.2.0). Implemented with annotation processor in the compile time.
