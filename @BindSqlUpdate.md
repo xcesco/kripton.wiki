@@ -1,4 +1,4 @@
-Allow to update a bean into database. You can use bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
+This annotation allows to update a bean into database. You can use bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
 
 ### Attributes
 
