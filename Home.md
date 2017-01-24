@@ -1,5 +1,7 @@
 ![logo](https://github.com/xcesco/wikis/blob/master/kripton/logo320_120.png)
 
+[![API](https://img.shields.io/badge/API-16%2B-blue.svg?style=flat)](https://android-arsenal.com/api?level=16)
+
 **Kripton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
 
 For both Java and Android platform, supported persistence format are:
