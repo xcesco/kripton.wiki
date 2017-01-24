@@ -1,4 +1,3 @@
-# Donate
 Kripton is an Open Source Project. You can use it without pay anything. I glad to share my knowledge to improve Android platform development. 
 
 If you like Kripton and you want to support its development, please donate!
