@@ -1,7 +1,14 @@
-##Features##
-Kritpon is composed by two runtime-libraries (one for Android plaftorm and one for Java plaftform)  and a java annotation processor. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
+# Goals #
+Kripton was build with two objectives:
 
-# Supported field types ##
+ - **Create provide a simple and coherent way to persist data** indipendently if you want to store data on file, on a SQLite database or a SharedPreferences.
+ - **Work at max speed**: i want to realize the (or one of the best) persistence library in terms of speed to persist on. You can see [[Benchmark|Performance]] page to have more information about performance. This is obtained with the use the annotation processor.
+ - **Support the highest number of possible formats**: JSON, XML, YAML, CBOR, (Java) properties, SQLite and SharedPreferences.
+
+#Features#
+Kritpon have some runtime-libraries (for Android plaftorm, for Java plaftform)  and a java annotation processor library. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
+
+## Supported field types ##
  - All primitive types (bool, int, long, float, etc..)
  - All simple types (Boolean, String, Byte, Float, Integer, etc..)
  - List collections: if you use List interface, an ArrayList will be used.
@@ -11,15 +18,15 @@ Kritpon is composed by two runtime-libraries (one for Android plaftorm and one f
  - POJO bean type with @BindType annotation
  - Virtually every kind of other type thanks to type adapter you can define and use.
 
-## Supported persistence methods ##
+## Supported persistence formats ##
 Supported persistence methods are:
  - XML (since 1.0.0)
  - JSON (since 1.0.0)
  - YAML (since 1.5.0)
  - CBOR (since 1.5.0)
  - (java) properties (since 1.5.0)
- - SQLite (since 1.2.0). Implemented with annotation processor in the compile time
- - Shared preferences (since 1.2.0). Implemented with annotation processor in the compile time.
+ - SQLite (since 1.2.0). 
+ - Shared preferences (since 1.2.0).
   
 
 ## Platforms ##
@@ -27,11 +34,10 @@ Supported platforms:
  - Android 4.x+ (since 1.0.0)
  - Generic Java 1.7+ platform (since 1.0.0)
 
-
 ###Limits###
-Kripton is a small and simple library. Some its limitations:
+Kripton has some limitations:
 
  - No cyclic support: it's not possible bind object with cyclic references.
  - No complex generic type was tested: for simple and quite complex generic type there should be no problems.
  - In SQLite tables need to have a long primary key.
- - DAO does not support inner join between table.
+ - DAO does not support inner join between table: when you work with SQLite module, a bean entity is associated to a table and a single DAO works with a single table.
