@@ -14,6 +14,7 @@ Kritpon have some runtime-libraries (for Android plaftorm, for Java plaftform)  
  - List collections: if you use List interface, an ArrayList will be used.
  - Set collections: if you use Set inteface, an HashSet will be used.
  - Map collections: if you use Map interface, an HashLinkedMap will be used.
+ - BigDecimal, BigInteger, Calendar, Currency, Locale, Time, TimeZone, Url
  - Array collections
  - POJO bean type with @BindType annotation
  - Virtually every kind of other type thanks to type adapter you can define and use.
