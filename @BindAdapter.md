@@ -1,5 +1,5 @@
 Every supported java type in Kripton has a specific rapresentation in its persisted state.
-This annotation allow to persist a field of a specific type in  can be applied to a public field or a field with getter and setter.
+This annotation allows to persist a field of a specific type in  can be applied to a public field or a field with getter and setter.
 
 For example:
 
