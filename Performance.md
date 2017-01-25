@@ -1,4 +1,4 @@
-Kritpon was build with perfomances in mind. This is the reason that prompted me to use Annotation Processor. As already state, Kripton use [Jackon](https://github.com/FasterXML/jackson) parser/serializer at low level to transform Java bean in persistence format like JSON, CBOR, YAML, PROPERTIES.
+Kritpon was build with perfomance in mind. This is the reason that prompted me to use Annotation Processor. As already state, Kripton use [Jackon](https://github.com/FasterXML/jackson) parser/serializer at low level to transform Java bean in persistence format like JSON, CBOR, YAML, PROPERTIES.
 
 The Xml parser/serializer was copied from [xmlpull.org](http://xmlpull.org/).
 
