@@ -3,6 +3,7 @@ This annotation allows to persist a field of a specific type in  can be applied 
 
 For example:
 
+### Bean
 ```java
 @BindType
 public class Bean {
@@ -30,8 +31,9 @@ Its rapresentation in XML (indented for readibility reasons):
 </bean>
 ```
 
-As you notice, field `date` is persisted like a string `2017-01-23T00:35:24.728Z`. To persist date as a long, just change annotations and write an adapter class named DateAdapter:
+As you notice, field `date` is persisted like a string `2017-01-23T00:35:24.728Z`. To persist date as a long, just change annotations and write an adapter class named `DateAdapter`:
 
+### new version Bean
 ```java
 @BindType
 public class Bean {
@@ -47,7 +49,23 @@ public class Bean {
 }
 ```
 
-Its rapresentation in JSON:
+### DateAdapter
+```java
+public class DateAdapter implements BindTypeAdapter<Date, Long> {
+
+  @Override
+  public Date toJava(Long dataValue) throws Exception {
+    return new Date(dataValue);
+  }
+
+  @Override
+  public Long toData(Date javaValue) throws Exception {
+    return javaValue.getTime();
+  }
+}
+```
+
+Bean's rapresentation in JSON:
 ```json
 {"date":1485132009409,"description":"hello","id":0}
 ```
