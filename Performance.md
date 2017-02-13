@@ -26,32 +26,32 @@ You will find original benchmark demo [LoganSquare/BenchmarkDemo](https://github
 There are some test both for serialization and deserialization. Each test is repeated 20 times. For each library there's a bar. Kripton's bar color is yellow. For each test you will find mediumn, max time and min execution time. The bar rapresents medium values. Lower, obiousily is better.
 
 # Nexus 10 - Android 5.1 (OS API Level 22)
-###Parse result
+###Parse result (lower is better)
 ![Nexus10_parse](https://github.com/xcesco/wikis/blob/master/kripton/Nexus10_parse_1.png)
 
-###Serialize result
+###Serialize result (lower is better)
 ![Nexus10_serialize](https://github.com/xcesco/wikis/blob/master/kripton/Nexus10_serialize_1.png)
 
 # MiPad (it has same tegra soc like Nexus 9) - Android 4.4 (OS API Level 19)
-###Parse result
+###Parse result (lower is better)
 ![MiPad_Parse](https://github.com/xcesco/wikis/blob/master/kripton/mipad_parse_1.png)
 
-###Serialize result
+###Serialize result (lower is better)
 ![MiPad_Serialize](https://github.com/xcesco/wikis/blob/master/kripton/mipad_serialize_1.png)
 
 # Nexus 7 - Android 5.1 (OS API Level 22)
-###Parse result
+###Parse result (lower is better)
 ![Nexus7_parse](https://github.com/xcesco/wikis/blob/master/kripton/nexus7_parse_1.png)
 
-###Serialize result
+###Serialize result (lower is better)
 ![Nexus7_serialize](https://github.com/xcesco/wikis/blob/master/kripton/nexus7_serialize_1.png)
 
 # Samsung S3 Mini - Android 4.1 (OS API Level 16)
-###Parse result
+###Parse result (lower is better)
 ![s3mini_parse_1](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_parse_1.png)
 ![s3mini_parse_2](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_parse_2.png)
 
-###Serialize result
+###Serialize result (lower is better)
 ![s3mini_serialize_1](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_serialize_1.png)
 ![s3mini_serialize_2](https://github.com/xcesco/wikis/blob/master/kripton/s3mini_serialize_2.png)
 
