@@ -5,10 +5,9 @@ To obfuscate your code with Kripton, usually you have to modify `proguard-rules.
 ##############################
 # Kripton Persistence Library
 ##############################
--keepnames @com.abubusoft.kripton.annotation.BindType class *
--keepnames @com.abubusoft.kripton.annotation.BindTypeXml class *
--keepclassmembernames class * { @com.abubusoft.kripton.annotation.Bind *; }
--keepclassmembernames class * { @com.abubusoft.kripton.annotation.BindXml *; }
+-keep class com.abubusoft.kripton.annotation.** { *; }
+-keep @com.abubusoft.kripton.annotation.BindType class ** { *; }
+-keep @com.abubusoft.kripton.annotation.BindMap class ** { *; }
 -dontwarn okio.**
 ```
 
