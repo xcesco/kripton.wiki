@@ -10,7 +10,7 @@ To use Kripton within a maven project, you need to configure the plugin compilat
     <version>1.6.1</version>
   </dependency>
   ...
-</dependecis>
+</dependecies>
 ...
 <build>
   <pluginManagement>
