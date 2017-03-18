@@ -3,7 +3,7 @@
 * [[Introduction|Home]]
 * [[Features|Features]]
 * [[Benchmark|Performance]]
-* [[Support Kritpon|Support Kritpon]]
+* [[Support Kripton|Support Kripton]]
 * [[Setup|IDE configuration]]
  * [[Android Studio|Android Studio configuration]]
  * [[Proguard|Proguard configuration]]
