@@ -1,8 +1,8 @@
 Kritpon was build with perfomance in mind. This is the reason that prompted me to use Annotation Processor. As already state, Kripton use [Jackon](https://github.com/FasterXML/jackson) parser/serializer at low level to transform Java bean in persistence format like JSON, CBOR, YAML, PROPERTIES.
 
-The Xml parser/serializer was copied from [xmlpull.org](http://xmlpull.org/).
+The Xml parser/serializer was taken from [xmlpull.org](http://xmlpull.org/).
 
-At the moment, i test only JSON performance. To accoplish this, i extended benchmark application of [LoganSquare](https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
+At the moment, i test only JSON performance. To accomplish this, i extended benchmark application of [LoganSquare](https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
 
 You will find compiled version of Kripton Benchmark on Play store.
 
