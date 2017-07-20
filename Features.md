@@ -21,11 +21,12 @@ Kritpon have some runtime-libraries (for Android plaftorm, for Java plaftform)  
 
 ## Supported persistence formats ##
 Supported persistence methods are:
- - XML (since 1.0.0)
- - JSON (since 1.0.0)
- - YAML (since 1.5.0)
- - CBOR (since 1.5.0)
- - (java) properties (since 1.5.0)
+ - data format XML (since 1.0.0)
+ - data format JSON (since 1.0.0)
+ - data format YAML (since 1.5.0)
+ - data fromat CBOR (since 1.5.0)
+ - data (java) properties (since 1.5.0)
+ - data format SMILE (since 2.0.0)
  - SQLite (since 1.2.0). 
  - Shared preferences (since 1.2.0).
   
