@@ -33,11 +33,6 @@ Or via gradle
 ```gradle
 compile 'com.abubusoft:kripton-dataformat-yaml:2.0.1'
 ```
-Moreover, you need to registry the YAML context:
-```java
-KriptonBinder.registryBinder(new KriptonYamlContext());
-```
-
 ### Serialize from Java bean instance
 Code to generate an YAML version of `User` instance class:
 ```java
