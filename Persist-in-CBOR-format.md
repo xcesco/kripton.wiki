@@ -23,12 +23,12 @@ Before serialize/deserialize java object in CBOR format, you need to include `kr
 <dependency>
   <groupId>com.abubusoft</groupId>
   <artifactId>kripton-dataformat-cbor</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 Or via gradle
 ```gradle
-compile 'com.abubusoft:kripton-dataformat-cbor:1.5.0'
+compile 'com.abubusoft:kripton-dataformat-cbor:2.0.1'
 ```
 Moreover, you need to registry the CBOR context:
 ```java
