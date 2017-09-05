@@ -2,6 +2,7 @@
 
 * [[Introduction|Home]]
 * [[Features|Features]]
+* [[Credits|Credits]]
 * [[Benchmark|Performance]]
 * [[Support Kripton|Support Kripton]]
 * [[Setup|IDE configuration]]
