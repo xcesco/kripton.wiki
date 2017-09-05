@@ -1,0 +1,19 @@
+Used to manage an URI managed by a content provider path for annotated data source. This annotation can be used only on methods of DAO definition.
+
+To use this annotation on DAO method, there are some constraints to respect.
+
+### Insert constraints
+return type must be the primary key value (an <code>integer</code> or a <code>long</code> or bean value)
+
+### Examples
+What follows is an examples of UPDATE method with a parameter used in content provider too.
+
+```
+@BindContentProviderEntry(path="${bean.id}")
+@BindSqlUpdate(where="id=${bean.id}")
+int updateBean(Person bean);
+```
+
+## Attributes
+* **path**: define the segment path associated to DAO. <strong>Do not insert '/' at beginning of path, it's automatically added.</strong>
+* **multiplicityResult**: define numerosity of result of operation exposed by content provider.
