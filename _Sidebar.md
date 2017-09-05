@@ -26,7 +26,7 @@
   * [[@Bind|@Bind]]
   * [[@BindAdapter|@BindAdapter]]
   * [[@BindColumn|@BindColumn]]
-  * [[@BindContentProvider|@BindContentProvide]]
+  * [[@BindContentProvider|@BindContentProvider]]
   * [[@BindContentProviderEntry|@BindContentProviderEntry]]
   * [[@BindDataSource|@BindDataSource]]
   * [[@BindContentProviderPath|@BindContentProviderPath]]
