@@ -1,1 +1,1 @@
-Marks a parameter as pageSize for SQL results
+Marks a parameter as pageSize for SQL results.
