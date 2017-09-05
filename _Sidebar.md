@@ -39,5 +39,5 @@
   * [[@BindSqlSelect|@BindSqlSelect]]
   * [[@BindSqlUpdate|@BindSqlUpdate]]
   * [[@BindXml|@BindXml]]
-* [[HowTo|HowTo]]
+
 
