@@ -7,7 +7,7 @@ To use Kripton within a maven project, you need to configure the plugin compilat
   <dependency>
     <groupId>com.abubusoft</groupId>
     <artifactId>kripton</artifactId>
-    <version>1.6.1</version>
+    <version>2.0.1</version>
   </dependency>
   ...
 </dependecies>
@@ -27,7 +27,7 @@ To use Kripton within a maven project, you need to configure the plugin compilat
           <path>
             <groupId>com.abubusoft</groupId>
             <artifactId>kripton-processor</artifactId>
-            <version>1.6.1</version>
+            <version>2.0.1</version>
           </path>
         </annotationProcessorPaths>
       </configuration>
