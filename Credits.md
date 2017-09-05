@@ -14,5 +14,5 @@ Kripton offers a wide set of functionality. Itâ€™s written from scratch, but itâ
 
 Without those superb libraries, Kripton will be not possible.
 
-## Used IDE
+## Used IDEs
 Kripton was developed at the beginning with [Eclipse](http://eclipse.org/). Since 2016, development was migrate to [Intellij IDEA](https://www.jetbrains.com/). Thanks to Jetbrains for support open source projects!
