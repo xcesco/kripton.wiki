@@ -1,11 +1,9 @@
-To persist beans with _SharedPreference_, we need to create an container class which rapresents the _SharedPreference_ will persist beans.
+To persist beans with _SharedPreference_, we need to define the class that contains properties that _SharedPreference_ will persist.
 
 Kritpon uses an annotation processor to generate boilerplate code necessary to interact with shared preferences.
 
-Kritpon uses an annotation processor to generate boilerplate code necessary to interact with SQLite database.
-
 ## Kripton initialization
-Before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
+Before use Kripton to persit on shared preferences, an Android app have to initialize Kripton library. To do this, just add
 the following code to `Application` class (tipically on method onCreate):
 
 ```java
@@ -48,7 +46,7 @@ security.edit().putUser(bean).commit();
 There some feature of generated shared preference that we want to underline:
 
  - `BindSecurityPreferences` derives from Shared Preference, so it inherit all its method and its "way of working".
- - `BindSecurityPreferences` a singleton.
+ - `BindSecurityPreferences` is a singleton.
  - `BindSecurityPreferences` contains a [Editor](https://developer.android.com/reference/android/content/SharedPreferences.Editor.html) specialized to work with `SecurityPreferences` fields.
 
 The generated class is:
