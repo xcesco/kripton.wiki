@@ -6,7 +6,7 @@
 * [[Benchmark|Performance]]
 * [[Support Kripton|Support Kripton]]
 * [[Setup|IDE configuration]]
-  * [[Android Studio|Android Studio configuration]]
+* [[Android Studio|Android Studio configuration]]
   * [[Proguard|Proguard configuration]]
   * [[Maven|Maven configuration]]
 * [[Tutorial|Tutorial]]
