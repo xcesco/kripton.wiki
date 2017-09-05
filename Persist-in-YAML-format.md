@@ -31,7 +31,7 @@ Before serialize/deserialize java object in YAML format, you need to include `kr
 ```
 Or via gradle
 ```gradle
-compile 'com.abubusoft:kripton-dataformat-yaml:1.5.0'
+compile 'com.abubusoft:kripton-dataformat-yaml:2.0.1'
 ```
 Moreover, you need to registry the YAML context:
 ```java
