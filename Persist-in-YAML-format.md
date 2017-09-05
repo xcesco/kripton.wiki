@@ -26,7 +26,7 @@ Before serialize/deserialize java object in YAML format, you need to include `kr
 <dependency>
   <groupId>com.abubusoft</groupId>
   <artifactId>kripton-dataformat-yaml</artifactId>
-  <version>1.5.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 Or via gradle
