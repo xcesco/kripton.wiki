@@ -5,7 +5,7 @@ Kripton was build with two objectives:
  - **Work at max speed**: i want to realize the (or one of the best) persistence library in terms of speed to persist on. You can see [[Benchmark|Performance]] page to have more information about performance. This is obtained with the use the annotation processor.
  - **Support the highest number of possible formats**: JSON, XML, YAML, CBOR, (Java) properties, SQLite and SharedPreferences.
 
-#Features#
+# Features #
 Kritpon have some runtime-libraries (for Android plaftorm, for Java plaftform)  and a java annotation processor library. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
 
 ## Supported field types ##
@@ -36,7 +36,7 @@ Supported platforms:
  - Android 4.x+ (since 1.0.0)
  - Generic Java 1.7+ platform (since 1.0.0)
 
-###Limits###
+### Limits ###
 Kripton has some limitations:
 
  - No cyclic support: it's not possible bind object with cyclic references.
