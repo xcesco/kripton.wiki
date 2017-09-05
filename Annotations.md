@@ -1,6 +1,6 @@
 The binding rules are defined through Java annotations. In this section there's a brief description of annotations defined in Kripton.
 
-##Annotations for classes##
+## Annotations for classes ##
 You can decorate both class and field with generic and specific-format annotation. At class declaration's level it's possible to use the following annotation:
 
  - **[[@BindType|@BindType]]**: indicates class is binded. You have to use this annotation if you decorate same class with a specific-format binding annotation (i.e.: **@BindTypeXml**).
