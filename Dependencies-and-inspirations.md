@@ -6,8 +6,8 @@ In this page i want to mention all dependency library that i used in Kripton and
 * [square/javapoet](https://github.com/square/javapoet): it's the base of code generation in Kripton-Annotation-Processor.
 * [https://github.com/google/compile-testing](google/compile-testing): for annotation processor test and development with a little enhancement. See [xcesco/compile-testing](https://github.com/xcesco/compile-testing).
 
-# Supported library
-* [square/retrofit](https://github.com/square/retrofit): i think the best library to create java client for REST service in Android. I wrote Kripton-Retrofit-Converter just to integrate Kripton with this wonderful library.
+# Library integrated with Kripton
+* [square/retrofit](https://github.com/square/retrofit): i think it is the best library to create java client for REST service in Android. I wrote Kripton-Retrofit-Converter to integrate Kripton with this wonderful library.
 
 # Inspiring library
 * [bluelinelabs/LoganSquare](https://github.com/bluelinelabs/LoganSquare): i found this fantastic library after version 1.4.0 of Kripton. It inspired me a lot.
