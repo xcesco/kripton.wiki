@@ -1,4 +1,4 @@
-This annotation decorate an interface to define a DAO interface associated to a database schema. A [DAO](https://it.wikipedia.org/wiki/Data_Access_Object) is associated to Java bean class. Kripton allow you to define what query you'll use, Kripton generate code for you. 
+This annotation decorate a DAO interface associated to a database schema. A [DAO](https://it.wikipedia.org/wiki/Data_Access_Object) is associated to Java bean class. Kripton allow you to define what query you'll use, Kripton generate code for you. 
 
 Every method of a DAO interface have to be marked with one of these annotations: [[@BindSqlInsert|@BindSqlInsert]], [[@BindSqlUpdate|@BindSqlUpdate]], [[@BindSqlSelect|@BindSqlSelect]] and [[@BindSqlDelete|@BindSqlDelete]]
 
