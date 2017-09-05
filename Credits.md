@@ -9,7 +9,7 @@ Kripton offers a wide set of functionality. Itâ€™s written from scratch, but itâ
 * Junit: for test purpose [http://junit.org/junit4/](http://junit.org/junit4/)
 * Roboletric: used to testing purpose. [http://robolectric.org/](http://robolectric.org/)
 * Square/Java poet: used in annotation processor to generate java code [https://github.com/square/javapoet](https://github.com/square/javapoet)
-* Square/Retrofit: is the library which offer generation of REST client service. [http://square.github.io/retrofit/](http://square.github.io/retrofit/)
+* Square/Retrofit: is the library that offers generation of REST client service. [http://square.github.io/retrofit/](http://square.github.io/retrofit/)
 * XML pull parsing: used for xml parsing/serialization [http://xmlpull.org/](http://xmlpull.org/)
 
 Without those superb libraries, Kripton will be not possible.
