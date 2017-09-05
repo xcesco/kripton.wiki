@@ -43,5 +43,7 @@ There is only one annotations that you can use on method parameters:
  - **[[@BindSqlParam|@BindSqlParam]]**: allow to define SQL parameter name.
  - **[[@BindSqlDynamicWhere|@BindSqlDynamicWhere]]**: allow to use a DAO’s method parameter as dynamic part of where clauses in SQL associated to method.
  - **[[@BindSqlDynamicWhereParams|@BindSqlDynamicWhereParams]]**: allow to use a DAO’s method parameter as dynamic parameters of where clauses in SQL associated to method.
+ - **[[@BindSqlDynamicOrderBy|@BindSqlDynamicOrderBy]]**: allows to use a DAO’s method parameter as dynamic part of order by clauses in SQL associated to method.
+ - **[[@BindSqlPageSize|@BindSqlPageSize]]**: marks a parameter as pageSize for SQL results.
 
 
