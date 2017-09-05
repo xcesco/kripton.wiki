@@ -10,3 +10,4 @@ In this section you will found a list of artifacts and where to use them:
  - **kripton-dataformat-cbor**: allow to use CBOR persistence context.
  - **kripton-dataformat-properties**: allow to use (Java) properties persistence context.
  - **kripton-dataformat-yaml**: allow to use YAML persistence context.
+ - **kripton-dataformat-simle**: allow to use SMILE persistence context.
