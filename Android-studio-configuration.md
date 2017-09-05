@@ -7,7 +7,7 @@ Then add annotation processor (1) and dependencies (2), and optionally retrofit 
 dependencies {
     ...
     // annotation processors
-    apt "com.abubusoft:kripton-processor:2.0.1"
+    annotationProcessor"com.abubusoft:kripton-processor:2.0.1"
     ...
     // dependencies
     compile "com.abubusoft:kripton-android-library:2.0.1"
