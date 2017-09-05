@@ -1,7 +1,7 @@
 ## Module's build gradle
 In module app gradle config file you have to add support for apt-plugin at the begin of the file
 
-Then add annotation processor (1) and dependencies (2), and optionally retrofit integration (3)
+Then add annotation processor (1) and dependencies (2) and optionally retrofit integration (3)
 
 ```
 dependencies {
