@@ -2,7 +2,7 @@ Kritpon was build with perfomance in mind. This is the reason that prompted me t
 
 The Xml parser/serializer was taken from [xmlpull.org](http://xmlpull.org/).
 
-At the moment, i test only JSON performance. To accomplish this, i extended benchmark application of [LoganSquare](https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
+At the moment, only JSON performances are tested. To accomplish this, benchmark application of [LoganSquare] was extended (https://github.com/bluelinelabs/LoganSquare) with the aim to evaluate Kripton Performance on different devices.
 
 You will find compiled version of Kripton Benchmark on Play store.
 
