@@ -1,21 +1,5 @@
-## Project's build.gradle
-
-In this file you have to setup support for annotation processor, if you don't already done it
-
-```
-classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
-```
-
-![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_01.png)
-
 ## Module's build gradle
-In module gradle config file you have to add support for apt-plugin at the begin of the file
-
-```
-apply plugin: 'com.neenbedankt.android-apt'
-```
-
-![](https://github.com/xcesco/wikis/blob/master/kripton/android_studio_configuration_02.png)
+In module app gradle config file you have to add support for apt-plugin at the begin of the file
 
 Then add annotation processor (1) and dependencies (2), and optionally retrofit integration (3)
 
@@ -23,11 +7,11 @@ Then add annotation processor (1) and dependencies (2), and optionally retrofit 
 dependencies {
     ...
     // annotation processors
-    apt "com.abubusoft:kripton-processor:1.6.0"
+    apt "com.abubusoft:kripton-processor:2.0.1"
     ...
     // dependencies
-    compile "com.abubusoft:kripton-android-library:1.6.0"
-    compile "com.abubusoft:kripton-retrofit-converter:1.6.0"
+    compile "com.abubusoft:kripton-android-library:2.0.1"
+    compile "com.abubusoft:kripton-retrofit-converter:2.0.1"
     ...
 }
 ```
