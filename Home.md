@@ -14,6 +14,7 @@ For both Java and Android platform, Kripton allows to persist java POJOs on file
 * (Java) properties
 * CBOR
 * YAML
+* SMILE
 
 Moreover, Kriptn has a integration module to [Retrofit library](http://square.github.io/retrofit/) to create REST service client.
 
