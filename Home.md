@@ -5,23 +5,14 @@
 [![maven central](https://maven-badges.herokuapp.com/maven-central/com.abubusoft/kripton/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.abubusoft/kripton)
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-Kripton%20Persistence%20Library-orange.svg?style=flat)](https://android-arsenal.com/details/1/5149)
 
-**Kripton** provides a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces.
+**Kripton** provides, mainly for Android platform, a simple and uniform way to manage the persistence of Java classes through the use of annotations and interfaces in different flavours:
 
-For both Java and Android platform, Kripton allows to persist java POJOs on file system in different data format like:
+* as SQLite Light ORM, implementing DAO pattern
+* as data format converter like JSON, XML, (Java) properties, CBOR, YAML, SMILE
+* as typed Shared Preference
+* as addon for [Retrofit library](http://square.github.io/retrofit/) to create REST service client.
 
-* JSON
-* XML
-* (Java) properties
-* CBOR
-* YAML
-* SMILE
-
-Moreover, Kriptn has a integration module to [Retrofit library](http://square.github.io/retrofit/) to create REST service client.
-
-For Android platform, there are other supported persistence mechanism:
-
-* SQLite database
-* Shared preferences
+For Android platform all kind of persistence mechanism are supported. For generic Java platform, only data format converter and retrofit addon is available.
 
 Kripton use the power of annotation processors that allows to create java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with an uniform and coherent set of annotation and mechanism.
 
