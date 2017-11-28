@@ -22,3 +22,17 @@ Performance is gained thanks to annotation processing and [Jackson library](http
 
 # Supported platforms
 There are two platform: the Android environment and generic Java environment. For each platform there is a version of library.
+
+For generic Java platform use:
+
+`<!-- https://mvnrepository.com/artifact/com.abubusoft/kripton -->`
+`<dependency>`
+    `<groupId>com.abubusoft</groupId>`
+    `<artifactId>kripton</artifactId>`
+    `<version>3.0.2</version>`
+`</dependency>`
+
+For Android platform (in gradle style):
+
+`annotationProcessor 'com.abubusoft:kripton-processor:3.0.2'`
+`implementation 'com.abubusoft:kripton-android-library:3.0.2'`
