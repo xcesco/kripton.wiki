@@ -135,8 +135,8 @@ Next step is define SQLite persistence interface. To bind model class to SQLite,
 
 ### QuickStartDataSource.java
 ```java
-@BindDataSource(dao={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, 
-     AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db", cursor = false)
+@BindDataSource(daoSet={UserDao.class, PostDao.class, CommentDao.class, TodoDao.class, 
+     AlbumDao.class, PhotoDao.class}, fileName = "kripton.quickstart.db")
 public interface QuickStartDataSource {
 }
 ```
