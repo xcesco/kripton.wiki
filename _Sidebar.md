@@ -3,7 +3,7 @@
 * [[Introduction|Home]]
 * [[Features|Features]]
 * [[Credits|Credits]]
-* [[Benchmark|Benchmark]]
+* [[Benchmarks|Benchmarks]]
   * [[JSON converter|PerformanceJSON]]
   * [[SQLite ORM|PerformanceORM]]
 * [[Support Kripton|Support Kripton]]
