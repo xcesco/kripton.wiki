@@ -37,7 +37,12 @@ I used the following device, each one with different Android version:
 Before run tests, airplane mode is selected for devices. 
 
 ## Results
-Results are misured in milliseconds. Lower results are better. Every row contains result for a specific library. Every columns rapresents time misured for each kind of benchmark. For greenDAO in the query indexed i can not found the benchmark. For every device except the Mipad (Android 4.4.4) i was able to monito memory usage too. I report min and max value in the last two columns of each tables.
+Results are misured in milliseconds. Lower results are better. Every row contains result for a specific library. Every columns rapresents time misured for each kind of benchmark. For greenDAO in the query indexed i can not found the benchmark. For every device except the Mipad (Android 4.4.4) i was able to monitor memory usage too. I report min and max value in the last two columns of each tables.
+
+Numbers does not be read as absolute values: it is better to compare, on specific device and Android version, number of one library to other ones.
+
+For each device i create some graphs.
+
 
 ### Mipad (android 4.4.4)
 | mipad   (android 4.4.4) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
