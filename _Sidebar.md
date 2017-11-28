@@ -5,7 +5,7 @@
 * [[Credits|Credits]]
 * [[Benchmarks|Benchmarks]]
   * [[JSON converter|PerformanceJSON]]
-  * [[SQLite ORM|PerformanceORM]]
+  * [[SQLite ORM|Benchmarks for SQLite ORM]]
 * [[Support Kripton|Support Kripton]]
 * [[Setup|IDE configuration]]
   * [[Android Studio|Android Studio configuration]]
