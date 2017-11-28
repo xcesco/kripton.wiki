@@ -3,3 +3,6 @@ Kripton cover a wide range of kind of persistence. Since now, i was focused on t
 As you will see in results, Kripton is not the winner in every competion, but it as quite good performance in every kind of comparison.
 
 Performance plus features make Kripton Persistence Library a good library to cover almost every data persistence needed during Android development.
+
+    * [[JSON|Persist in JSON format]]
+    * [[XML|Persist in XML format]]
