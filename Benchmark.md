@@ -4,5 +4,5 @@ As you will see in results, Kripton is not the winner in every competion, but it
 
 Performance plus features make Kripton Persistence Library a good library to cover almost every data persistence needed during Android development.
 
-* [[JSON|Persist in JSON format]]
-* [[XML|Persist in XML format]]
+* [[JSON converter performance|Persist in JSON format]]
+* [[ORM performance|Persist as SQLite ORM]]
