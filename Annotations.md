@@ -3,7 +3,7 @@ The binding rules are defined through Java annotations. In this section there's 
 ## Annotations for classes ##
 You can decorate both class and field with generic and specific-format annotation. At class declaration's level it's possible to use the following annotation:
 
- - **[[@BindType|@BindType]]**: allows to Kripton to manage a POJO. Given a class <name> generate a <name>PersonBindMap class..
+ - **[[@BindType|@BindType]]**: allows to Kripton to manage a POJO. Given a class `{name}` generate a `{name}BindMap` class..
  - **[[@BindTable|@BindTable]]** (Android platform): allows to customize table generation associated to class.
  - **[[@BindSharedPreferences|@BindSharedPreferences]]** (Android platform): allow to create a Shared Preference linked to annotated Java class.
 
