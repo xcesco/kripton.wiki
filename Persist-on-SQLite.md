@@ -6,7 +6,7 @@ Kripton persistence libray allows to manage persistence on SQLite database imple
 * a Data Access Object implementation: this contains all boilerplate code that Kripton annotation processor will generate for us.
 
 ## Kripton initialization
-Once done kripton library setup, before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
+Once done [Kripton Library setup](Android-studio-configuration), before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
 the following code to `Application` class (tipically on method `onCreate`):
 
 ```java
