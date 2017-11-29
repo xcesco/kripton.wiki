@@ -23,7 +23,7 @@
   * [[YAML|Persist in YAML format]]
   * [[(Java) Properties|Persist in (Java) Properties]]
   * [[CBOR|Persist in CBOR format]]
-* [[SQLite ORM|Persist with SQLite]] 
+* [[SQLite ORM|Persist on SQLite]] 
   * [[Model, datasource and DAO|Model, datasource and DAO]]
   * [[Query definition|Query definition]]
   * [[Query execution, transaction and batch|Query execution, transaction and batch]]
