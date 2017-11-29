@@ -1,7 +1,7 @@
-### Nexus 10 (android 5.0.1)
+### Galaxy J5 (android 6.0.1)
 On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list.
 
-| Galaxy   J5 (android 6.0.1) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
+| Galaxy J5 (android 6.0.1) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
 |-----------------------------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
 | greenDAO                    | 549          | 784          | 413        | 36           | 16            |               | 1698              | 1756              |
 | dbflow                      | 569          | 6603         | 658        | 43           | 20            | 7272          | 1585              | 2498              |
