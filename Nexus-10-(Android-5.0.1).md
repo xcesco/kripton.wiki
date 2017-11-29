@@ -24,17 +24,3 @@ On this device, **Kripton wins 5/7**. I excluded batch access because this test 
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/android5.0-one-update.png)
 
-### Result comparison
-At last, for each result i take best result and i compare Kripton result with it. In the following table it is summarize the results. Note that the difference is in percentage (50% state for: the library in this row is 50% slower than best performance in this benchmark). The best result is 0%, it states that this is the best performance in those kind of test.
-
-|          | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
-|----------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
-| greenDAO | 0%           | 6%           | 0%         | 16%          | 100%          |               | 538%              | 593%              |
-| dbflow   | 1%           | 690%         | 60%        | 760%         | 67%           | 1627%         | 520%              | 631%              |
-| kripton  | 24%          | 0%           | 29%        | 733%         | 0%            | 0%            | 0%                | 0%                |
-| room     | 1%           | 4%           | 0%         | 733%         | 100%          | 57%           | 554%              | 628%              |
-| requery  | 83%          | 322%         | 93%        | 3767%        | 107%          | 121%          | 570%              | 636%              |
-| sqlite   | 72%          | 145%         | 8%         | 67%          | 9%            | 0%            | 0%                | 6%                |
-| ormlite  | 14%          | 0%           | 68%        | 0%           | 0%            | 41%           | 16%               | 0%                |
-
-![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/android5.0-difference.png)
