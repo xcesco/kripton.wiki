@@ -1,4 +1,6 @@
 ### Mipad (android 4.4.4)
+On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list.
+
 | mipad   (android 4.4.4) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
 |-------------------------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
 | greenDAO                | 603          | 817          | 318        | 4.5          | 72            |               | 4458              | 4809              |
