@@ -23,18 +23,3 @@ On this device, **Kripton wins 5/7**. I excluded batch access because this test 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/android7.1-one-create.png)
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/android7.1-one-update.png)
-
-### Result comparison
-At last, for each result i take best result and i compare Kripton result with it. In the following table it is summarize the results. Note that the difference is in percentage (50% state for: the library in this row is 50% slower than best performance in this benchmark). The best result is 0%, it states that this is the best performance in those kind of test.
-
-|          | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
-|----------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
-| greenDAO | 21%          | 29%          | 0%         | 0%           | 84%           |               | 327%              | 429%              |
-| dbflow   | 0%           | 754%         | 115%       | 100%         | 74%           | 1264%         | 290%              | 532%              |
-| kripton  | 17%          | 0%           | 63%        | 500%         | 0%            | 0%            | 0%                | 0%                |
-| room     | 1%           | 1%           | 0%         | 200%         | 11%           | 54%           | 340%              | 457%              |
-| requery  | 65%          | 331%         | 125%       | 3900%        | 84%           | 141%          | 369%              | 503%              |
-| sqlite   | 84%          | 146%         | 2%         | 0%           | 0%            | 0%            | 0%                | 8%                |
-| ormlite  | 23%          | 0%           | 159%       | 0%           | 42%           | 52%           | 6%                | 0%                |
-
-![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/android7.1-difference.png)
