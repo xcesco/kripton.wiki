@@ -29,7 +29,7 @@
   * [[Query definition|Query definition]]
   * [[Query execution, transaction and batch|Query execution, transaction and batch]]
   * [[SQL logging|SQL logging]]
-  * [[RX Support|RX Support]]
+  * [[RX Support|Reactive programming with RxJava Support]]
   * [[SQL Advanced features|SQL Advanced features]]
   * [[Schema and database migration|Schema and database migration]]
 * [[SharedPreferences|Persist with SharedPreferences]]
