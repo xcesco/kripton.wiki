@@ -24,7 +24,6 @@
   * [[(Java) Properties|Persist in (Java) Properties]]
   * [[CBOR|Persist in CBOR format]]
 * [[SQLite ORM|Persist with SQLite]] 
-  * [[SQLite ORM|Kripton ORM]] 
   * [[Model, datasource and DAO|Model, datasource and DAO]]
   * [[Query definition|Query definition]]
   * [[Query execution, transaction and batch|Query execution, transaction and batch]]
