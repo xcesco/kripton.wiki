@@ -25,7 +25,7 @@ public class User  {
 }
 ```
 
-It is possible use [@BindType](@BindType) instead of @BindTable
+It is possible use [@BindType](@BindType) instead of [@BindTable](@BindTable) 
 
 The SQLite data source definition is done with a simple interface:
 
