@@ -4,7 +4,7 @@ Kritpon uses an annotation processor to generate boilerplate code necessary to i
 
 ## Kripton initialization
 Before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
-the following code to `Application` class (tipically on method onCreate):
+the following code to `Application` class (tipically on method `onCreate`):
 
 ```java
 // set context for Kripton Library
