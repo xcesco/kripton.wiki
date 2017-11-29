@@ -1,4 +1,4 @@
-Reactive programming is one of trend of this moment. If you want to get more information about it just visit the following site:
+Reactive programming is one of programming trends of this moment. If you want to get more information about it just visit the following site:
 
 * [RxJava](https://github.com/ReactiveX/RxJava)
 * [Vogella tutorial](http://www.vogella.com/tutorials/RxJava/article.html)
