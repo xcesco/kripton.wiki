@@ -1,5 +1,5 @@
 ### Nexus 6 (Android 7.1.1)
-This device has kripted file system. This is the reason, i think, because thid device has worst benchmark results respect Galaxy J5 that is a lower performant device.
+On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list. This device has kripted file system. This is the reason, i think, because thid device has worst benchmark results respect Galaxy J5 that is a lower performant device.
 
 | Nexus 6   (android 7.1.1) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE | Mem min | Mem max |
 |---------------------------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|---------|---------|
