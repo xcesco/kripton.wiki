@@ -8,7 +8,7 @@ The main scope of Rx library is simplify asynchronous tasks. In Android platform
 Kripton library contains suppports AsyncTask and Rx too. When you want to enable Rx supports in SQLite you have to:
 
 * add in gradle configuration Rx library references:
-```java
+```
 dependencies {
  implementation 'io.reactivex.rxjava2:rxjava:2.1.5'
  implementation 'io.reactivex.rxjava2:rxandroid:2.0.1'
