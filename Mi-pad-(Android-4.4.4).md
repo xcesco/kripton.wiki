@@ -1,5 +1,7 @@
 ### Mipad (android 4.4.4)
-On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list.
+On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list. 
+
+Values are time (ms). Lower value in all diagrams is better result.
 
 | mipad   (android 4.4.4) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
 |-------------------------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
