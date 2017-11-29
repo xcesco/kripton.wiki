@@ -6,10 +6,12 @@
 * [[Benchmarks|Benchmarks]]
   * [[JSON converter|PerformanceJSON]]
   * [[SQLite ORM|Benchmarks for SQLite ORM]]
-    * [[Android 4.4.4|Mi pad (Android 4.4.4)]]
-    * [[Android 5.0.1|Nexus 10 (Android 5.0.1)]]
-    * [[Android 6.0.1|Galaxy J5 (Android 6.0.1)]]
     * [[Android 7.1.1|Nexus 6 (Android 7.1.1)]]
+    * [[Android 6.0.1|Galaxy J5 (Android 6.0.1)]]
+    * [[Android 5.0.1|Nexus 10 (Android 5.0.1)]]
+    * [[Android 4.4.4|Mi pad (Android 4.4.4)]]
+
+
 * [[Support Kripton|Support Kripton]]
 * [[Setup|IDE configuration]]
   * [[Android Studio|Android Studio configuration]]
