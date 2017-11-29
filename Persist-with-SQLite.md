@@ -92,3 +92,29 @@ dataSource.execute(new Transaction() {
   }			 
 });
 ```
+
+Or, if use Java 8 source code level
+
+```java
+final User user=new User();
+...
+BindSecurityDataSource dataSource=BindSecurityDataSource.instance();		
+dataSource.execute(daoFactory -> {
+    daoFactory.getDaoUser().insert(user);
+    return TransactionResult.COMMIT;
+  }			 
+});
+```
+
+You can also use batch mode, that is similar to transaction mode, with the difference that batch mode does not use transaction to do operation, simply the operations grouped share same connection.
+
+```java
+final User user=new User();
+...
+BindSecurityDataSource dataSource=BindSecurityDataSource.instance();		
+dataSource.executeBatch(daoFactory -> {
+    daoFactory.getDaoUser().insert(user);
+    return null;
+  }			 
+});
+```
