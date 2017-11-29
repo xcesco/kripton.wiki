@@ -1,6 +1,8 @@
 ### Nexus 10 (android 5.0.1)
 On this device, **Kripton wins 5/7**. I excluded batch access because this test simply iterate over list.
 
+Values are time (ms). Lower value in all diagrams is better result.
+
 | Nexus 10 (android 5.0.1) | BATCH CREATE | BATCH UPDATE | BATCH READ | BATCH ACCESS |  BATCH DELETE | QUERY INDEXED | ONE BY ONE CREATE | ONE BY ONE UPDATE |
 |----------------------------|--------------|--------------|------------|--------------|---------------|---------------|-------------------|-------------------|
 | greenDAO                   | 466          | 641          | 357        | 29           | 30            |               | 8149              | 7940              |
