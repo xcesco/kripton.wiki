@@ -1,7 +1,7 @@
 Reactive programming is one of trend of this moment. If you want to get more information about it just visit the following site:
 
-[RxJava](https://github.com/ReactiveX/RxJava)
-[Vogella tutorial](http://www.vogella.com/tutorials/RxJava/article.html)
+* [RxJava](https://github.com/ReactiveX/RxJava)
+* [Vogella tutorial](http://www.vogella.com/tutorials/RxJava/article.html)
 
 The main scope of Rx library is simplify asynchronous tasks. In Android platform development, Rx library is a valid replacement of AsynchTask.
 
@@ -23,7 +23,51 @@ public interface ContactDataSource {
 ```
 
 ## And now?
-Once Rx Kripton support is enabled, when a datasource is generated, 
+Once Rx Kripton support is enabled, when a datasource is generated, it contains:
+
+* A subject for each table: this feature allows to register an async listener to monitor table changes. When an insert/update/delete operation is executed on the associated table, an event was fired. This event is trapped by subject.
+* Executed methods to execute transaction or simply batch operations with Observable, Flowable, Single, Maybe.
+
+## Examples
+Just for example. Suppose we have an application that manages Contact. So, we have to create a Contact entity, Dao Contact interface and Data Source interface.
+
+Contact.class
+```
+@BindTable
+public class Contact {
+    public long id;
+    public String name;
+    public String surname;
+}
+```
+
+The dao interface `DaoContact.class`
+```
+public interface ContactDao {
+    @BindSqlInsert
+    void insert(Contact bean);
+
+    @BindSqlUpdate(where="id=${bean.id}")
+    void update(Contact bean);
+
+    @BindSqlDelete(where="id=${bean.id}")
+    void delete(Contact bean);
+
+    @BindSqlSelect(where="id=${id}")
+    Contact selectById(long id);
+
+    @BindSqlSelect
+    List<Contact> selectAll();
+}
+```
+
+And `ContactDataSource.class`
+
+```
+@BindDataSource(daoSet = {ContactDao.class}, fileName = "contact.db", rx = true)
+public interface ContactDataSource {
+}
+```
 
 
 
