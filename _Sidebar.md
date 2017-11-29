@@ -32,7 +32,7 @@
   * [[RX Support|Reactive programming with RxJava Support]]
   * [[SQL Advanced features|SQL Advanced features]]
   * [[Schema and database migration|Schema and database migration]]
-  * [[Examples|SQLite examples]]
+  * [[Samples|SQLite samples]]
 * [[SharedPreferences|Persist with SharedPreferences]]
 * [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
 * [[Which JAR?|Which JAR?]]
