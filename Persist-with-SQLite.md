@@ -25,7 +25,7 @@ public class User  {
 }
 ```
 
-It is possible use [@BindType](@BindType) instead of [@BindTable](@BindTable) 
+It is also possible use [@BindType](@BindType) instead of [@BindTable](@BindTable).
 
 The SQLite data source definition is done with a simple interface:
 
@@ -58,7 +58,7 @@ public interface DaoUser {
 }
 ```
 ## Primary key
-Kripton require that every database table has a primary key. For performance reason, table's id have to be of type `long`.
+**Kripton requires that every database table has a primary key**. For performance reason, table's id have to be of type `long`.
 
 It's possible to define a primary key for a table in differente ways:
 
@@ -66,13 +66,16 @@ It's possible to define a primary key for a table in differente ways:
  - define in the associated bean a `long `or `Long` field annotated with `@BindColumn(columnType=ColumnType.PRIMARY_KEY)`
 
 ## Usage
-The Kripton Annotation Processor will generate for us `DaoUsercodeImpl` and `BindSecurityDataSource` to work with SQLite database. In this way, after run annotation processor to generate classes associated to data source and dao, to work with database we will use this code:
+Given `DaoUser` DAO and `SecurityDataSource` interfaces, Kripton Annotation Processor will generate for us `DaoUsercodeImpl` and `BindSecurityDataSource` to work with SQLite database. In this way, after run annotation processor to generate classes associated to data source and dao, to work with database we will use this code:
 
 ```java
-final User user=new User();
 ...
-BindSecurityDataSource dataSource=BindSecurityDataSource.instance();
-dataSource.getDaoUser().insert(user);		
+// automatically open and close database connection
+try (BindSecurityDataSource dataSource=BindSecurityDataSource.open()) {
+  final User user=new User();
+
+  dataSource.getDaoUser().insert(user);		
+}
 ```
 
 Or, if you need to work with transaction:
@@ -83,13 +86,9 @@ final User user=new User();
 BindSecurityDataSource dataSource=BindSecurityDataSource.instance();		
 dataSource.execute(new Transaction() {			
   @Override
-  public boolean onExecute(BindSecurityDaoFactory daoFactory) {
+  public TransactionResult onExecute(BindSecurityDaoFactory daoFactory) {
     daoFactory.getDaoUser().insert(user);
-    return true;
-  }
-			
-  @Override
-  public void onError(Throwable e) {
-  }
+    return TransactionResult.COMMIT;
+  }			 
 });
 ```
