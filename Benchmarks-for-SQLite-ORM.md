@@ -92,7 +92,7 @@ This device has kripted file system. This is the reason, i think, because thid d
 | sqlite                    | 1975         | 3170         | 721        | 2            | 19            | 629           | 4935              | 5082              | 11      | 12      |
 | ormlite                   | 2169         | 3183         | 1867       | 2            | 27            | 954           | 5219              | 4712              | 10      | 39      |
 
-In the following subsection there are some graphs about this number:
+In the following subsection there are some graphs about this numbers:
 
 * [[Android 7.1.1|Nexus 6 (Android 7.1.1)]]
 * [[Android 6.0.1|Galaxy J5 (Android 6.0.1)]]
