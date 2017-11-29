@@ -24,11 +24,27 @@ If project uses [Retrofit](https://square.github.io/retrofit/), you need to conf
 -keepattributes Exceptions
 -keepattributes *Annotation*
 
+#
+# https://stackoverflow.com/questions/33047806/proguard-duplicate-definition-of-library-class
+#
+-dontnote android.net.http.*
+-dontnote org.apache.commons.codec.**
+-dontnote org.apache.http.**
+
+#
+# https://github.com/square/okhttp/issues/3355
+#
+-dontwarn okio.**
+-dontwarn com.squareup.okhttp3.**
+-keep class com.squareup.okhttp3.** { *; }
+-keep interface com.squareup.okhttp3.* { *; }
+-dontwarn javax.annotation.Nullable
+-dontwarn javax.annotation.ParametersAreNonnullByDefault
+
 -keepattributes RuntimeVisibleAnnotations
 -keepattributes RuntimeInvisibleAnnotations
 -keepattributes RuntimeVisibleParameterAnnotations
 -keepattributes RuntimeInvisibleParameterAnnotations
-
 -keepattributes EnclosingMethod
 
 -keepclasseswithmembers class * {
