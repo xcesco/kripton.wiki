@@ -15,7 +15,7 @@ KriptonLibrary.init(this);
 The bean to persist with SQLite database is defined in this manner:
 
 ```java
-@BindType
+@BindTable
 public class User  {
     public long id;
     public String email;
@@ -24,6 +24,8 @@ public class User  {
     public String username;
 }
 ```
+
+It is possible use [@BindType](@BindType) instead of @BindTable
 
 The SQLite data source definition is done with a simple interface:
 
