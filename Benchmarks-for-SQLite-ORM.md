@@ -91,3 +91,10 @@ This device has kripted file system. This is the reason, i think, because thid d
 | requery                   | 1770         | 5486         | 1592       | 80           | 35            | 1031          | 5438              | 5419              | 15      | 36      |
 | sqlite                    | 1975         | 3170         | 721        | 2            | 19            | 629           | 4935              | 5082              | 11      | 12      |
 | ormlite                   | 2169         | 3183         | 1867       | 2            | 27            | 954           | 5219              | 4712              | 10      | 39      |
+
+In the following subsection there are some graphs about this number:
+
+* [[Android 7.1.1|Nexus 6 (Android 7.1.1)]]
+* [[Android 6.0.1|Galaxy J5 (Android 6.0.1)]]
+* [[Android 5.0.1|Nexus 10 (Android 5.0.1)]]
+* [[Android 4.4.4|Mi pad (Android 4.4.4)]]
