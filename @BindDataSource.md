@@ -22,9 +22,9 @@ public interface SampleDataSource {
 }
 ```
 
-With this interface it is defined a data source name `Sample` and is referred a DAO named `DaoChannel`.
+With this interface it is defined a data source name `SampleDataSource ` and is referred a DAO named `PersonDao`.
 
-When Kripton annotation processor process interface `SampleDataSource`, it generate a class name `BindSampleDataSource` similar to:
+When Kripton annotation processor process interface `SampleDataSource `, it generate a class name `BindSampleDataSource ` similar to:
 
 ```java
 /**
