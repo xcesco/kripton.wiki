@@ -346,28 +346,28 @@ public class BindSampleDataSource extends AbstractDataSource implements BindSamp
 }
 ```
 
-Generated data source class derives from [AbstractDataSource](https://github.com/xcesco/kripton/blob/master/KriptonAndroidLibrary/src/main/java/com/abubusoft/kripton/android/sqlite/AbstractDataSource.java) that derive from [SQLiteOpenHelper](http://grepcode.com/file/repository.grepcode.com/java/ext/com.google.android/android/5.1.1_r1/android/database/sqlite/SQLiteOpenHelper.java).
+Generated data source class derived from [AbstractDataSource](https://github.com/xcesco/kripton/blob/master/KriptonAndroidLibrary/src/main/java/com/abubusoft/kripton/android/sqlite/AbstractDataSource.java) that derive from [SQLiteOpenHelper](http://grepcode.com/file/repository.grepcode.com/java/ext/com.google.android/android/5.1.1_r1/android/database/sqlite/SQLiteOpenHelper.java).
 
 ### Usage
 To use a data source in a client application, just retrieve a reference to singleton instance of data source
 
 ```java
-BindDummy01DataSource dataSource = BindDummy01DataSource.instance();
+BindSampleDataSource dataSource = BindSampleDataSource .instance();
 ```
 
 To execute a transaction, just invoke the following code
 ```java
-dataSource.execute(new SimpleTransaction() {
+dataSource.execute(new Transaction() {
 
   @Override
-  public boolean onExecute(BindDummy01DaoFactory daoFactory) {
-    DaoChannelImpl dao = daoFactory.getDaoChannel();
+  public TransationResultonExecute(BindSampleDaoFactory daoFactory) {
+    DaoPersonImpl dao = daoFactory.getPersonDao();
 
     long result = dao.insertRaw1("test", 52);
     dao.insertRaw2("test2", 23)
     
     // commit transaction
-    return true;
+    return TransationResult.COMMIT;
   }
 
 });
@@ -376,6 +376,6 @@ dataSource.execute(new SimpleTransaction() {
 If you want to use directly dao without a transaction just retrieve DAO implementation from data source
 
 ```java
-DaoChannelImpl dao=dataSource.getDaoChannel();
+PersonDaoImpl dao=dataSource.getPersonDao();
 dao.insertRaw1("test", 52);
 ```
