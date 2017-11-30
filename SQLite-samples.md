@@ -8,7 +8,3 @@ Show how to simply create two model object and its two dao interfaces. Code is [
 ### 02. Compact SQL
 In this sample it is tested how Kripton allows to define SQL simply defining needed parts of SQL and not all the entire SQL statemtents. This kind of SQL is called **compact mode**. SQL is defined using classes and attributes name instead of table and column names.
 
-### execute & batch
-### Async
-### Rx
-
