@@ -37,6 +37,6 @@ For generic Java platform use:
 For Android platform (in gradle style):
 
 ```
-annotationProcessor 'com.abubusoft:kripton-processor:3.0.2'
-implementation 'com.abubusoft:kripton-android-library:3.0.2'
+annotationProcessor 'com.abubusoft:kripton-processor:3.1.0'
+implementation 'com.abubusoft:kripton-android-library:3.1.0'
 ```
