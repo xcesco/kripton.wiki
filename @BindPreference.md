@@ -3,4 +3,4 @@ This annotation allow to specify behaviour for specific field when it is persist
 ## Attributes
 
  - **enabled**: if true, means field must bind persisted on shared preferences.
- - **name**: preference name. Default name is attribute name.
+ - **value**: preference name. Default name is attribute name.
