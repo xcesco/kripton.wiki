@@ -10,8 +10,8 @@ dependencies {
     annotationProcessor"com.abubusoft:kripton-processor:3.1.0"
     ...
     // dependencies
-    compile "com.abubusoft:kripton-android-library:3.1.0"
-    compile "com.abubusoft:kripton-retrofit-converter:3.1.0"
+    implementation "com.abubusoft:kripton-android-library:3.1.0"
+    implementation "com.abubusoft:kripton-retrofit-converter:3.1.0"
     ...
 }
 ```
