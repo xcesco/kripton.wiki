@@ -22,11 +22,11 @@ The bean to persist with SQLite database is defined in this manner:
 ```java
 @BindTable
 public class User  {
-    public long id;
-    public String email;
-    public String name;
-    public String surname;
-    public String username;
+  public long id;
+  public String email;
+  public String name;
+  public String surname;
+  public String username;
 }
 ```
 
@@ -46,20 +46,20 @@ In the datasource definition there is a DAO definition named `DaoUser`. This DAO
 ```java
 @BindDao(User.class)
 public interface DaoUser {
-	@BindSqlInsert
-	public long insert(User bean);
+  @BindSqlInsert
+  public long insert(User bean);
 	
-	@BindSqlUpdate
-	public long update(User bean);
+  @BindSqlUpdate
+  public long update(User bean);
 	
-	@BindSqlDelete(where="id=${id}")
-	public long delete(long id);
+  @BindSqlDelete(where="id=${id}")
+  public long delete(long id);
 	
-	@BindSqlSelect(where="id=${id}")
-	public User selectById(long id);
+  @BindSqlSelect(where="id=${id}")
+  public User selectById(long id);
 	
-	@BindSqlSelect(where =" name=${name}")
-	public List<User> selectById(String name);
+  @BindSqlSelect(where =" name=${name}")
+  public List<User> selectById(String name);
 }
 ```
 ## Primary key
