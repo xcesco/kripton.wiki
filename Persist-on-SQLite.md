@@ -1,9 +1,9 @@
 There are many ORM or ORM-light libraries. But i want a *really* simple method to work with SQLite. To work with SQLite means you need to define the database and methods, grouped by DAO to work with bean types supported.
 
 Kripton persistence libray allows to manage persistence on SQLite database implementing [Dao pattern](https://www.tutorialspoint.com/design_pattern/data_access_object_pattern.htm). As state in definition of DAO pattern, there are:
-* a Data Access Object interface: This interface defines the standard operations to be performed on a model object(s).
-* a Model Object: is a simple POJO containing get/set methods to store data retrieved using DAO class.
-* a Data Access Object implementation: this contains all boilerplate code that Kripton annotation processor will generate for us.
+* a **Data Access Object interface**: This interface defines the standard operations to be performed on a model object(s).
+* a **Model Object**: is a simple POJO containing get/set methods to store data retrieved using DAO class.
+* a **Data Access Object implementation**: this contains all boilerplate code that Kripton annotation processor will generate for us.
 
 ## Kripton initialization
 Once done [Kripton Library setup](Android-studio-configuration), before use Kripton to persit on SQLite database, an Android app have to initialize Kripton library. To do this, just add
