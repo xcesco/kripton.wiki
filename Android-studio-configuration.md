@@ -7,11 +7,11 @@ Then add annotation processor (1) and dependencies (2) and optionally retrofit i
 dependencies {
     ...
     // annotation processors
-    annotationProcessor"com.abubusoft:kripton-processor:3.1.0"
+    annotationProcessor"com.abubusoft:kripton-processor:3.5.0"
     ...
     // dependencies
-    implementation "com.abubusoft:kripton-android-library:3.1.0"
-    implementation "com.abubusoft:kripton-retrofit-converter:3.1.0"
+    implementation "com.abubusoft:kripton-android-library:3.5.0"
+    implementation "com.abubusoft:kripton-retrofit-converter:3.5.0"
     ...
 }
 ```
