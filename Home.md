@@ -30,13 +30,13 @@ For generic Java platform use:
 <dependency>
     <groupId>com.abubusoft</groupId>
     <artifactId>kripton</artifactId>
-    <version>3.1.0</version>`
+    <version>3.5.0</version>`
 </dependency>
 ```
 
 For Android platform (in gradle style):
 
 ```
-annotationProcessor 'com.abubusoft:kripton-processor:3.1.0'
-implementation 'com.abubusoft:kripton-android-library:3.1.0'
+annotationProcessor 'com.abubusoft:kripton-processor:3.5.0'
+implementation 'com.abubusoft:kripton-android-library:3.5.0'
 ```
