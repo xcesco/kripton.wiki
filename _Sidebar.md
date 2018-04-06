@@ -45,6 +45,7 @@
 * [[BindDisabled|@BindDisabled]]
 * [[BindType|@BindType]]
 * [[BindXml|@BindXml]]
+* [[BindTypeVariables|@BindTypeVariables]]
 
 ## Annotations for SQLite ORM
 * [[BindColumn|@BindColumn]]
