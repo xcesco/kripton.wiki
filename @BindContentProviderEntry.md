@@ -9,9 +9,34 @@ return type must be the primary key value (an <code>integer</code> or a <code>lo
 What follows is an example of UPDATE method with a parameter used in content provider too.
 
 ```java
-@BindContentProviderEntry(path="${bean.id}")
-@BindSqlUpdate(where="id=${bean.id}")
-int updateBean(Person bean);
+@BindContentProviderPath(path = "cheese")
+@BindDao(Cheese.class)
+public interface CheeseDao {
+
+    @BindSqlSelect(fields="count(*)")
+    int count();
+
+    @BindContentProviderEntry
+    @BindSqlInsert
+    long insert(Cheese cheese);
+
+    @BindContentProviderEntry()
+    @BindSqlSelect
+    List<Cheese> selectAll();
+
+    @BindContentProviderEntry(path = "${id}")
+    @BindSqlSelect(where ="id=${id}")
+    Cheese selectById(long id);
+
+    @BindContentProviderEntry(path = "${id}")
+    @BindSqlDelete(where ="id=${id}")
+    int deleteById(long id);
+
+    @BindContentProviderEntry(path = "${cheese.id}")
+    @BindSqlUpdate(where="id=${cheese.id}")
+    int update(Cheese cheese);
+
+}
 ```
 
 ## Attributes
