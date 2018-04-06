@@ -27,3 +27,10 @@ And XML rapresentation is:
 ```
 
 As you can note, id field is not persisted on JSON or XML.
+
+## Attributes
+
+ - **elementTag**:
+ - **elementTag**:
+ - **elementTag**:
+ - **elementTag**:
