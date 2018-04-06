@@ -108,3 +108,8 @@ Every context can be used only if you include relative dependencies:
  - **kripton-dataformat-yaml** for YAML format
  - **kripton-dataformat-properties** for (Java) properties
  - **kripton-dataformat-cbor** for CBOR format
+ - **kripton-dataformat-smile** for SMILE format
+
+### Attributes
+* value: Name of the element. For XML it's the tag name. For JSON it has no use. For Property format, it's the name of the property
+* allFields: All fields are bound, for each kind of binding.
