@@ -40,9 +40,8 @@ Supported platforms:
  - Generic Java 1.7+ platform (since 1.0.0)
 
 ### Limits ###
-Kripton has some limitations:
+Kripton has some limitations and constraints:
 
- - No cyclic support: it's not possible bind object with cyclic references.
- - No complex generic type was tested: for simple and quite complex generic type there should be no problems.
+ - No cyclic support: it's not possible to bind object with cyclic references.
  - In SQLite tables need to have a long primary key.
- - DAO does not support inner join between table: when you work with SQLite module, a bean entity is associated to a table and a single DAO works with a single table.
+ - DAOs can extract only fields of the associated table: it's possible to define complex queries, but only associated table's field can be used as a result.
