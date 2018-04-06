@@ -77,3 +77,6 @@ Its rapresentation in XML (indented for readibility reasons):
   <date>1485132009409</date>
 </bean>
 ```
+
+### Attributes
+* **adapter**: TypeAdapter used to convert data
