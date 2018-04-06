@@ -1,4 +1,4 @@
-This annotation permit to bind a specific field in a class when it is marked with `@BindType(allFields=false)`. If allFields is set to true (as default), it is no usefull use this annotation on fields.
+This annotation allows binding a specific field in a class when it is marked with `@BindType(allFields=false)`. If `allFields` is set to true (as default), it is no useful use this annotation on fields.
 
 You can mark public fields and fields with getter and setter.
 
