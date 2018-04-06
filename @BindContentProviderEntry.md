@@ -1,4 +1,4 @@
-Used to manage a URI managed by a content provider path for the annotated data source. This annotation can be used only on methods of DAO definition.
+Used to manage a URI managed by a content provider path for the annotated data source. **This annotation can be used only on methods of DAO definition**.
 
 To use this annotation on DAO method, there are some constraints to respect.
 
