@@ -1,4 +1,4 @@
-Used to generate a content provider path for annotated data source. This annotation can be used only on a DAO definition.
+Used to generate a content provider path for annotated data source. **This annotation can be used only on a DAO definition**.
 
 ## Attributes
 * **path**: define the segment path associated to DAO.
