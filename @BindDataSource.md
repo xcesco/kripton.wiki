@@ -6,14 +6,15 @@ A data source class name have to finish with `DataSource` suffix.
 List of attributes is:
 
  - **asyncTask**: if true, generate async task name `Bind<data source name without DataSource prefix>AsyncTask`
- - **cursorWrapper**: if true, generate a wrapped cursor for every Java class managed by data source. Cursor's name is `Bind<data source name without DataSource prefix>Cursor`.
- - **daoSet**: collection of DAO associated to data source.
+ - **cursorWrapper**: if true, generate a wrapped cursor for every Java class managed by data-source. Cursor's name is `Bind<data source name without DataSource prefix>Cursor`.
+ - **daoSet**: the collection of DAO associated to data-source.
  - **fileName**: filename used to store database
- - **version**: database version. Default version is 1.
  - **rx**: enable reactive programming support. It's necessary to include in project RX dependencies.
- - **log**: controls generation of log of SQL on logcat.
+ - **log**: controls generation of the log of SQL on logcat.
+ - **typeAdapters**: Global sql-type-adapters. These adapters are applied to every property that adapter supports.
+ - **version**: database version. The default version is 1.
 
-### Example
+### Usage
 Consider this interface to define a data source:
 
 ```java
@@ -22,7 +23,7 @@ public interface SampleDataSource {
 }
 ```
 
-With this interface it is defined a data source name `SampleDataSource ` and is referred a DAO named `PersonDao`.
+With this interface, it is defined a data source name `SampleDataSource ` and is referred a DAO named `PersonDao`.
 
 When Kripton annotation processor process interface `SampleDataSource `, it generate a class name `BindSampleDataSource ` similar to:
 
@@ -348,7 +349,6 @@ public class BindSampleDataSource extends AbstractDataSource implements BindSamp
 
 Generated data source class derived from [AbstractDataSource](https://github.com/xcesco/kripton/blob/master/KriptonAndroidLibrary/src/main/java/com/abubusoft/kripton/android/sqlite/AbstractDataSource.java) that derive from [SQLiteOpenHelper](http://grepcode.com/file/repository.grepcode.com/java/ext/com.google.android/android/5.1.1_r1/android/database/sqlite/SQLiteOpenHelper.java).
 
-### Usage
 To use a data source in a client application, just retrieve a reference to singleton instance of data source
 
 ```java
@@ -373,7 +373,7 @@ dataSource.execute(new Transaction() {
 });
 ```
 
-If you want to use directly dao without a transaction just retrieve DAO implementation from data source
+If you want to use directly DAO without a transaction just retrieve DAO implementation from data-source
 
 ```java
 PersonDaoImpl dao=dataSource.getPersonDao();
