@@ -8,6 +8,7 @@ For example, if we have a class definition like:
 @BindType(allFields=false)
 public class Friend {
   public int id;
+
   @BindType 
   public String name;
 }
