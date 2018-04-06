@@ -5,7 +5,7 @@ Every method of a DAO interface have to be marked with one of these annotations:
 ### Attributes
  - **value**: bean class to associate with this dao definition.
 
-### Example
+### Usage
 Suppose we have the following `DaoBean03` DAO interface
 
 ```java
