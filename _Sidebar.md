@@ -30,6 +30,7 @@
   * [[Query definition|Query definition]]
   * [[Query execution, transaction and batch|Query execution, transaction and batch]]
   * [[RX Support|Reactive programming with RxJava Support]]
+  * [[Live data: welcome Architectural components|Live data]]
   * [[SQL Advanced features|SQL Advanced features]]
   * [[Schema and database migration|Schema and database migration]]
   * [[Samples|SQLite samples]]
