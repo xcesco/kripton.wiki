@@ -1,10 +1,10 @@
-This is the key annotation for Kripton. It is used to generate for annotated Java classes a `BinderMapper`. It's used on class definitions.
+This is one the key annotation for Kripton. It is used to generate for annotated Java classes a `BinderMapper`. It's used on class definitions.
 
 ### Attributes
 Defined attributes are:
 
-* **value**: name of the element. For XML it's the tag name. For JSON it has no use. For Property format it's the name of property. If no value is specified, the name of the element (tag or attribute for xml, name for properties just for example) will be the field name.
-* **allFields**: All fields are binded, for each kind of binding. Default value is `true`. If this attribute is `false` it is necessary to specify which field is needed to be persisted by [[@Bind|@Bind]] annotation.
+* **value**: name of the element. For XML it's the tag name. For JSON it has no use. For Property format, it's the name of the property. If no value is specified, the name of the element (tag or attribute for XML, the name for properties just for example) will be the field name.
+* **allFields**: All fields are bound, for each kind of binding. The default value is `true`. If this attribute is `false` it is necessary to specify which field is needed to be persisted by [[@Bind|@Bind]] annotation.
 
 ### How it is used
 When a Java class is annotated by @Bind annotation, a class mapper will be created by Kripton Annotation Processor. For the class `Friend`:
@@ -56,7 +56,7 @@ public class ImageBindMap extends AbstractMapper<Image> {
 }
 ```
 
-This kink of class will be used by binder contexts to do serialize o deserialize Java bean. This class is showed just for understand how Kripton Annotation Processor works. 
+This kind of class will be used by binder contexts to do serialize o deserialize Java bean. This class is showed just to understand how Kripton Annotation Processor works. 
 
 To persist Friend class in JSON:
 
@@ -66,7 +66,7 @@ Friend input=new Friend();
 String result=KriptonBinder.jsonBind().serialize(input);
 ```
 
-To deserialize a Friend class from its JSON rapresentation:
+To deserialize a Friend class from its JSON representation:
 
 ```java
 String buffer=...
@@ -74,7 +74,7 @@ String buffer=...
 Friend result=KriptonBinder.jsonBind().parse(buffer, Friend.class);
 ```
 
-Persistence on XML format is similar to persist on JSON or other format, registry XML binder context before persist bean.
+Persistence on XML format is similar to persist on JSON or another format, registry XML binder context before persisting bean.
 
 ```java
 Friend input=new Friend();
