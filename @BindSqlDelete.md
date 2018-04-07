@@ -1,8 +1,69 @@
+This annotation allows deleting a bean from a database. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. **This annotation can be used only on DAO's interface methods**.
+
 This annotation allows deleting a bean from a database. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. 
 
-### Attributes
+For example, suppose we persist bean Person defined as follow:
 
+```java
+@BindType
+public class Person {
+  public long id;
+  public String name; 
+  public String surname;
+  public String birthCity;
+  public Date birthDay;
+}
+``` 
+
+The associated DAO interface is 
+```java
+@BindDao(Person.class)
+public interface PersonDAO { }
+```
+ 
+### Case 1 - Method using a bean type parameter
+It's possible to define a DELETE query with annotation `BindSqlDelete`. It is possible to define query parameter simply using method parameter with the same name of the bean property. 
+
+```java
+@BindDao(Person.class)
+public interface PersonDAO {
+ 
+  @BindDelete(where="name=${name} and surname=${surname}")
+  void deleteOne(String name, @BindSqlParam("surname") temp);
+ 
+  @BindDelete(where="name=${name} and surname=${surname}")
+  long deleteTwo(String name, @BindSqlParam("surname") temp);
+}
+```
+ 
+Each method parameter will be used like input parameter for the query. The name of parameters will be used to map field bean and then the column name of the associated table. If you specify a return type for methods (like method `insertTwo`), it has to be of type int, long, Integer, Long. In this case, the return value will be the id value of just inserted row. 
+
+### Case 2 - method use its parameters like bean properties
+The other way to define a DELETE SQL is using a bean as input parameter: 
+
+```java
+@BindDao(Person.class)
+public interface PersonDAO { 
+  @BindDelete(where = " id = ${bean.id} ")
+  void deleteThree(Person bean);
+}
+```
+ 
+If you specify a return type for methods, it has to be of type int, long, Integer, Long and it will contains the number of deleted rows.
+
+### Attributes
  - **where**: where condition. It is possible to specify a parameter bound to method's parameter with the syntax `${<parameter name>}`.
+ - **jql**: [JQL](JQL) value. With this attribute, it is possible to specify directly the JQL code. JQL means that you can write SQL using field's names and class name indeed of column and table names. Moreover, it is possible to specify where to use the dynamic parts of the query through dynamic statements like DYNAMIC_WHERE, DYNAMIC_ORDER_BY, DYNAMIC_PAGE_SIZE, DYNAMIC_PAGE_OFFSET, encapsulated in #{dynamic-part-name} 
+
+For example, for a select statement, you can write: 
+ 
+
+```java
+@BindSqlDelete(jsql="SELECT * FROM media WHERE mediaId IN (SELECT mediaId FROM fav WHERE #{DYNAMIC_WHERE}) ORDER BY indx DESC LIMIT 0, 100")
+void delete(@BindDynamicWhere where);
+
+```
+
 
 ### Usage
 Suppose we persist bean `Person` defined as follow: 
