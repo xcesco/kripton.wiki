@@ -37,6 +37,7 @@
   * [[Samples|SQLite samples]]
 * [[SharedPreferences|Persist with SharedPreferences]]
 * [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
+* [[Modularization|Modularization]]
 * [[Which JAR?|Which JAR?]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 * [[Annotations|Annotations]]
