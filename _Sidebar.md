@@ -17,12 +17,17 @@
   * [[Maven|Maven configuration]]
 * [[Tutorial|Tutorial]]
 * [[Usage|Usage]]
+* [[Dependencies and inspirations|Dependencies and inspirations]]
+
+## Data convertion
 * [[Supported data format|Data format]]
   * [[JSON|Persist in JSON format]]
   * [[XML|Persist in XML format]]
   * [[YAML|Persist in YAML format]]
   * [[(Java) Properties|Persist in (Java) Properties]]
   * [[CBOR|Persist in CBOR format]]
+
+## SQLite ORM
 * [[SQLite ORM|Persist on SQLite]] 
   * [[Data model, DAOs and data source|Data model, DAOs and data source]]
   * [[Constraints|SQLite ORM Constraints]]
@@ -35,46 +40,50 @@
   * [[SQL Advanced features|SQL Advanced features]]
   * [[Schema and database migration|Schema and database migration]]
   * [[Samples|SQLite samples]]
+
+## Shared preference
 * [[SharedPreferences|Persist with SharedPreferences]]
+
+## REST web service
 * [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
+
+## Modularization
 * [[Modularization|Modularization]]
 * [[Which JAR?|Which JAR?]]
-* [[Dependencies and inspirations|Dependencies and inspirations]]
+
+## Annotations
 * [[Annotations|Annotations]]
-
-## Annotations for data convertion
-* [[Bind|@Bind]]
-* [[BindAdapter|@BindAdapter]]
-* [[BindDisabled|@BindDisabled]]
-* [[BindType|@BindType]]
-* [[BindXml|@BindXml]]
-* [[BindTypeVariables|@BindTypeVariables]]
-
-## Annotations for SQLite ORM
-* [[BindSqlAdapter|@BindSqlAdapter]]
-* [[BindColumn|@BindColumn]]
-* [[BindContentProvider|@BindContentProvider]]
-* [[BindContentProviderEntry|@BindContentProviderEntry]]
-* [[BindContentProviderPath|@BindContentProviderPath]]
-* [[BindDataSourceOptions|@BindDataSourceOptions]]
-* [[BindDataSource|@BindDataSource]]
-* [[BindDao|@BindDao]]
-* [[BindDaoMany2Many|@BindDaoMany2Many]]
-* [[BindSqlDelete|@BindSqlDelete]]
-* [[BindSqlDynamicOrderBy|@BindSqlDynamicOrderBy]]
-* [[BindSqlDynamicWhere|@BindSqlDynamicWhere]]
-* [[BindSqlDynamicWhereParams|@BindSqlDynamicWhereParams]]
-* [[BindSqlInsert|@BindSqlInsert]]
-* [[BindSqlPageSize|@BindSqlPageSize]]
-* [[BindSqlParam|@BindSqlParam]]
-* [[BindSqlSelect|@BindSqlSelect]]
-* [[BindSqlUpdate|@BindSqlUpdate]]
-* [[BindTable|@BindTable]]
-
-## Annotations for shared preferences
-* [[BindPreference|@BindPreference]]
-* [[BindPreferenceAdapter|@BindPreferenceAdapter]]
-* [[BindSharedPreferences|@BindSharedPreferences]]
+* Annotations for data convertion
+  * [[Bind|@Bind]]
+  * [[BindAdapter|@BindAdapter]]
+  * [[BindDisabled|@BindDisabled]]
+  * [[BindType|@BindType]]
+  * [[BindXml|@BindXml]]
+  * [[BindTypeVariables|@BindTypeVariables]]
+* Annotations for SQLite ORM
+  * [[BindSqlAdapter|@BindSqlAdapter]]
+  * [[BindColumn|@BindColumn]]
+  * [[BindContentProvider|@BindContentProvider]]
+  * [[BindContentProviderEntry|@BindContentProviderEntry]]
+  * [[BindContentProviderPath|@BindContentProviderPath]]
+  * [[BindDataSourceOptions|@BindDataSourceOptions]]
+  * [[BindDataSource|@BindDataSource]]
+  * [[BindDao|@BindDao]]
+  * [[BindDaoMany2Many|@BindDaoMany2Many]]
+  * [[BindSqlDelete|@BindSqlDelete]]
+  * [[BindSqlDynamicOrderBy|@BindSqlDynamicOrderBy]]
+  * [[BindSqlDynamicWhere|@BindSqlDynamicWhere]]
+  * [[BindSqlDynamicWhereParams|@BindSqlDynamicWhereParams]]
+  * [[BindSqlInsert|@BindSqlInsert]]
+  * [[BindSqlPageSize|@BindSqlPageSize]]
+  * [[BindSqlParam|@BindSqlParam]]
+  * [[BindSqlSelect|@BindSqlSelect]]
+  * [[BindSqlUpdate|@BindSqlUpdate]]
+  * [[BindTable|@BindTable]]
+* Annotations for shared preferences
+  * [[BindPreference|@BindPreference]]
+  * [[BindPreferenceAdapter|@BindPreferenceAdapter]]
+  * [[BindSharedPreferences|@BindSharedPreferences]]
 
 
 
