@@ -1,13 +1,19 @@
-Allow to query a database table. When you define the query through interface's method you can define query parameter by a DAO's associated bean instance, or directly with fields. 
+Allows to query a database table. When you define the query through interface's method you can define query parameter by a DAO's associated bean instance, or directly with fields. 
 
 ### Attributes
  - **distinct**: if true insert distinct `clause` in SQL statement.
- - **value**: properties to include into SELECT command.
- - **excludedFields**: properties to exclude from SELECT statement.
- - **where**: WHERE statement. It is no necessary include WHERE words in statements, they are added automatically.
- - **having**: HAVING statement. It is no necessary include HAVING words in statements, they are added automatically.
- - **groupBy**: GROUP BY statement. It is no necessary include GROUP BY words in statements, they are added automatically.
- - **orderBy**: ORDER BY statement. It is no necessary include ORDER BY words in statements, they are added automatically.
+ - **excludedFields**: properties to exclude from the SELECT statement.
+ - **fields**: properties to include into the SELECT statement.
+ - **groupBy**: GROUP BY statement. It is not necessary to include GROUP BY words in statements, they are added automatically.
+ - **having**: HAVING statement. It is not necessary to include HAVING words in statements, they are added automatically.
+ - **jql**: allows specifying the entire query with JQL.
+ - **orderBy**: ORDER BY statement. It is not necessary to include ORDER BY words in statements, they are added automatically.
+ - **pageSize**: If the method returns a paginated result, this attribute allows to specify the size of the page.
+ - **where**: WHERE statement. It is not necessary to include WHERE words in statements, they have added automatically.
+
+
+
+
 
 ### Query parameters
 Almost all parameters used in method can be used as query parameter.
