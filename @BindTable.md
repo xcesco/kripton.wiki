@@ -23,3 +23,8 @@ public class Bean05 {
 ```
 
 Its associated table name is `ws_bean`.
+
+### Attributes
+* indexes: allows defining generic indexes on the table.
+* name: name of the table.
+* uniqueIndexes defines the unique indexes on the table.
