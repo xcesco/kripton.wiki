@@ -65,8 +65,8 @@
 * [[BindSqlPageSize|@BindSqlPageSize]]
 * [[BindSqlParam|@BindSqlParam]]
 * [[BindSqlSelect|@BindSqlSelect]]
-* [[BindTable|@BindTable]]
 * [[BindSqlUpdate|@BindSqlUpdate]]
+* [[BindTable|@BindTable]]
 
 ## Annotations for shared preferences
 * [[BindSharedPreferences|@BindSharedPreferences]]
