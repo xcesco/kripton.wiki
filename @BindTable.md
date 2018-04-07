@@ -6,7 +6,7 @@ Take this class
 
 ```java
 @BindType
-@BindTable("WsBean")
+@BindTable("ws_bean")
 public class Bean05 {
 
   @BindColumn(columnType = ColumnType.PRIMARY_KEY)
