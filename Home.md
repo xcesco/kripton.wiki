@@ -30,7 +30,7 @@ For generic Java platform use:
 <dependency>
     <groupId>com.abubusoft</groupId>
     <artifactId>kripton</artifactId>
-    <version>4.0.0</version>`
+    <version>4.0.0</version>
 </dependency>
 ```
 
