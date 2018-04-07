@@ -53,6 +53,7 @@
 * [[BindContentProvider|@BindContentProvider]]
 * [[BindContentProviderEntry|@BindContentProviderEntry]]
 * [[BindContentProviderPath|@BindContentProviderPath]]
+* [[BindDataSourceOptions|@BindDataSourceOptions]]
 * [[BindDataSource|@BindDataSource]]
 * [[BindDao|@BindDao]]
 * [[BindDaoMany2Many|@BindDaoMany2Many]]
