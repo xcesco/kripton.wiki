@@ -51,6 +51,7 @@
 * [[BindTypeVariables|@BindTypeVariables]]
 
 ## Annotations for SQLite ORM
+* [[BindSqlAdapter|@BindSqlAdapter]]
 * [[BindColumn|@BindColumn]]
 * [[BindContentProvider|@BindContentProvider]]
 * [[BindContentProviderEntry|@BindContentProviderEntry]]
