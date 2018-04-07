@@ -1,8 +1,8 @@
-Allow to delete a bean from a database. You can use bean as input parameter or method parameters like bean property, but you can not use mixed case. 
+This annotation allows deleting a bean from a database. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. 
 
 ### Attributes
 
- - **where**: where condition. It is possible to specify a parameter binded to method's parameter with the syntax `${<parameter name>}`.
+ - **where**: where condition. It is possible to specify a parameter bound to method's parameter with the syntax `${<parameter name>}`.
 
 ### Usage
 Suppose we persist bean `Person` defined as follow: 
@@ -38,11 +38,11 @@ public interface PersonDAO {
 }
 ```
 
-There are two kind of delete:
+There is two kind of delete:
 
- - **Raw delete: method parameters are used parameters of where condition**: every method's parameter must be used as query parameter. If you specify a return type for methods (like method `deleteTwo`), it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the deleted rows count. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. 
+ - **Raw delete: method parameters are used parameters of where condition**: every method's parameter must be used as the query parameter. If you specify a return type for methods (like method `deleteTwo`), it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the deleted rows count. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. 
 
- - **Managed bean delete: method has only one managed bean as parameter**: method accepts only one managed bean class type parameter. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains delete rows count. If method return a `boolean` value, it will be set to `true` in case any row was deleted.
+ - **Managed bean delete: method has only one managed bean as parameter**: method accepts only one managed bean class type parameter. If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contain delete rows count. If the method returns a `boolean` value, it will be set to `true` in case any row was deleted.
 
 For interface `PersonDAO`, Kripton annotation processor will generate the following Person DAO implementation:
 
