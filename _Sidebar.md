@@ -70,6 +70,7 @@
 
 ## Annotations for shared preferences
 * [[BindSharedPreferences|@BindSharedPreferences]]
+* [[BindPreferenceAdapter|@BindPreferenceAdapter]]
 * [[BindPreference|@BindPreference]]
 
 
