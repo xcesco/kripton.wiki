@@ -64,7 +64,7 @@ public interface PersonDataSource {
 
 When the project is compiled, Kripton annotation processor will generate for us the code that implements the data source defined by the data model, the DAO and data-source interfaces.
 
-The need annotations to define a data source with Kripton is:
+The need annotations to define a data source with Kripton are:
 
 * **[BindDataSource](@BindDataSource)**: defines a data-source
 * **[BindDao](@BindDao)**: define the DAO interface
