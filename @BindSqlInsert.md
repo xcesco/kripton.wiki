@@ -1,10 +1,13 @@
-Allow to insert a bean into database. You can use bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
+Allow inserting a bean into the database. You can use bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
 
 ### Attributes
 
- - **value**: bean properties to include into INSERT command. **To use only if method have only one parameter and its type is the same of supported bean**.
- - **includePrimaryKey**: Allow to include primary key into INSERT command. **To use only if method have only one parameter and its type is the same of supported bean**.
- - **excludedFields**: properties to exclude into INSERT command. **To use only if method have only one parameter and its type is the same of supported bean**.
+ - **conflictAlgorithm**: specifies the conflict algorithm to apply during the insert operation. See <a href="https://www.sqlite.org/lang_conflict.html">here</a> for more information.
+ - **excludedFields**: properties to exclude into INSERT command. **To use only if the method has only one parameter and its type is the same of supported bean**.
+ - **fields**: allows to specify which fields method need to take from bean used as input parameter. 
+ - **value**: bean properties to include into INSERT command. **To use only if method has only one parameter and its type is the same of supported bean**.
+ - **includePrimaryKey**: Allow to include primary key into INSERT command. **To use only if the method has only one parameter and its type is the same of supported bean**.
+ - **jql**: allows specifying the entire query with [JQL](JQL).
 
 ### Usage
 Suppose we want to persist bean `Person` defined as follow:
@@ -32,7 +35,7 @@ So define a DAO interface for class `Person`:
 @BindDao(Person.class)
 public interface PersonDAO {
  
-  // raw insert - Method use a bean type parameter
+  // raw insert - Method using a bean type parameter
   @BindSqlInsert
   void insertOne(String name, String surname, String birthCity, Date birthDay);
  
