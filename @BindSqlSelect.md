@@ -11,10 +11,6 @@ Allows to query a database table. When you define the query through interface's 
  - **pageSize**: If the method returns a paginated result, this attribute allows to specify the size of the page.
  - **where**: WHERE statement. It is not necessary to include WHERE words in statements, they have added automatically.
 
-
-
-
-
 ### Query parameters
 Almost all parameters used in method can be used as query parameter.
 
@@ -34,6 +30,8 @@ There are many return type allowed for method which define a query:
  - [Cursor](https://developer.android.com/reference/android/database/Cursor.html): it is possible to wrap cursor with the cursor wrapper generated for bean associated to DAO. For example, given a Person and PersonDAO, will be generated `BindPersonCursor`.
  - It is possible to set return type as Void and define a `OnReadBeanListener` which a method `void onRead(E bean, int row, int rowCount)` allow to manage each row of result with only one bean (reused) instance. 
  - It is possible to set return type as Void and define a OnReadCursorListener which a method `void onRead(Cursor cursor)` allows to manage resultset iteration with a cursor.
+ - [LiveData](LiveData)
+ - [Paginated result](Paginated result)
 
 ### Example
 Given a Java class definition:
