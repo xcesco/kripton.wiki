@@ -27,6 +27,7 @@
   * [[Model, datasource and DAO|Model, datasource and DAO]]
   * [[Constraints|SQLite ORM Constraints]]
   * [[SQL logging|SQL logging]]
+  * [[JQL|JQL]]
   * [[Query definition|Query definition]]
   * [[Query execution, transaction and batch|Query execution, transaction and batch]]
   * [[RX Support|Reactive programming with RxJava Support]]
