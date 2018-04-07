@@ -72,8 +72,10 @@
 * [[BindTable|@BindTable]]
 
 ## Annotations for shared preferences
-* [[BindSharedPreferences|@BindSharedPreferences]]
-* [[BindPreferenceAdapter|@BindPreferenceAdapter]]
 * [[BindPreference|@BindPreference]]
+* [[BindPreferenceAdapter|@BindPreferenceAdapter]]
+* [[BindSharedPreferences|@BindSharedPreferences]]
+
+
 
 
