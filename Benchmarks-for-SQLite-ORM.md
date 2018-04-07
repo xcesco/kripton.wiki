@@ -3,7 +3,7 @@ There are many competitor as SQLite ORM for Android platform. To compare them, i
 You can found my fork [here](https://github.com/xcesco/android-database-performance). The original benchmark is [android-database-performance](https://github.com/greenrobot/android-database-performance).
 
 
-## Kind of test
+## Kind of tests
 For benchmarking i used some of my devices. The operations benchmarked are almost the same of original benchmarking tool:
 
 * **Batch create**: insert rows into database within transaction
