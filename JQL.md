@@ -1,0 +1,1 @@
+**JQL** is `Java Query Language`. It allows defining a SQL query, using class and field name instead of table and columns name. Kripton annotation processor parses JQL at compile time and after a syntax validation, translate JQL in the equivalent SQL code.
