@@ -24,7 +24,7 @@
   * [[(Java) Properties|Persist in (Java) Properties]]
   * [[CBOR|Persist in CBOR format]]
 * [[SQLite ORM|Persist on SQLite]] 
-  * [[Model, datasource and DAO|Model, datasource and DAO]]
+  * [[Data model, DAOs and data source|Data model, DAOs and data source]]
   * [[Constraints|SQLite ORM Constraints]]
   * [[SQL logging|SQL logging]]
   * [[JQL|JQL]]
