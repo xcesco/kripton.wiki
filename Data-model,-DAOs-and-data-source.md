@@ -66,16 +66,16 @@ When the project is compiled, Kripton annotation processor will generate for us 
 
 The need annotations to define a data source with Kripton is:
 
-* BindDataSource: defines a data-source
-* BindDao: define the DAO interface
-* BindTable: associate a class to a table
-* BindInsert|Update|Select|Delete: defines SQL to manage tables
+* **[BindDataSource](BindDataSource)**: defines a data-source
+* **BindDao**: define the DAO interface
+* **BindTable**: associate a class to a table
+* **BindInsert|Update|Select|Delete**: defines SQL to manage tables
 
 As you notice in the source code there are other used annotations, needed if you want to generate a Content Provider too:
 
-* BindContentProvider: allows to generate a content provider
-* BindContentProviderPath: include DAO in the content provider definition
-* BindContentProviderEntry: include DAO’s method in the content provider definition
+* **BindContentProvider**: allows to generate a content provider
+* **BindContentProviderPath**: include DAO in the content provider definition
+* **BindContentProviderEntry**: include DAO’s method in the content provider definition
 
 Yes, given a data source definition, Kripton can generate a content provider just with a couple of extra annotations. In your application, to use generated an implementation of data-source you can use code like this:
 
