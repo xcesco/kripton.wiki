@@ -35,7 +35,7 @@ optionsBuilder.addUpdateTask(1, new SQLiteUpdateTask() {
 BindAppWithConfigDataSource ds=BindAppWithConfigDataSource.build(optionsBuilder.build());
 ```
 
-To achieve the same result with `@BindDataSourceOptions` just define data source with @BindDataSourceOptions:
+To achieve the same result with `@BindDataSourceOptions` just define data source:
 
 ```java
 @BindDataSourceOptions(
