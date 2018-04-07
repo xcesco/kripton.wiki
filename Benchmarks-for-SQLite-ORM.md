@@ -26,7 +26,7 @@ I try to compare Kripton with all big competitor. All library is open source and
 * **ormlite**: available [here](http://ormlite.com/)
 
 
-## Used device
+## Used devices
 I used the following device, each one with different Android version:
 
 * Xiaomi Mipad with Android 4.4.4
