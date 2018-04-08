@@ -19,16 +19,14 @@
 * [[Usage|Usage]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
 
-## Data convertion
-* [[Supported data format|Data format]]
+## [[Supported data format|Data format]]
   * [[JSON|Persist in JSON format]]
   * [[XML|Persist in XML format]]
   * [[YAML|Persist in YAML format]]
   * [[(Java) Properties|Persist in (Java) Properties]]
   * [[CBOR|Persist in CBOR format]]
 
-## SQLite ORM
-* [[SQLite ORM|Persist on SQLite]] 
+## [[SQLite ORM|Persist on SQLite]] 
   * [[Data model, DAOs and data source|Data model, DAOs and data source]]
   * [[Constraints|SQLite ORM Constraints]]
   * [[SQL logging|SQL logging]]
@@ -41,26 +39,26 @@
   * [[Schema and database migration|Schema and database migration]]
   * [[Samples|SQLite samples]]
 
-## Shared preference
-* [[SharedPreferences|Persist with SharedPreferences]]
+## [[SharedPreferences|Persist with SharedPreferences]]
 
-## REST web service
-* [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
+## [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
 
-## Modularization
-* [[Modularization|Modularization]]
+## [[Modularization|Modularization]]
 * [[Which JAR?|Which JAR?]]
 
-## Annotations
-* [[Annotations|Annotations]]
+## [[Annotations|Annotations]]
+
 ### Annotations for data convertion
+
 * [[Bind|@Bind]]
 * [[BindAdapter|@BindAdapter]]
 * [[BindDisabled|@BindDisabled]]
 * [[BindType|@BindType]]
 * [[BindXml|@BindXml]]
 * [[BindTypeVariables|@BindTypeVariables]]
+
 ### Annotations for SQLite ORM
+
 * [[BindSqlAdapter|@BindSqlAdapter]]
 * [[BindColumn|@BindColumn]]
 * [[BindContentProvider|@BindContentProvider]]
