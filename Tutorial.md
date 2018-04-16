@@ -260,8 +260,9 @@ BindQuickStartDataSource dataSource=BindQuickStartDataSource.instance();
 dataSource.openDatabase(); // open database
 // execute SELECT id, name, username, email, address, phone, website, company FROM user WHERE 1=1 ORDER BY username asc
 UserDaoImpl dao=dataSource.getUserDao();
+List<User> userList=dao.selectAll(); 
 // close database
-List<User> userList=dao.selectAll(); dataSource.close(); 
+dataSource.close(); 
 ```
 
 Moreover, all database operation is logged on logcat (you can disable it), so when application start, you will see in you log about DDL (text is indented for readability):
