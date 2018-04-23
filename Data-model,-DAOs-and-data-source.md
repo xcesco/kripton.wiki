@@ -1,4 +1,4 @@
-I used the DAO pattern to approach the database management. In the DAO pattern we can found:
+Kripton uses the DAO pattern to approach the database management. In the DAO pattern there are:
 
 * A data model composed of simple POJO objects in Java world, and tables in the SQLite world.
 * Data Access Object interfaces that define how to access to the database
@@ -7,7 +7,7 @@ I used the DAO pattern to approach the database management. In the DAO pattern w
 
 Kripton needs the developer defines the data model with `@BindTable` annotated java classes, the DAO’s interfaces with BindDao annotated Java interface and a data source (the database) by a `BindDataSource `annotated Java interface. At compile time, Kripton will generate all needed code to implements DAO interfaces and for managing data source.
 
-We can take the previous Person example to see how to define an SQLite database with a person table, and a DAO interface with some methods to do CRUD operations (Create Read Update Delete). The data model is represented by Person class:
+We can take the previous `Person` example to see how to define an SQLite database with a person table, and a DAO interface with some methods to do CRUD operations (Create Read Update Delete). The data model is represented by Person class:
 
 ```java
 @BindTable(name="persons")
@@ -22,8 +22,8 @@ public class Person{
 
 Just two things:
 
-* every SQLite table needs an id column of type Long or long. It’s a constraint that Kripton required for every table and it is a best practice for SQLite databases.
-* BindTable is the annotation used to mark a data model that will be used in an SQLite database.
+* every SQLite table needs an `id` column of type Long or long. It’s a constraint that Kripton required for every table and it is a best practice for SQLite databases.
+* @BindTable is the annotation used to mark a data model that will be used in an SQLite database.
 
 The DAO interface definition is:
 
@@ -31,18 +31,24 @@ The DAO interface definition is:
 @BindContentProviderPath(path = "persons")
 @BindDao(Person.class)
 public interface PersonDao {
+
   @BindContentProviderEntry
   @BindSqlSelect(orderBy="name")
   List<Person> selectAll();
+
   @BindSqlSelect(jql="select * from person order by name")
   List<Person> selectTwo();
+
   @BindSqlSelect()
   List<Person> selectThree(@BindSqlDynamicOrderBy String orderBy);
+
   @BindSqlSelect(where = "id=${work.id}")
   List<E> selectById(@BindSqlParam("work") E bean);
+
   @BindContentProviderEntry
   @BindSqlInsert
   void insert(Person bean);
+
   @BindContentProviderEntry  
   @BindSqlUpdate(where = "id=${work.id}")
   boolean update(@BindSqlParam("work") Person bean);
@@ -53,7 +59,7 @@ public interface PersonDao {
 }
 ```
 
-The data source definition is:
+The data source definition:
 
 ```java
 @BindContentProvider(authority="com.abubusoft.kripton")
