@@ -28,11 +28,9 @@ Just two things:
 The DAO interface definition is:
 
 ```java
-@BindContentProviderPath(path = "persons")
 @BindDao(Person.class)
 public interface PersonDao {
 
-  @BindContentProviderEntry
   @BindSqlSelect(orderBy="name")
   List<Person> selectAll();
 
@@ -45,15 +43,12 @@ public interface PersonDao {
   @BindSqlSelect(where = "id=${work.id}")
   List<E> selectById(@BindSqlParam("work") E bean);
 
-  @BindContentProviderEntry
   @BindSqlInsert
   void insert(Person bean);
 
-  @BindContentProviderEntry  
   @BindSqlUpdate(where = "id=${work.id}")
   boolean update(@BindSqlParam("work") Person bean);
   
-  @BindContentProviderEntry  
   @BindSqlDelete(where = "id=${work.id}")
   boolean delete(@BindSqlParam("work") Person bean);
 }
@@ -62,7 +57,6 @@ public interface PersonDao {
 The data source definition:
 
 ```java
-@BindContentProvider(authority="com.abubusoft.kripton")
 @BindDataSource(daoSet= { PersonDao.class }, fileName = "person.db", log=true)
 public interface PersonDataSource {
 }
@@ -77,13 +71,7 @@ The need annotations to define a data source with Kripton are:
 * **[BindTable](@BindTable)**: associate a class to a table
 * **[BindInsert](@BindInsert)|[BindUpdate](@BindUpdate)|[BindSelect](@BindSelect)|[BindDelete](@BindDelete)**: defines SQL to manage tables
 
-As you notice in the source code there are other used annotations, needed if you want to generate a Content Provider too:
-
-* **[BindContentProvider](@BindContentProvider)**: allows to generate a content provider
-* **[BindContentProviderPath](@BindContentProviderPath)**: include DAO in the content provider definition
-* **[BindContentProviderEntry](@BindContentProviderEntry)**: include DAO’s method in the content provider definition
-
-Given a data source definition, Kripton can generate a content provider just with a couple of extra annotations. In your application, to use generated an implementation of data-source you can use code like this:
+In the application, to use generated an implementation of data-source you can use code like this:
 
 
 ```java
