@@ -59,15 +59,19 @@
 
 ### Annotations for SQLite ORM
 
-* [[BindSqlAdapter|@BindSqlAdapter]]
 * [[BindColumn|@BindColumn]]
 * [[BindContentProvider|@BindContentProvider]]
 * [[BindContentProviderEntry|@BindContentProviderEntry]]
 * [[BindContentProviderPath|@BindContentProviderPath]]
-* [[BindDataSourceOptions|@BindDataSourceOptions]]
-* [[BindDataSource|@BindDataSource]]
 * [[BindDao|@BindDao]]
 * [[BindDaoMany2Many|@BindDaoMany2Many]]
+* [[BindDataSource|@BindDataSource]]
+* [[BindDataSourceOptions|@BindDataSourceOptions]]
+* [[BindDataSourceUpdateTask|@BindDataSourceUpdateTask]]
+* [[BindIndex|@BindIndex]]
+* [[BindRelation|@BindRelation]]
+* [[BindSqlAdapter|@BindSqlAdapter]]
+* [[BindSqlChildSelect|@BindSqlChildSelect]]
 * [[BindSqlDelete|@BindSqlDelete]]
 * [[BindSqlDynamicOrderBy|@BindSqlDynamicOrderBy]]
 * [[BindSqlDynamicWhere|@BindSqlDynamicWhere]]
@@ -78,7 +82,9 @@
 * [[BindSqlSelect|@BindSqlSelect]]
 * [[BindSqlUpdate|@BindSqlUpdate]]
 * [[BindTable|@BindTable]]
+
 ### Annotations for shared preferences
+
 * [[BindPreference|@BindPreference]]
 * [[BindPreferenceAdapter|@BindPreferenceAdapter]]
 * [[BindSharedPreferences|@BindSharedPreferences]]
