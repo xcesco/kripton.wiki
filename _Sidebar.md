@@ -29,36 +29,43 @@
 ## [[SQLite ORM|Persist on SQLite]] 
 * [[Data model, DAOs and data source|Data model, DAOs and data source]]
 * [[Data source options|Data source options]]
-* [[SQL Type adapter|SQL Type adapter]]
-* [[Global SQL Type adapter|Global SQL Type adapter]]  
-* [[Generate schemas|Generate schemas]]
-* [[Constraints|SQLite ORM Constraints]]
-* [[SQL logging|SQL logging]]
-* [[Query definition|Query definition]]
+
+### Query definition
+
 * [[SQL Select|SQL Select]]
   * [[Select collection|Select collection]]
   * [[Select scalar|Select scalar]]
   * [[Select paginated result|Select paginated result]]
   * [[Select cursor|Select cursor]]
   * [[Select listener|Select listener]]
-  * [[SQL Insert|SQL Insert]]
-  * [[SQL Update|SQL Update]]
-  * [[SQL Delete|SQL Delete]]
+* [[SQL Insert|SQL Insert]]
+* [[SQL Update|SQL Update]]
+* [[SQL Delete|SQL Delete]]
+
+### Basic features
+* [[SQL Type adapter|SQL Type adapter]]
+* [[Global SQL Type adapter|Global SQL Type adapter]]  
+* [[Generate schemas|Generate schemas]]
+* [[Constraints|SQLite ORM Constraints]]
+* [[SQL logging|SQL logging]]
 * [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
 * [[Indexes|Indexes]]
-* [[Relations|Relations]]
+* [[Generate Asynctask|Asynctask]]
+* [[Generate Content provider|Content provider]]
+* [[Schema and database migration|Schema and database migration]]
+
+### Relations
   * [[Use of @BindSubSelect|Use of @BindSubSelect]]
   * [[One to one|One to one]] 
   * [[One to many|One to many]]
   * [[Many to many|Many to many]]
-* [[Generate Asynctask|Asynctask]]
-* [[Generate Content provider|Content provider]]
+
+### Advanced features
 * [[RX Support|Reactive programming with RxJava Support]]
 * [[Live data: welcome Architectural components|Live data]]
 * [[SQL Advanced features|SQL Advanced features]]
-* [[Schema and database migration|Schema and database migration]]
 * [[Samples|SQLite samples]]
 
 ## [[SharedPreferences|Persist with SharedPreferences]]
