@@ -83,7 +83,8 @@ As you notice in the source code there are other used annotations, needed if you
 * **[BindContentProviderPath](@BindContentProviderPath)**: include DAO in the content provider definition
 * **[BindContentProviderEntry](@BindContentProviderEntry)**: include DAO’s method in the content provider definition
 
-Yes, given a data source definition, Kripton can generate a content provider just with a couple of extra annotations. In your application, to use generated an implementation of data-source you can use code like this:
+Given a data source definition, Kripton can generate a content provider just with a couple of extra annotations. In your application, to use generated an implementation of data-source you can use code like this:
+
 
 ```java
 // typically Kripton library is done in Application#onCreate
@@ -109,4 +110,4 @@ BindPersonDataSource.instance().executeBatch(daoFactory -> {
 });
 ```
 
-For a `PersonDataSource `interface, Kripton generates a `BindPersonDataSource `class that implements the data-source which allows to work in a thread-safe way and exposing all DAO defined in PersonDataSource interface. The generated data-source exposes some methods to work in a transaction mode and in shared connection mode. You can see an example of generated DAO implementation and of generated Data Source implementation. 
+For a `PersonDataSource` interface, Kripton generates a `BindPersonDataSource` class that implements the data-source which allows to work in a thread-safe way and exposing all DAO defined in PersonDataSource interface. The generated data-source exposes some methods to work in a transaction mode and in shared connection mode. You can see an example of generated DAO implementation and of generated Data Source implementation. 
