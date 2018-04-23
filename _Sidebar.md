@@ -71,9 +71,9 @@
 
 ## [[SharedPreferences|Persist with SharedPreferences]]
 
-## [[REST web service (with Retrofit)|Persist on network (with Retrofit)]]
+## [[REST web service (with Retrofit)|Persist on the network (with Retrofit)]]
 
-## [[Modularization|Modularization]]
+## Modularization
 * [[Which JAR?|Which JAR?]]
 
 ## [[Annotations|Annotations]]
