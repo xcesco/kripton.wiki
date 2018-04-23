@@ -54,7 +54,8 @@
 * [[Indexes|Indexes]]
 * [[Generate Asynctask|Asynctask]]
 * [[Generate Content provider|Content provider]]
-* [[Schema and database migration|Schema and database migration]]
+* [[Generate schema|Schema]]
+* [[Database migration|Database migration]]
 
 ### Relations
   * [[Use of @BindSubSelect|Use of @BindSubSelect]]
