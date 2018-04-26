@@ -41,6 +41,7 @@
 ### Features
 * [[Documentation and generated source|Documentation and generated source]]
 * [[SQL logging|SQL logging]]
+* [[Data source options|Data source options]]
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Generate schemas|Generate schemas]]
