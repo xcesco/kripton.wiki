@@ -40,11 +40,11 @@
 
 ### Features
 * [[Documentation and generated source|Documentation and generated source]]
+* [[SQL logging|SQL logging]]
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Generate schemas|Generate schemas]]
 * [[Constraints|SQLite ORM Constraints]]
-* [[SQL logging|SQL logging]]
 * [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
