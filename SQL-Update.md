@@ -38,3 +38,5 @@ public interface PersonDAO {
   void updateFour(Person bean)
 }
 ```
+
+For more details about SQL Insert, please consult [@BindSqlUpdate](@BindSqlUpdate) page.
