@@ -71,6 +71,78 @@ The above example is the simplest case to view how Kripton manages many to many 
 
 So, for the above example, it will generate many object.
 
+First of all, a DAO interface and entity definitions are created:
+
+```java
+// dao interface
+@BindDao(CityPerson.class)
+@BindGeneratedDao(dao = City2PersonDao.class)
+@BindDaoMany2Many(
+    entity1 = City.class,
+    entity2 = Person.class
+)
+public interface GeneratedCity2PersonDao extends City2PersonDao {
+  @BindSqlSelect(where = "id=${id}")
+  CityPerson selectById(@BindSqlParam("id") long id);
+
+  @BindSqlSelect(where = "cityId=${cityId}")
+  List<CityPerson> selectByCityId(@BindSqlParam("cityId") long cityId);
+
+  @BindSqlSelect(where = "personId=${personId}")
+  List<CityPerson> selectByPersonId(@BindSqlParam("personId") long personId);
+
+  @BindSqlDelete(where = "id=${id}")
+  int deleteById(@BindSqlParam("id") long id);
+
+  @BindSqlDelete(where = "cityId=${cityId}")
+  int deleteByCityId(@BindSqlParam("cityId") long cityId);
+
+  @BindSqlDelete(where = "personId=${personId}")
+  int deleteByPersonId(@BindSqlParam("personId") long personId);
+
+  @BindSqlInsert
+  int insert(@BindSqlParam("bean") CityPerson bean);
+}
+```
+
+
+The table definition:
+```java
+/**
+ * <p>
+ * Generated entity implementation for <code>CityPerson</code>
+ * </p>
+ */
+@BindTable(name = "city_person")
+public class CityPerson {
+  /**
+   * Primary key
+   */
+  @BindColumn(columnType = ColumnType.PRIMARY_KEY)
+  public long id;
+
+  /**
+   * Foreign key to City model class
+   */
+  @BindColumn(
+      parentEntity = City.class,
+      onDelete = ForeignKeyAction.CASCADE
+  )
+  public long cityId;
+
+  /**
+   * Foreign key to Person model class
+   */
+  @BindColumn(
+      parentEntity = Person.class,
+      onDelete = ForeignKeyAction.CASCADE
+  )
+  public long personId;
+}
+```
+
+Once this intermediate operation is done, Kripton will proceed to crate the DAO and the table implementation.
+
 The DAO implementation:
 
 ```java
@@ -621,43 +693,5 @@ public class CityPersonTable implements SQLiteTable {
 }
 ```
 
-The table definition:
-```java
-/**
- * <p>
- * Generated entity implementation for <code>CityPerson</code>
- * </p>
- */
-@BindTable(
-    name = "city_person"
-)
-public class CityPerson {
-  /**
-   * Primary key
-   */
-  @BindColumn(
-      columnType = ColumnType.PRIMARY_KEY
-  )
-  public long id;
-
-  /**
-   * Foreign key to City model class
-   */
-  @BindColumn(
-      parentEntity = City.class,
-      onDelete = ForeignKeyAction.CASCADE
-  )
-  public long cityId;
-
-  /**
-   * Foreign key to Person model class
-   */
-  @BindColumn(
-      parentEntity = Person.class,
-      onDelete = ForeignKeyAction.CASCADE
-  )
-  public long personId;
-}
-```
 
 As you can see, all tipical foreign key, primary key and constraints are created for us. Quite easy isn't it?
