@@ -1,0 +1,1 @@
+![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/relationship_one_2_many.png)
