@@ -38,7 +38,8 @@
 * [[SQL Update|SQL Update]]
 * [[SQL Delete|SQL Delete]]
 
-### Basic features
+### Features
+* [[Documentation and generated source|Documentation and generated source]]
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Generate schemas|Generate schemas]]
