@@ -1,4 +1,4 @@
-Given a Dao interface definition, it is possible to define a SQL SELECT operation by method's definition annotated by @BindSelect annotation. An example:
+Given a Dao interface definition, it is possible to define a SQL SELECT operation by method's definition annotated by [@BindSelect](@BindSelect) annotation. An example:
 
 ```
 @BindDao(CollegeStudent.class)
