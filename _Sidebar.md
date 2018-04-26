@@ -39,7 +39,7 @@
 * [[SQL Delete|SQL Delete]]
 
 ### Features
-* [[Documentation and generated source|Documentation and generated source]]
+* [[Documentation|Documentation and generated source]]
 * [[SQL logging|SQL logging]]
 * [[Data source options|Data source options]]
 * [[SQL Type adapter|SQL Type adapter]]
