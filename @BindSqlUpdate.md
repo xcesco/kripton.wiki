@@ -1,10 +1,10 @@
-This annotation allows to update a bean into database. You can use bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
+This annotation allows updating a bean into database. You can use the bean as the unique method parameter or method parameters like bean property, but you can not use mixed case.
 
 ### Attributes
 
- - **value**: bean properties to include into UPDATE command. **To use only if method have only one parameter and its type is the same of supported bean**.
- - **excludedFields**: properties to exclude into UPDATE command. **To use only if method have only one parameter and its type is the same of supported bean**.
- - **where**: where condition. It is possible to specify a parameter binded to method's parameter with the syntax `${<parameter name>}`.
+ - **value**: bean properties to include in UPDATE command. **To use only if method has only one parameter and its type is the same of supported bean**.
+ - **excludedFields**: properties to exclude into UPDATE command. **To use only if method has only one parameter and its type is the same of supported bean**.
+ - **where**: where condition. It is possible to specify a parameter bound to method's parameter with the syntax `${<parameter name>}`.
  - **jql**: allows specifying the entire query with JQL.
 
 ### Usage
@@ -38,11 +38,11 @@ public interface PersonDAO {
 }
 ```
 
-There are two kind of UPDATE: 
+There are two kinds of UPDATE: 
 
- - **Raw update: method parameters are directly used like table column or query parameter**: method's parameter that are not used as query parameter are used to update column name with same name or alias (with [[@BindSqlParam|@BindSqlParam]]). If you specify a return type for methods (like method `updateTwo`), it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the updated rows count. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. 
+ - **Raw update: method parameters are directly used like table column or query parameter**: method's parameter that is not used as the query parameter is used to update column name with the same name or alias (with [[@BindSqlParam|@BindSqlParam]]). If you specify a return type for methods (like method `updateTwo`), it has to be of type `int`, `long`, `Integer`, `Long`. In this case, the return value will be the updated rows count. [[@BindSqlParam|@BindSqlParam]] annotation can be used to specify a different column name associated to a specific method's parameter. 
 
- - **Managed bean update: method has only one managed bean as parameter**: method accepts only one managed bean class type parameter. It is possible to use `excludedFields` attribute to avoid to update some fields, or you can use `includeFields` attribute to include only specific fields.  If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contains updated rows count.
+ - **Managed bean update: method has only one managed bean as parameter**: method accepts only one managed bean class type parameter. It is possible to use `excludedFields` attribute to avoid to update some fields, or you can use `includeFields` attribute to include only specific fields.  If you specify a return type for methods, it has to be of type `int`, `long`, `Integer`, `Long` and it will contain updated rows count.
 
 For interface `PersonDAO`, Kripton annotation processor will generate the following Person DAO implementation:
 
