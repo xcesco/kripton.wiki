@@ -1,4 +1,4 @@
-Given a Dao interface definition, it is possible to define a SQL SELECT operation by method's definition annotated by [@BindSqlSelect](@BindSqlSelect) annotation. An example:
+To explain how it is possible to define SQL statement in Kripton, let's take an example of the data model and associated DAO interface definition:
 
 ```
 // data model definition
