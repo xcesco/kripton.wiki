@@ -49,4 +49,4 @@ public interface PersonDAO {
  
 If you specify a return type for methods, it has to be of type int, long, Integer, Long and it will contain the number of deleted rows.
 
-For  more informations, consult [@BindSqlDelete]|(@BindSqlDelete).
+For  more informations, consult [@BindSqlDelete](@BindSqlDelete).
