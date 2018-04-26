@@ -1,4 +1,4 @@
-This annotation is used to simplify management of many 2 many relationships. This annotation is not mandatory, you can always manage many 2 many relationships by yourself. @BindDaoMany2Many allows avoiding the manual creation of bean associated to the table that implements relation many 2 many between two table. It's very useful when you have many M2M relationships and they are without any custom attributes.
+This annotation is used to simplify management of many 2 many relationships. This annotation is not mandatory, you can always manage many 2 many relationships by yourself. `@BindDaoMany2Many` allows avoiding the manual creation of bean associated to the table that implements relation many 2 many between two table. It's very useful when you have many M2M relationships and they are without any custom attributes.
 
 ![](https://github.com/xcesco/wikis/blob/master/kripton/sqlite/relationship_many2many.png)
 
