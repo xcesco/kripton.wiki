@@ -52,7 +52,7 @@
 * [[Indexes|Indexes]]
 * [[Generate Asynctask|Asynctask]]
 * [[Generate Content provider|Content provider]]
-* [[Generate schema|Schema]]
+* [[Database schema generation|Schema]]
 * [[Database migration|Database migration]]
 
 ### Relations
