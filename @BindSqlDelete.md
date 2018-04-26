@@ -1,6 +1,4 @@
-This annotation allows deleting a bean from a database. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. **This annotation can be used only on DAO's interface methods**.
-
-This annotation allows deleting a bean from a database. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. 
+This annotation allows deleting a bean from a database data model. You can use the bean as the input parameter or method parameters like bean property, but you can not use mixed case. **This annotation can be used only on DAO's interface methods**.
 
 For example, suppose we persist bean Person defined as follow:
 
