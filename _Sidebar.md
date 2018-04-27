@@ -42,6 +42,7 @@
 * [[Documentation|Documentation and generated source]]
 * [[SQL logging|SQL logging]]
 * [[Data source options|Data source options]]
+* [[Indices|Indices]]
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Generate schemas|Generate schemas]]
