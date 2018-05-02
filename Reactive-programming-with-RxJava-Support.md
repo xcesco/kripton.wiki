@@ -80,3 +80,19 @@ public PublishSubject<SQLiteEvent> subject() {
 ```
 
 That exposes a `Publish Subject`.
+
+The `data source` class will receive some methods just to support RX. Added method with RX=true:
+
+* `execute(FlowableTransaction<T>)`
+* `execute(MaybeTransaction<T>)`
+* `execute(ObservableTransaction<T>)`
+* `execute(SingleTransaction<T>)`
+* `executeBatch(FlowableBatch<T>)`
+* `executeBatch(FlowableBatch<T>, boolean)`
+* `executeBatch(MaybeBatch<T>)`
+* `executeBatch(MaybeBatch<T>, boolean)`
+* `executeBatch(ObservableBatch<T>)`
+* `executeBatch(ObservableBatch<T>, boolean)`
+* `executeBatch(SingleBatch<T>)`
+* `executeBatch(SingleBatch<T>, boolean)`
+
