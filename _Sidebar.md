@@ -44,14 +44,13 @@
 * [[Indices|Indices]]
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
-* [[Generate schemas|Generate schemas]]
+* [[Database schema generation|Generate schemas]]
 * [[Constraints|SQLite ORM Constraints]]
 * [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
 * [[Asynctask generation|Asynctask generation]]
 * [[Generate Content provider|Content provider]]
-* [[Database schema generation|Schema]]
 * [[Database migration|Database migration]]
 
 ### Relations
