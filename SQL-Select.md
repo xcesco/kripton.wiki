@@ -80,7 +80,13 @@ while(res.hasNext()) {
   res.nextPage();
 }
 ```
-If the result has no elements, an empty paginated result will be returned.
+If the result has no elements, an empty paginated result will be returned. In above example, the page size was fixed and defined by a `@BindSqlSelect#pageSize` attribute. There is another way to define `pageSize` that allows defining at runtime the page size dimension: the use of [@BindPageSize](@BindPageSize)] annotation. As a usage example, we take the previous example and we adapt it:
+
+```java
+@BindSqlSelect
+PaginatedResult<CollegeStudent> getAllStudentsPaginated(@PageSize int pageSize);
+```
+
 
 ## Select a cursor
 In some case, it may necessary to work with cursors. Kripton obviously supports this case.
