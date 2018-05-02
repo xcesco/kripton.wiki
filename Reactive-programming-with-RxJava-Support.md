@@ -1,15 +1,16 @@
-Reactive programming is one of programming trends of this moment. If you want to get more information about it just visit the following site:
+Reactive programming is one of the programming trends of this moment. If you want to get more information about it just visit the following site:
 
 * [RxJava](https://github.com/ReactiveX/RxJava)
 * [Vogella tutorial](http://www.vogella.com/tutorials/RxJava/article.html)
 
-The main scope of Rx library is simplify asynchronous tasks. In Android platform development, Rx library is a valid replacement of AsynchTask.
+The main scope of Rx library is simplifying asynchronous tasks. In Android platform development, Rx library is a valid replacement of AsynchTask.
 
 Kripton library contains suppports AsyncTask and Rx too. When you want to enable Rx supports in SQLite you have to:
 
 * add Kripton Persistence library in gradle configuration file
 * add in gradle configuration Rx library references:
-```
+
+```gradle
 dependencies {
  implementation 'io.reactivex.rxjava2:rxjava:2.1.5'
  implementation 'io.reactivex.rxjava2:rxandroid:2.0.1'
@@ -17,23 +18,23 @@ dependencies {
 ```
 * enable in data source generation with attribute `rx=true` in `@BindDataSource`.
 
-```
+```java
 @BindDataSource(daoSet = {ContactDao.class}, fileName = "contact.db", rx = true)
 public interface ContactDataSource {
 }
 ```
 
 ## And now?
-Once Rx Kripton support is enabled, when a datasource is generated, it contains:
+Once Rx Kripton support is enabled, when a data-source is generated, it contains:
 
 * A subject for each table: this feature allows to register an async listener to monitor table changes. When an insert/update/delete operation is executed on the associated table, an event was fired. This event is trapped by subject.
-* Executed methods to execute transaction or simply batch operations with Observable, Flowable, Single, Maybe.
+* Executed methods to execute the transaction or simply batch operations with Observable, Flowable, Single, Maybe.
 
 ## Examples
 Just for example. Suppose we have an application that manages Contact. So, we have to create a Contact entity, Dao Contact interface and Data Source interface.
 
 Contact.class
-```
+```java
 @BindTable
 public class Contact {
     public long id;
@@ -43,32 +44,39 @@ public class Contact {
 ```
 
 The dao interface `DaoContact.class`
-```
+```java
 public interface ContactDao {
-    @BindSqlInsert
-    void insert(Contact bean);
+  @BindSqlInsert
+  void insert(Contact bean);
 
-    @BindSqlUpdate(where="id=${bean.id}")
-    void update(Contact bean);
+  @BindSqlUpdate(where="id=${bean.id}")
+  void update(Contact bean);
 
-    @BindSqlDelete(where="id=${bean.id}")
-    void delete(Contact bean);
+  @BindSqlDelete(where="id=${bean.id}")
+  void delete(Contact bean);
 
-    @BindSqlSelect(where="id=${id}")
-    Contact selectById(long id);
+  @BindSqlSelect(where="id=${id}")
+  Contact selectById(long id);
 
-    @BindSqlSelect
-    List<Contact> selectAll();
+  @BindSqlSelect
+  List<Contact> selectAll();
 }
 ```
 
 And `ContactDataSource.class`
 
-```
+```java
 @BindDataSource(daoSet = {ContactDao.class}, fileName = "contact.db", rx = true)
 public interface ContactDataSource {
 }
 ```
 
+In each generated DAO implementation will generate a method:
 
+```java
+public PublishSubject<SQLiteEvent> subject() {
+  return subject;
+}
+```
 
+That exposes a `Publish Subject`.
