@@ -47,7 +47,7 @@
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Constraints|SQLite ORM Constraints]]
 * [[Dynamic parts|Dynamic parts]]
-* [[Query execution, transaction and batch|Query execution, transaction and batch]]
+* [[Transactional and batch operations|Transactional and batch operations]]
 * [[Generate Content provider|Content provider]]
 * [[Generate Database schema generation|Generate schemas]]
 * [[Database migration|Database migration]]
