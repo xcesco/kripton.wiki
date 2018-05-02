@@ -31,6 +31,7 @@
 
 ### Query definition
 
+* [[JQL|JQL]]
 * [[Compact and explicit mode|Compact and explicit mode]]
 * [[SQL Select|SQL Select]] 
 * [[SQL Insert|SQL Insert]]
@@ -46,7 +47,6 @@
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Database schema generation|Generate schemas]]
 * [[Constraints|SQLite ORM Constraints]]
-* [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
 * [[Generate AsyncTask|Generate AsyncTask]]
