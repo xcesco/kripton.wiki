@@ -19,3 +19,13 @@ public class Person {
   ...
 }
 ```
+
+The above data model definition will generate the following table definition:
+
+```sql
+CREATE TABLE person (id INTEGER PRIMARY KEY AUTOINCREMENT, alias_name TEXT UNIQUE, date TEXT, name TEXT, surname TEXT, birth_city TEXT, birth_day TEXT); 
+CREATE INDEX idx_person_name ON person(name); CREATE INDEX idx_person_surname ON person(surname); 
+CREATE UNIQUE INDEX idx_person_0 on person (name, surname, date desc); 
+CREATE INDEX idx_person_0 on person (birth_city, birth_day desc); 
+CREATE INDEX idx_person_1 on person (surname);
+```
