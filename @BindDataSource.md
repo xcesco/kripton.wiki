@@ -11,7 +11,7 @@ List of attributes is:
  - **fileName**: filename used to store database
  - **rx**: enable reactive programming support. It's necessary to include in project RX dependencies.
  - **log**: controls generation of the log of SQL on logcat.
- - **typeAdapters**: Global sql-type-adapters. These adapters are applied to every property that adapter supports.
+ - **typeAdapters**: Global sql-type-adapters. These adapters are applied to every property that adapter supports. See [Global-SQL-Type-adapter](Global-SQL-Type-adapter) for more information.
  - **version**: database version. The default version is 1.
 
 ### Usage
