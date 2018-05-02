@@ -49,7 +49,6 @@
 * [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
-* [[Indexes|Indexes]]
 * [[Asynctask generation|Asynctask generation]]
 * [[Generate Content provider|Content provider]]
 * [[Database schema generation|Schema]]
