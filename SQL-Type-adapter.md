@@ -39,7 +39,7 @@ public class BitmapTypeAdapter implements SqlTypeAdapter<Bitmap, byte[]> {
 }
 ```
 
-A *SQL Type Adapter* class is a `SqlTypeAdapter` interface implementation. It has two parameter type: the first is the field type (in our example is Bitmap), the second is the type that we want to use as replacement and that will be used to store data into SQLite table column. It implements three methods:
-* `toJava`: converts data retrieved from a SQLite table into a field.
-* `toData`: converts a field into data to store into a SQLite table.
-* `toString`: used if you want to use a field as query's parameter (SQLite wrapper for Android convert all SQL parameter used in where condition in its string rapresentation).
+A *SQL Type Adapter* class is a `SqlTypeAdapter` interface implementation. It has two parameter type: the first is the field type (in our example is Bitmap), the second is the type that we want to use as replacement and that will be used to store data into an SQLite table column. It implements three methods:
+* `toJava`: converts data retrieved from an SQLite table into a field.
+* `toData`: converts a field into data to store into an SQLite table.
+* `toString`: used if you want to use a field as query's parameter (SQLite wrapper for Android convert all SQL parameter used in where condition in its string representation).
