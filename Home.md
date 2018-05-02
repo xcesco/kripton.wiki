@@ -25,7 +25,7 @@ There are two platforms: the Android environment and generic Java environment. F
 
 For generic Java platform use:
 
-```
+```xml
 <!-- https://mvnrepository.com/artifact/com.abubusoft/kripton -->
 <dependency>
     <groupId>com.abubusoft</groupId>
@@ -36,7 +36,7 @@ For generic Java platform use:
 
 For Android platform (in gradle style):
 
-```
+```gradle
 annotationProcessor 'com.abubusoft:kripton-processor:4.0.0'
 implementation 'com.abubusoft:kripton-android-library:4.0.0'
 ```
