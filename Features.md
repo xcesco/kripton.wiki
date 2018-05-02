@@ -3,7 +3,7 @@ TODO
 # Goals #
 Kripton was build with the following objectives:
 
- - **Create provide a simple and coherent way to persist data** indipendently if you want to store data on file, on a SQLite database or a SharedPreferences.
+ - **Create provide a simple and coherent way to persist data** indipendently if you want to store data on file, on a SQLite database, on a SharedPreferences or data arrived by REST web service.
  - **Work at max speed**: i want to realize the (or one of the best) persistence library in terms of speed to persist on. You can see [[benchmarks|Benchmarks]] page to have more information about performance. This is obtained with the use the annotation processor.
  - **Support the highest number of possible formats**: JSON, XML, YAML, CBOR, (Java) properties, SQLite and SharedPreferences.
  - **Persist on SQLite in very easy way**: for who known SQL and don't like write to write it and boilerplate-code to support it, Kripton IS the right library.
