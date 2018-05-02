@@ -19,3 +19,6 @@ The dynamic parts can be defined with `#{DYNAMIC_WHERE}` and  `#{DYNAMIC_ORDER_B
 ```
 
 You can use [@BindSqlDynamicWhereParams](@BindSqlDynamicWhereParams) to define arguments. In this case, if you need to pass to dynamic parts some arguments, in SQL just use `?`. ***Remember that only String[] parameter can be marked as BindSqlDynamicWhereParams***.
+
+### Security info
+If you are planning to use `dynamic parts`, just remember that is not a good idea to take info from UI and pass them directly into SQL. This is to prevent [SQL injection](https://it.wikipedia.org/wiki/SQL_injection).
