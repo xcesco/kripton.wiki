@@ -49,7 +49,7 @@
 * [[JQL|JQL]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
-* [[Asynctask generation|Asynctask generation]]
+* [[Generate AsyncTask|Generate AsyncTask]]
 * [[Generate Content provider|Content provider]]
 * [[Database migration|Database migration]]
 
