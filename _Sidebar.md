@@ -48,7 +48,6 @@
 * [[Constraints|SQLite ORM Constraints]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Query execution, transaction and batch|Query execution, transaction and batch]]
-* [[Generate AsyncTask|Generate AsyncTask]]
 * [[Generate Content provider|Content provider]]
 * [[Generate Database schema generation|Generate schemas]]
 * [[Database migration|Database migration]]
@@ -59,10 +58,10 @@
   * [[One to many|One to many]]
   * [[Many to many|Many to many]]
 
-### Advanced features
+### Multithread supports
+* [[Generate AsyncTask|Generate AsyncTask]]
 * [[RX Support|Reactive programming with RxJava Support]]
 * [[Live data: welcome Architectural components|Live data]]
-* [[SQL Advanced features|SQL Advanced features]]
 * [[Samples|SQLite samples]]
 
 ## [[SharedPreferences|Persist with SharedPreferences]]
