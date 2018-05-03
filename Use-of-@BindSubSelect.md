@@ -1,1 +1,0 @@
-[@BindRelation](@BindRelation) allows specifying that marked field is external to SQL table as relation with another model entity.
