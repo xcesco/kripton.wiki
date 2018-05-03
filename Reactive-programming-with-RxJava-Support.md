@@ -96,3 +96,26 @@ The `data source` class will receive some methods just to support RX. Added meth
 * `executeBatch(SingleBatch<T>)`
 * `executeBatch(SingleBatch<T>, boolean)`
 
+An usage example:
+
+```java
+BindPhoneDataSource ds = BindPhoneDataSource.instance();
+ds.executeBatch((BindPhoneDaoFactory daoFactory, ObservableEmitter<PhoneNumber> emitter) -> {
+  Logger.info("subscribe on " + Thread.currentThread().getName());
+  PhoneDaoImpl dao = daoFactory.getPhoneDao();
+ 
+  PhoneNumber bean = new PhoneNumber();
+  bean.action = random.nextBoolean() ? ActionType.ADD_PREFIX : ActionType.DO_NOTHING;
+  bean.name = "Tonj Maner #" + random.nextInt();
+  bean.number = "040" + random.nextInt(9) + random.nextInt(9) + random.nextInt(9) + random.nextInt(9) + random.nextInt(9);
+ 
+  dao.insert(bean);
+  emitter.onNext(bean);
+ 
+  }, true)
+.subscribeOn(Schedulers.io())
+.observeOn(AndroidSchedulers.mainThread())
+.subscribe(result -> {
+  Logger.info("observe on " + Thread.currentThread().getName());
+});
+```
