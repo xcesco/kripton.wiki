@@ -54,8 +54,8 @@
 
 ### Relations
   * [[Use of @BindSubSelect and child selects|Use of @BindSubSelect and child selects]]
-  * [[One to many|One to many]]
   * [[One to one|One to one]] 
+  * [[One to many|One to many]]
   * [[Many to many|Many to many]]
 
 ### Multithread supports
