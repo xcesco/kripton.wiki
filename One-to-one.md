@@ -1,1 +1,1 @@
-Kripton try to simplify one 2 one relationship management with @BindRelation and child selects. Read [Use-of-%40BindSubSelect-and-child-selects](Use-of-%40BindSubSelect-and-child-selects) for more informations
+Kripton tries to simplify one 2 one relationship management with @BindRelation and child selects. Read [Use of BindSubSelect and child selects](Use-of-%40BindSubSelect-and-child-selects) for more informations
