@@ -24,7 +24,7 @@ We can define the REST client interface:
 
 ```java
 public interface JsonPlaceHolderService {
-  @POST(“/posts/”)
+  @POST("/posts/")
   Call<List<Post>> getAllPost();
 }
 ```
