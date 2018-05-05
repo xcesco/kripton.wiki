@@ -2,6 +2,7 @@ Given a Dao interface definition, it is possible to define a SQL SELECT operatio
 
 ```java
 // data model definition
+@BindTable
 public class CollegeStudent {
   public long id;
   public String name;
