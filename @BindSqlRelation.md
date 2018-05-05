@@ -1,4 +1,4 @@
-For default, every field defined in a class that belongs to the data model of a data source is included as the column in the associated database table. If you don't want to include a particular field into the table, just decorate the field with [@BindDisabled](@BindDisabled) or set to `false` [@BindColumn](@BindColumn)#enabled.
+For default, every field defined in a class that belongs to the data model of a data source is included as the column in the associated database table. If you don't want to include a particular field into the table, just decorate the field with [@BindDisabled](@BindDisabled) or set to `false` [@BindSqlColumn](@BindSqlColumn)#enabled.
 
 When we work with relationship, it happens that you referer from the parent entity the children entities with a collection field. An example:
 
