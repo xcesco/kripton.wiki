@@ -84,7 +84,7 @@
 
 ### Annotations for SQLite ORM
 
-* [[BindColumn|@BindColumn]]
+* [[BindSqlColumn|@BindSqlColumn]]
 * [[BindContentProvider|@BindContentProvider]]
 * [[BindContentProviderEntry|@BindContentProviderEntry]]
 * [[BindContentProviderPath|@BindContentProviderPath]]
@@ -94,7 +94,7 @@
 * [[BindDataSourceOptions|@BindDataSourceOptions]]
 * [[BindDataSourceUpdateTask|@BindDataSourceUpdateTask]]
 * [[BindIndex|@BindIndex]]
-* [[BindRelation|@BindRelation]]
+* [[BindSqlRelation|@BindSqlRelation]]
 * [[BindSqlAdapter|@BindSqlAdapter]]
 * [[BindSqlChildSelect|@BindSqlChildSelect]]
 * [[BindSqlDelete|@BindSqlDelete]]
