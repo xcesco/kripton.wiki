@@ -8,7 +8,7 @@ public class Album {
   public  long id;
   public String name;
 
-  @BindRelation(foreignKey = "albumId")
+  @BindSqlRelation(foreignKey = "albumId")
   public List<Song> songs;
 }
 ```
@@ -19,7 +19,7 @@ public class Song {
   public long id;
   public String name;
   
-  @BindColumn(parentEntity=Album.class)
+  @BindSqlColumn(parentEntity=Album.class)
   public long albumId;
 }
 ```
