@@ -7,7 +7,7 @@ When we work with relationship, it happens that you referer from the parent enti
 public class Album {
   public long id;
   
-  @BindColumn(enabled=false)
+  @BindSqlColumn(enabled=false)
   public List<Song> songs;
 }
 
@@ -15,7 +15,7 @@ public class Album {
 public class Song {
   public long id;
 
-  @BindColumn(parentEntity=Album .class, nullable=false)
+  @BindSqlColumn(parentEntity=Album .class, nullable=false)
   public long albumId;
 }
 ```
@@ -27,7 +27,7 @@ There is another way to avoid the inclusion of `songs` field in table `album`: u
 public class Album {
   public long id;
   
-  @BindRelation
+  @BindSqlRelation
   public List<Song> songs;
 }
 
@@ -35,9 +35,9 @@ public class Album {
 public class Song {
   public long id;
 
-  @BindColumn(parentEntity=Album .class, nullable=false)
+  @BindSqlColumn(parentEntity=Album .class, nullable=false)
   public long albumId;
 }
 ```
 
-**This annotation can be used on List or Set type field.** If you remove <code>BindRelation</code> it will be inserted as BLOB.
+**This annotation can be used on List or Set type field.** If you remove <code>BindSqlRelation</code> it will be inserted as BLOB.
