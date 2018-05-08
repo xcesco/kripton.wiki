@@ -80,6 +80,7 @@
 * [[BindDisabled|@BindDisabled]]
 * [[BindType|@BindType]]
 * [[BindXml|@BindXml]]
+* [[BindXmlType|@BindXmlType]]
 * [[BindTypeVariables|@BindTypeVariables]]
 
 ### Annotations for SQLite ORM
