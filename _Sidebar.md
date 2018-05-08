@@ -80,6 +80,7 @@
 * [[BindDisabled|@BindDisabled]]
 * [[BindType|@BindType]]
 * [[BindXml|@BindXml]]
+* [[BindXmlNamespace|@BindXmlNamespace]]
 * [[BindXmlType|@BindXmlType]]
 * [[BindTypeVariables|@BindTypeVariables]]
 
