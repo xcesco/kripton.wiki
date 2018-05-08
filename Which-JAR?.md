@@ -1,4 +1,4 @@
-Kripton is composed by different modules or artifacts (JARS). Every modules is a model (JAR file).
+Kripton is composed of different modules or artefacts (JARS). Every module is a model (JAR file). If you need all functionality just include `kripton-android-library`, that includes all other modules.
 
 ![deployment](https://github.com/xcesco/wikis/blob/master/kripton/modules.svg)
 
