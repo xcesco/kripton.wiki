@@ -2,7 +2,7 @@
 Kripton was built with the following objectives:
 
  - **Create provide a simple and coherent way to persist data** independently if you want to store data on file, on an SQLite database, on a SharedPreferences or data arrived by REST web service.
- - **Work at max speed**: i want to realize the (or one of the best) persistence library in terms of speed to persist on. You can see [[benchmarks|Benchmarks]] page to have more information about performance. This is obtained with the use the annotation processor.
+ - **Work at max speed**: I want to realize the (or one of the best) persistence library in terms of speed to persist on. You can see [[benchmarks|Benchmarks]] page to have more information about performance. This is obtained with the use of the annotation processor.
  - **Support the highest number of possible formats**: JSON, XML, YAML, CBOR, (Java) properties, SQLite and SharedPreferences.
  - **Persist on SQLite in very easy way**: for who known SQL and don't like write to write it and boilerplate-code to support it, Kripton IS the right library.
 
@@ -45,3 +45,8 @@ Kripton has some limitations and constraints:
  - No cyclic support: it's not possible to bind object with cyclic references.
  - In SQLite tables need to have a long primary key.
  - DAOs can extract only fields of the associated table: it's possible to define complex queries, but only associated table's field can be used as a result.
+
+### Let's take a coffe ###
+If you like my library and you want to support me on develop it:
+
+<a href='https://ko-fi.com/D1D1DB9Z' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://az743702.vo.msecnd.net/cdn/kofi4.png?v=f' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
