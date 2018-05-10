@@ -9,7 +9,7 @@ Kripton was built with the following objectives:
 # Features #
 Kritpon has some runtime-libraries (for Android platform, for Java platform)  and a Java annotation processor library. Annotation processor generates code which is based on runtime libraries: `kripton-android-library` and `kripton-library`.
 
-![](https://github.com/xcesco/wikis/blob/master/kripton/overview3.0.png)
+![](https://github.com/xcesco/wikis/blob/master/kripton/overview4.0.png)
 
 ## Supported field types ##
  - All primitive types (bool, int, long, float, etc..)
