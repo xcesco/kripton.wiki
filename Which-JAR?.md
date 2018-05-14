@@ -4,7 +4,7 @@ Kripton is composed of different modules or artefacts (JARS). Every module is a 
 
 Legend:
 
- - **kripton**: allows to persist POJO in JSON and XML persistence. If you want to use different data format, you need also to include:
+ - **kripton**: allows to persist POJO in JSON and XML persistence. This module refers to the (FasterXML Jackson Library](https://github.com/FasterXML/jackson) to work with JSON. This library size is about 500 KBytes. Keep in mind this thing if you don't need to persists in JSON and you want to reduce your APK size. If you want to use different data format, you need also to include:
    * kripton-dataformat-smile: for SMILE format
    * kripton-dataformat-yaml: for YAML format
    * kripton-dataformat-properties: for (Java) Properties format
