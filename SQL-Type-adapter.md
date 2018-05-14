@@ -1,7 +1,7 @@
 Kripton manages many field type without any particular configuration to do. If you need to persist an unsupported type, you can easily do it with the use of **SQL Type Adapter**. To use a SQL Type Adapter, it is necessary to use  [@BindSqlAdapter](@BindSqlAdapter) annotation. Kripton does not support natively **Bitmap** field. Let me show you how to support them:
 
 ```java
-@BindTable
+@BindSqlType
 public class Person {	
   public long id;
 
