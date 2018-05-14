@@ -12,7 +12,7 @@ This annotation allows specifying the name of the associated table associated wi
 ### Usage
 
 ```java
-@BindTable(
+@BindSqlType(
   name="ws_bean",
   indexes= {
     @BindIndex({"birthCity", "birthDay desc"}),
