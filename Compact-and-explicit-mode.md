@@ -2,6 +2,7 @@ To explain how it is possible to define SQL statement in Kripton, let's take an 
 
 ```java
 // data model definition
+@BindSqlType
 public class CollegeStudent {
   public long id;
   public String name;
