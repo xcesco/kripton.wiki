@@ -46,6 +46,7 @@
 * [[SQL Type adapter|SQL Type adapter]]
 * [[Global SQL Type adapter|Global SQL Type adapter]]  
 * [[Constraints|SQLite ORM Constraints]]
+* [[Live data: welcome Architectural components!!|Live data]]
 * [[Dynamic parts|Dynamic parts]]
 * [[Transactional and batch operations|Transactional and batch operations]]
 * [[Generate Content provider|Content provider]]
@@ -61,7 +62,6 @@
 ### Multithread supports
 * [[Generate AsyncTask|Generate AsyncTask]]
 * [[RX Support|Reactive programming with RxJava Support]]
-* [[Live data: welcome Architectural components|Live data]]
 * [[Samples|SQLite samples]]
 
 ## [[SharedPreferences|Persist with SharedPreferences]]
