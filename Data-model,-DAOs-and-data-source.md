@@ -23,7 +23,7 @@ public class Person{
 Just two things:
 
 * every SQLite table needs an `id` column of type Long or long. It’s a constraint that Kripton required for every table and it is a best practice for SQLite databases.
-* @BindTable is the annotation used to mark a data model that will be used in an SQLite database.
+* [@BindSqlType](@BindSqlType) is the annotation used to mark a data model that will be used in an SQLite database.
 
 The DAO interface definition is:
 
