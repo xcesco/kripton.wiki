@@ -1,10 +1,10 @@
-To gain the best performance during access to a data table, it is usually to create some index to speed up the queries. An index is a collection of columns. With Kripton it is possible to define a single column index (unique or not) on a single field directly with [@BindColumn](@BindColumn) annotation. Composed indices must be defined at class level, using [@BindTable](@BindTable) and [@BindIndex](@BindIndex) annotations. **The indices definition must be done using field names. Kripton will convert field name in the associated column name**.
+To gain the best performance during access to a data table, it is usually to create some index to speed up the queries. An index is a collection of columns. With Kripton it is possible to define a single column index (unique or not) on a single field directly with [@BindColumn](@BindColumn) annotation. Composed indices must be defined at class level, using [@BindSqlType](@BindSqlType) and [@BindIndex](@BindIndex) annotations. **The indices definition must be done using field names. Kripton will convert field name in the associated column name**.
 
 Consider the following bean definition:
 
 ```java
 @BindType
-@BindTable(indexes = { 
+@BindSqlType(indexes = { 
   @BindIndex({"birthCity", "birthDay desc"}), 
   @BindIndex({"surname"}), 
   @BindIndex(value={"name","surname", "date desc"}, unique=true )})
