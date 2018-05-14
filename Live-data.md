@@ -5,8 +5,8 @@ Kripton since version 4, can generate live data and so it can be used with the o
 ```java
 @BindDao(Person.class)
 public interface DaoPerson0 {
-  @BindSqlSelect(where="name=${name}")
-  LiveData<List<Person>> select(String name);
+  @BindSqlSelect
+  LiveData<List<Person>> selectAll();
 	
   @BindSqlInsert
   void insert(Person bean);
@@ -20,7 +20,7 @@ And its usage:
 
 ```java
 // we are in an activity#onCreate
-LiveData<List<Person>> liveData = ds.getDaoPerson0().select("Manero");
+LiveData<List<Person>> liveData = ds.getDaoPerson0().selectAll();
 liveData.observe(this, persons -> System.out.println("*********** "+persons.size()));				
 ```
 
