@@ -19,14 +19,9 @@ public interface DaoPerson0 {
 And its usage:
 
 ```java
+// we are in an activity#onCreate
 LiveData<List<Person>> liveData = ds.getDaoPerson0().select("Manero");
-liveData.observeForever(new Observer<List<Person>>() {
-			
-  @Override
-  public void onChanged(List<Person> t) {
-    System.out.println("*********** "+t.size());				
-  }
-});
+liveData.observe(this, persons -> System.out.println("*********** "+persons.size()));				
 ```
 
 Kripton, at compile time, will generate all necessary code to manage live data. Note that there is a default executor thread pool to manage async task for live data. If you want to override this behaviour, at application startup, you can setup your executor using the right `init` method.
