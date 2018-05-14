@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Introduction|Home]]
-* [[Features|Features]]
+* [[Goals & Features|Features]]
 * [[Credits|Credits]]
 * [[Benchmarks|Benchmarks]]
   * [[JSON converter|PerformanceJSON]]
