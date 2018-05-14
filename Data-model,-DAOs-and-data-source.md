@@ -10,7 +10,7 @@ Kripton needs the developer defines the data model with `@BindTable` annotated j
 We can take the previous `Person` example to see how to define an SQLite database with a person table, and a DAO interface with some methods to do CRUD operations (Create Read Update Delete). The data model is represented by Person class:
 
 ```java
-@BindTable(name="persons")
+@BindSqlType(name="persons")
 public class Person{
   public long id;
   public String name;
@@ -68,7 +68,7 @@ The need annotations to define a data source with Kripton are:
 
 * **[BindDataSource](@BindDataSource)**: defines a data-source
 * **[BindDao](@BindDao)**: define the DAO interface
-* **[BindTable](@BindTable)**: associate a class to a table
+* **[BindSqlType](@BindSqlType)**: associate a class to a table
 * **[BindInsert](@BindInsert)|[BindUpdate](@BindUpdate)|[BindSelect](@BindSelect)|[BindDelete](@BindDelete)**: defines SQL to manage tables
 
 In the application, to use generated an implementation of data-source you can use code like this:
