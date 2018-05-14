@@ -2,9 +2,9 @@ Database version migration is when you need to upgrade the database from a versi
 
 Kripton has a jar library named [kripton-sqlite-test-library](https://github.com/xcesco/kripton/tree/master/kripton-sqlite-test-library) that help a developer to test database schema version migration.
 
-In library kripton-sqlite-test-library, there are needed utilities and methods to write test needed to migrate between versions.
+In the library `kripton-sqlite-test-library`, there are needed utilities and methods to write test needed to migrate between versions.
 
-Let suppose that we have an `School` data-source for which we want to migrate from version 1 to version 2.
+Let suppose that we have a `School` data-source for which we want to migrate from version 1 to version 2.
 
 ```java
 @BindDataSource(fileName = "school", version = 2, daoSet = { DaoProfessor.class, DaoSeminar.class, DaoSeminar2Student.class, DaoStudent.class }, schema=true)
@@ -32,22 +32,22 @@ CREATE TABLE seminar (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, location 
 The unit test that you can write can be similar to:
 
 ```java
-SQLiteUpdateTestHelper.resetInstance(BindSchoolDataSource.class);
+SQLiteTestUtils.resetDataSourceInstance(BindSchoolDataSource.class);
 
 BindSchoolDataSource
   .build(DataSourceOptions.builder()
     .addUpdateTask(2, new FileInputStream("schemas/school_update_1_2.sql"))
     .build());
-SQLiteSchemaVerifierHelper.forceSchemaUpdate(BindSchoolDataSource.instance(), 2);
-SQLiteSchemaVerifierHelper.verifySchema(BindSchoolDataSource.instance(), new FileInputStream("schemas/school_schema_2.sql"));
+SQLiteTestUtils.forceDataSourceSchemaUpdate(BindSchoolDataSource.instance(), 2);
+SQLiteTestUtils.verifySchema(BindSchoolDataSource.instance(), new FileInputStream("schemas/school_schema_2.sql"));
 
 ```
 
-The class [SQLiteSchemaVerifierHelper](https://github.com/xcesco/kripton/blob/master/kripton-sqlite-test-library/src/main/java/com/abubusoft/kripton/android/sqlite/SQLiteSchemaVerifierHelper.java) contains all methods needed to test database schema migrations.
+The class [SQLiteTestUtils](https://github.com/xcesco/kripton/blob/master/kripton-sqlite-test-library/src/main/java/com/abubusoft/kripton/android/sqlite/SQLiteTestUtils.java) contains all methods needed to test database schema migrations.
 
 All code used in `*.sql` is standard SQL. No [JQL](JQL) code is allowed in there situations. 
 
-It's important to mark some useful methods of [SQLiteSchemaVerifierHelper](https://github.com/xcesco/kripton/blob/master/kripton-sqlite-test-library/src/main/java/com/abubusoft/kripton/android/sqlite/SQLiteSchemaVerifierHelper.java):
+It's important to mark some useful methods of [SQLiteTestUtils](https://github.com/xcesco/kripton/blob/master/kripton-sqlite-test-library/src/main/java/com/abubusoft/kripton/android/sqlite/SQLiteTestUtils.java):
 
 * `verifySchema`: verify that current database schema is the same that is passed as method's parameter.
 * `getAllTable`: retrieve all table presents in database
