@@ -108,7 +108,7 @@
 * [[BindSqlParam|@BindSqlParam]]
 * [[BindSqlSelect|@BindSqlSelect]]
 * [[BindSqlUpdate|@BindSqlUpdate]]
-* [[BindTable|@BindTable]]
+* [[BindSqlType|@BindSqlType]]
 
 ### Annotations for shared preferences
 
