@@ -31,7 +31,7 @@ public class Person {
 In `Person` definition were used all mode to define an index with Kripton:
 
 * on property level with `@BindColumn#columnType` attribute set to `ColumnType.INDEXED` for simple index or `columnType=ColumnType.UNIQUE` for an alternative key.
-* on class level with `@BindTable#indexes` that allows to define both simple or unique indices. This is the way to define indices that work on multiple fields. You can also use this mode to define single field indices. Each column name or expression can be followed by one of the "ASC" or "DESC" keywords to indicate sort order.
+* on the class level with `@BindSqlType#indexes` that allows defining both simple or unique indices. This is the way to define indices that work on multiple fields. You can also use this mode to define single field indices. Each column name or expression can be followed by one of the "ASC" or "DESC" keywords to indicate sort order.
 
 The `Person` definition will generate the following table definition:
 
