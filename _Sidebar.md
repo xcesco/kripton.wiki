@@ -3,6 +3,7 @@
 * [[Introduction|Home]]
 * [[Goals & Features|Features]]
 * [[Credits|Credits]]
+* [[Articles|Articles]]
 * [[Benchmarks|Benchmarks]]
   * [[JSON converter|PerformanceJSON]]
   * [[SQLite ORM|Benchmarks for SQLite ORM]]
