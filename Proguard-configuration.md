@@ -6,9 +6,19 @@ To obfuscate your code with Kripton, usually you have to modify `proguard-rules.
 # Kripton Persistence Library
 ##############################
 -keep class com.abubusoft.kripton.annotation.** { *; }
--keep @com.abubusoft.kripton.annotation.BindType class ** { *; }
--keep @com.abubusoft.kripton.annotation.BindMap class ** { *; }
--dontwarn okio.**
+-keep class com.abubusoft.kripton.android.annotation.** { *; }
+-keepclasseswithmembers @com.abubusoft.kripton.annotation.BindType class ** { *; }
+-keepclasseswithmembers @com.abubusoft.kripton.annotation.BindXml class ** { *; }
+-assumenosideeffects class com.abubusoft.kripton.android.Logger { 
+    public static void verbose(...);
+    public static void info(...);
+    public static void warn(...);
+    public static void debug(...);
+    public static void error(...);
+}
+-dontwarn com.abubusoft.kripton.androidx.livedata.KriptonXLiveData
+-dontwarn com.abubusoft.kripton.androidx.livedata.KriptonXComputableLiveData
+-dontwarn com.abubusoft.kripton.androidx.livedata.KriptonXComputableLiveData*
 ```
 
 If project uses [Retrofit](https://square.github.io/retrofit/), you need to configure proguard for Retrofit:
