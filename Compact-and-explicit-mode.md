@@ -27,7 +27,7 @@ public interface CollegeStudentDao {
   ArrayList<CollegeStudent> getAllStudents();
 
   // select student#name by id
-  @BindSqlSelect(where="select name from CollegeStudent where id=${uid}")
+  @BindSqlSelect(where="select name from CollegeStudent where id=:uid")
   Student getStudent(int uid);
 }
 ```
@@ -46,7 +46,7 @@ When you work on DAO definition, the queries are defined using the **Java Query 
   `CollegeStudent` class). 
 * In **explicit mode**: that allows defining the entire SQL statement, using class and field names.  An example:
 ```java
-  @BindSqlSelect(where="select name from CollegeStudent where id=${uid}")
+  @BindSqlSelect(where="select name from CollegeStudent where id=:uid")
   Student getStudent(int uid);
 ```
   In the above query, all JQL select are written. In this case we want to valorize only the name properties of the beans. There are only a where condition on `id` field. This kind of query is useful when it need to write complex queries. The *compact mode* and the *explict mode* are available for every kind of query (SELECT, UPDATE, DELETE, INSERT).
