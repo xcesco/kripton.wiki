@@ -2,7 +2,7 @@
 
 * [[Introduction|Home]]
 * [[Goals & Features|Features]]
-* [[Kotlin Support|Kotlin Support]]
+* [[Kotlin|Kotlin Support]]
 * [[Immutable Pojo|Immutable Pojo]]
 * [[Annotation Processor Args|Annotation Processor Args]]
 * [[Credits|Credits]]
