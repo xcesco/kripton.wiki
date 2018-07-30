@@ -24,11 +24,42 @@ Kripton was built to be **SIMPLE** and **FAST**. How it is SIMPLE will be shown 
 Performance is gained thanks to annotation processing and [Jackson library](https://github.com/FasterXML/jackson).
 
 # Supported platforms
-There are two platforms: the Android environment and generic Java environment. For each platform, there is a version of the library.
+The official supported platform is Android. You can also use Kripton on generic Java environment but only for data format and retrofit features.
 
-Setup in Gradle:
+# Configuration for gradle
+For Android platform, you can work both with Java and Kotlin languages:
+
+Setup in Gradle for Java:
+```gradle
+apply plugin: 'com.android.application'
+
+android {
+   ...
+}
+
+dependencies {
+    annotationProcessor "com.abubusoft:kripton-processor:4.0.0"
+    implementation "com.abubusoft:kripton:4.0.0"
+    ...
+}
+```
+
+Setup in Gradle for Kotlin:
 
 ```gradle
-annotationProcessor 'com.abubusoft:kripton-processor:4.0.0'
-implementation 'com.abubusoft:kripton-android-library:4.0.0'
+apply plugin: 'com.android.application'
+
+apply plugin: 'kotlin-kapt'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-android-extensions'
+
+android {
+   ...
+}
+
+dependencies {
+    kapt "com.abubusoft:kripton-processor:4.0.0"
+    implementation "com.abubusoft:kripton-android-library:4.0.0"
+    ...
+}
 ```
