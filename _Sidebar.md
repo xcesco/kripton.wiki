@@ -37,6 +37,7 @@
 
 * [[JQL|JQL]]
 * [[Compact and explicit mode|Compact and explicit mode]]
+* [[Parameters|SQL Parameters]]
 * [[SQL Select|SQL Select]] 
 * [[SQL Insert|SQL Insert]]
 * [[SQL Update|SQL Update]]
