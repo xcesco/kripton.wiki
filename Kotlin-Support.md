@@ -21,3 +21,20 @@ Since version 4.1.0, Kripton has an improved support for Kotlin language. If you
       ...
     }
 
+With this configuration, it is possible to use Kripton Annotations in Kotlin source code.
+
+    @BindDao(Article::class)
+    interface DaoArticle : DaoBase<Article> {
+
+      @BindSqlUpdate(where = "id=:id")
+      fun update(id: Long, channelId: Long, read: Boolean)
+
+      @BindSqlSelect
+      fun selectByChannel(@BindSqlDynamicWhere where: String): LiveData<List<Article>>
+
+      @BindSqlSelect(where = "channelId=:channelId")
+      fun selectByChannelUd(channelId: Long): List<Article>
+
+      @BindSqlSelect(where = "channelId=:channelId AND guid=:guid")
+      fun selectByGuid(channelId: Long, guid: String): Article
+    }
