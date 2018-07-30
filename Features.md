@@ -32,6 +32,10 @@ Supported persistence methods are:
  - data format SMILE (since 2.0.0)
  - SQLite (since 1.2.0). 
  - Shared preferences (since 1.2.0).
+
+## Supported Languages ##
+ - Java
+ - Kotlin
   
 
 ## Platforms ##
