@@ -10,10 +10,19 @@ For Kotlin Annotation Processor:
 
 For Java Annotation Processor:
 
-    apt {
-       arguments {
-           arg("kripton.debug", "true")
-       }
+    android {
+      ...
+      defaultConfig {
+        applicationId "com.abubusoft.kripton.basicsample"
+        ...
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [
+                             "kripton.debug"         : "true",
+                             "kripton.schemaLocation": "${projectDir}/schemas".toString()
+                            ]
+            }
+      }
     }
 
 The accepted arguments are:
