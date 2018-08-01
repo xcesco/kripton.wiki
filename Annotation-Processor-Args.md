@@ -1,13 +1,5 @@
 Kripton Processor Annotation accepts different options:
 
-For Kotlin Annotation Processor:
-
-    kapt {
-       arguments {
-           arg("kripton.debug", "true")
-       }
-    }
-
 For Java Annotation Processor:
 
     android {
@@ -24,6 +16,15 @@ For Java Annotation Processor:
             }
       }
     }
+
+For Kotlin Annotation Processor:
+
+    kapt {
+       arguments {
+           arg("kripton.debug", "true")
+       }
+    }
+
 
 The accepted arguments are:
 
