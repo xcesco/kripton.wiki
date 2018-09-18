@@ -7,10 +7,9 @@ Then add annotation processor and dependency
 dependencies {
     ...
     // annotation processors
-    annotationProcessor"com.abubusoft:kripton-processor:4.0.0"
-    ...
+    annotationProcessor"com.abubusoft:kripton-processor:5.0.0"
     // dependencies
-    implementation "com.abubusoft:kripton-android-library:4.0.0"
+    implementation "com.abubusoft:kripton-android-library:5.0.0"
     ...
 }
 ```
