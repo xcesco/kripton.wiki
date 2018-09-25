@@ -59,7 +59,7 @@
 * [[Database migration|Database migration]]
 
 ### Relations
-  * [[Use of @BindSubSelect and child selects|Use of @BindSubSelect and child selects]]
+  * [[Use of @BindSqlChildSelect child selects|Use of @BindSqlChildSelect child selects]]
   * [[One to one|One to one]] 
   * [[One to many|One to many]]
   * [[Many to many|Many to many]]
