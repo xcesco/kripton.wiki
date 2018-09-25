@@ -38,8 +38,8 @@ android {
 }
 
 dependencies {
-    annotationProcessor "com.abubusoft:kripton-processor:4.0.0"
-    implementation "com.abubusoft:kripton:4.0.0"
+    annotationProcessor "com.abubusoft:kripton-processor:5.0.0"
+    implementation "com.abubusoft:kripton:5.0.0"
     ...
 }
 ```
