@@ -58,8 +58,8 @@ android {
 }
 
 dependencies {
-    kapt "com.abubusoft:kripton-processor:4.0.0"
-    implementation "com.abubusoft:kripton-android-library:4.0.0"
+    kapt "com.abubusoft:kripton-processor:5.0.0"
+    implementation "com.abubusoft:kripton-android-library:5.0.0"
     ...
 }
 ```
