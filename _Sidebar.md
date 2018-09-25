@@ -114,6 +114,7 @@
 * [[BindSqlSelect|@BindSqlSelect]]
 * [[BindSqlUpdate|@BindSqlUpdate]]
 * [[BindSqlType|@BindSqlType]]
+* [[BindTransaction|@BindTransaction]]
 
 ### Annotations for shared preferences
 
