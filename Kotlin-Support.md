@@ -10,7 +10,7 @@ apply plugin: 'kotlin-android-extensions'
 ...
 
 ext {
-  kriptonVersion = "4.1.0"
+  kriptonVersion = "5.0.0"
   ...
 }
 
