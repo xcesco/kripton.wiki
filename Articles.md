@@ -7,3 +7,4 @@ In this page, I try to collect a list of post, articles and useful link that tal
 * [How to upgrade SQLite database with Kripton Persistence Library](https://medium.com/@xcesco/how-to-upgrade-sqlite-database-with-kripton-persistence-library-293098a29d92)
 * [Kripton Library vs. Shared Preferences](https://medium.com/@xcesco/kripton-library-vs-shared-preferences-4365ffbf005a)
 * All articles on Kripton on [abubusoft.com](http://www.abubusoft.com/wp/en/)
+* [Kripton Persistence Library versus Version 5](https://medium.com/@xcesco/kripton-persistence-library-versus-version-5-f3a62f1f3793)
