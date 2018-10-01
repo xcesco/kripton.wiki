@@ -21,6 +21,7 @@
 * [[Tutorial|Tutorial]]
 * [[Usage|Usage]]
 * [[Dependencies and inspirations|Dependencies and inspirations]]
+* [[Stackoverflow|Stackoverflow]]
 
 ## [[Supported data format|Data format]]
 * [[JSON|Persist in JSON format]]
