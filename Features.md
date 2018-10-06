@@ -41,7 +41,7 @@ Supported persistence methods are:
 ## Platforms ##
 Supported platforms:
  - Android 4.x+ (since 1.0.0)
- - Generic Java 1.7+ platform (since 1.0.0)
+ - Generic Java 8 platform (since 5.0.0)
 
 ### Limits ###
 Kripton has some limitations and constraints:
