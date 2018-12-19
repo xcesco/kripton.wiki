@@ -16,6 +16,7 @@
     * [[Android 4.4.4|Mi pad (Android 4.4.4)]]
 * [[Setup|IDE configuration]]
   * [[Android Studio|Android Studio configuration]]
+  * [[Annotation Processor Options|Annotation Processor Options]]
   * [[Proguard|Proguard configuration]]
   * [[Maven|Maven configuration]]
 * [[Tutorial|Tutorial]]
