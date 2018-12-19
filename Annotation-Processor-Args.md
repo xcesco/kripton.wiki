@@ -10,6 +10,7 @@ For Java Annotation Processor:
         javaCompileOptions {
             annotationProcessorOptions {
                 arguments = [
+                             "kripton.androidx"      : "true"
                              "kripton.debug"         : "true",
                              "kripton.schemaLocation": "${projectDir}/schemas".toString()
                             ]
