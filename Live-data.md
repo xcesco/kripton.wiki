@@ -2,6 +2,8 @@ About Architecture Components, Live Data and View Model you will find tons of do
 
 Kripton since version 4, can generate live data and so it can be used with the other architectural components. If you want to generate a live data from a DAO simple define a method returning `LiveData` type.
 
+An important thing: Kripton supports both Live Data pre-JetPack and Live Data included in Jet Pack suite. To configure Kripton to work with them see [Annotation Processor Options](Annotation Processor Args)
+
 ```java
 @BindDao(Person.class)
 public interface DaoPerson0 {
