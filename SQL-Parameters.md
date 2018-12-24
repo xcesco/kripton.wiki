@@ -13,6 +13,6 @@ Student getStudentById(int uid);
 
 
 
-As you can notice, the method has a parameter named `uid`. This parameter is referred in the query by `:uid` placeholder. This can be done with all kind of query.
+As you can notice, methods have a parameter named `uid`. This parameter is referred into the query by `:uid` placeholder. This can be done with all kind of query.
 
 You can also use the format `${uid}` or `:{uid}`.
