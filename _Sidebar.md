@@ -123,7 +123,7 @@
 * [[BindSqlSelect|@BindSqlSelect]]
 * [[BindSqlUpdate|@BindSqlUpdate]]
 * [[BindSqlType|@BindSqlType]]
-* [[BindTransaction|@BindTransaction]]
+* [[BindSqlTransaction|@BindSqlTransaction]]
 
 ### Annotations for shared preferences
 
