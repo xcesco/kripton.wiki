@@ -3,10 +3,12 @@ It's the annotation used in a DataSource interface to define static methods that
 ```java
 @BindDataSource(fileName="app.db", version=1, daoSet={DaoPerson.class})
 public interface AppDataSource {
+
   @BindSqlTransaction
   static void execute(DaoPerson daoPerson, String name) {
    daoPerson.insert(new Person(-1, name, "Surname"));		
   }
+
 }
 ```
 
