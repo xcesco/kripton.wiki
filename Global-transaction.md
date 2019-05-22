@@ -1,0 +1,1 @@
+See [@BindSqlTransaction](@BindSqlTransaction) documentation.
