@@ -29,4 +29,50 @@ data class Article(
   val read: Boolean)
 ```
 
+And a Java example:
+
+```java
+@BindType
+public class Person {
+
+  @BindSqlColumn("birth")
+  @BindAdapter(adapter = DateAdapter.class)
+  private Date birthDate;
+ 
+  private long id;
+
+  private String name;
+
+  private String surname;
+
+  /**
+   * Constructor
+   */
+  public Person(long id, String name, String surname, Date birthDate) {
+    super();
+    this.id = id;
+    this.name = name;
+    this.surname = surname;
+    this.birthDate = birthDate;
+  }
+
+  public Date getBirthDate() {
+    return birthDate;
+  }
+
+  public long getId() {
+    return id;
+  }
+
+  public String getName() {
+    return name;
+  }
+
+  public String getSurname() {
+    return surname;
+  }
+
+}
+```
+
 You can use an immutable object in ORM and data format conversion. The mutable object (the typical POJO) can be used everywhere.
