@@ -26,3 +26,5 @@ As example of an immutable object writter in Kotlin, we can write:
         val thumbnail: Thumbnail?,
 
         val read: Boolean)
+
+You can use an immutable object in ORM and data format conversion. The mutable object (the typical POJO) can be used everywhere.
