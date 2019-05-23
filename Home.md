@@ -15,7 +15,7 @@
 * as typed Shared Preference
 * as an add-on for [Retrofit library](http://square.github.io/retrofit/) to create REST service client.
 
-For Android platform, all kind of persistence mechanism is supported. For generic Java platform, only data format converter and the Retrofit add-on is available.
+For the Android platform, all kind of persistence mechanism is supported. For generic Java platform, only data format converter and the Retrofit add-on is available.
 
 Kripton uses the power of annotation processors that allows creating java classes persistence code simply with annotations. There are many other libraries that do this, but Kripton allows to persists java object in different ways with a uniform and coherent set of annotation and mechanism.
 
@@ -27,7 +27,7 @@ Performance is gained thanks to annotation processing and [Jackson library](http
 The official supported platform is Android. You can also use Kripton on generic Java environment but only for data format and retrofit features.
 
 # Configuration for gradle
-For Android platform, you can work both with Java and Kotlin languages:
+For the Android platform, you can work both with Java and Kotlin languages:
 
 Setup in Gradle for Java:
 ```gradle
