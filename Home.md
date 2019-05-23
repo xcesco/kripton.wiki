@@ -26,6 +26,9 @@ Performance is gained thanks to annotation processing and [Jackson library](http
 # Supported platforms
 The official supported platform is Android. You can also use Kripton on generic Java environment but only for data format and retrofit features.
 
+# Supported languages
+**Kripton is written in Java. It can also be used with Kotlin.**
+
 # Configuration for gradle
 For the Android platform, you can work both with Java and Kotlin languages:
 
