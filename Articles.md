@@ -6,5 +6,5 @@ In this page, I try to collect a list of post, articles and useful link that tal
 * [Kripton meets Room: a Persistence Content Provider comparison](https://medium.com/@xcesco/kripton-meets-room-a-persistence-content-provider-comparison-3fbc246e144c)
 * [How to upgrade SQLite database with Kripton Persistence Library](https://medium.com/@xcesco/how-to-upgrade-sqlite-database-with-kripton-persistence-library-293098a29d92)
 * [Kripton Library vs. Shared Preferences](https://medium.com/@xcesco/kripton-library-vs-shared-preferences-4365ffbf005a)
-* All articles on Kripton on [abubusoft.com](http://www.abubusoft.com/wp/en/)
+* All articles on Kripton on [abubusoft.com](https://www.abubusoft.com/wp/)
 * [Kripton Persistence Library versus Version 5](https://medium.com/@xcesco/kripton-persistence-library-versus-version-5-f3a62f1f3793)
