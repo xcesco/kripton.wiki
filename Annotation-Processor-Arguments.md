@@ -76,7 +76,7 @@ Just an example:
   cursorFactory = PersonCursorFactory.class,
   databaseLifecycleHandler = PersonLifecycleHandler.class, 
   updateTasks = {
-	  @BindDataSourceUpdateTask(version = 2, task = PersonUpdateTask.class) 
+    @BindDataSourceUpdateTask(version = 2, task = PersonUpdateTask.class) 
   })
 @BindDataSource(daoSet = { DaoPerson.class }, fileName = "app.db" , log=true)
 public interface AppWithConfigDataSource {
