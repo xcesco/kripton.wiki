@@ -2,12 +2,12 @@ Kripton Processor Annotation accepts different options:
 
 For Java Annotation Processor:
 
-```
+```gradle
 android {
-  ...
+  
   defaultConfig {
     applicationId "com.abubusoft.kripton.basicsample"
-    ...
+    
     javaCompileOptions {
       annotationProcessorOptions {
         arguments = [
@@ -23,7 +23,7 @@ android {
 
 For Kotlin Annotation Processor:
 
-```
+```gradle
 kapt {
    arguments {
      arg("kripton.androidx", "true"),
@@ -70,7 +70,7 @@ This `arguments`, if it set as `false`, avoid that annotation processor generate
 
 Just an example:
 
-```
+```java
 @BindDataSourceOptions(logEnabled = true, 
 	populator = PersonPopulator.class, 
 	cursorFactory = PersonCursorFactory.class, 
@@ -84,7 +84,7 @@ public interface AppWithConfigDataSource {
 ```
 With this configuration, Kritpon for default will generate log statements as usual. If you want to disable log code generation just configure the annotation processor with:
 
-```
+```gradle
 javaCompileOptions {
   annotationProcessorOptions {
     arguments = [
