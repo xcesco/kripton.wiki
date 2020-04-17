@@ -11,16 +11,16 @@ public interface LoanDao {
   @BindSqlSelect
   LiveData<List<Loan>> findAllLoans();
 
-  @BindSqlSelect(jql = "SELECT Loan.id, Book.title as bookTitle, User.name as userName, Loan.startTime,"+
-     " Loan.endTime From Loan " + 
+  @BindSqlSelect(jql = "SELECT Loan.id, Book.title as bookTitle, User.name as userName, Loan.startTime, "+
+     "Loan.endTime From Loan " + 
      "INNER JOIN Book ON Loan.bookId = Book.id "+
      "INNER JOIN User ON Loan.userId = User.id ")
   List<LoanWithUserAndBook> findAllWithUserAndBook();
 
   @BindSqlSelect(jql = "SELECT "+
       "Loan.id, Book.title as bookTitle, User.name as userName, Loan.startTime, Loan.endTime " + 
-      "FROM Book " + "INNER JOIN Loan ON Loan.bookId = Book.id " +
-      "INNER JOIN User on User.id = Loan.userId " + "WHERE User.name LIKE :userName " +
+      "FROM Book INNER JOIN Loan ON Loan.bookId = Book.id " +
+      "INNER JOIN User on User.id = Loan.userId WHERE User.name LIKE :userName " +
       "AND Loan.endTime > :after ")
   LiveData<List<LoanWithUserAndBook>> findLoansByNameAfter(String userName, Date after);
 
