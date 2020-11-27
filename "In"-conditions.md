@@ -4,7 +4,7 @@ In some case, you need to create a `where condition` where a field has to be in 
 SELECT id, name FROM city WHERE id in (:{dummy})
 ```
 
-Kripton supports this situation: you can use a list of String or long values as query's parameter. Kripton will do the magic for us. An example
+Kripton supports this situation: you can use a list of `String` or `long` values as query's parameter. Kripton will do the magic for us. An example
 
 ```java
 @BindDao(City.class)
