@@ -81,6 +81,7 @@
 ## [[SharedPreferences|Persist with SharedPreferences]]
 
 ## [[REST web service (with Retrofit)|Persist on the network (with Retrofit)]]
+* [[Manage charset problems|Manage charset problems]]
 
 ## Modularization
 * [[Which JAR?|Which JAR?]]
