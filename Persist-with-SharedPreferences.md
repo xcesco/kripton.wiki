@@ -39,7 +39,7 @@ The Kripton Annotation Processor will generate for us `BindSecurityPreferences` 
 ```java
 final User bean=new User();
 ...
-BindSecurityPreferences security=BindSecurityPreferences.instance();
+BindSecurityPreferences security=BindSecurityPreferences.getInstance();
 security.edit().putUser(bean).commit();	
 ```
 
@@ -188,7 +188,7 @@ public class BindSecuritySharedPreferences extends AbstractSharedPreference {
   /**
    * get instance of shared preferences
    */
-  public static synchronized BindSecuritySharedPreferences instance() {
+  public static synchronized BindSecuritySharedPreferences getInstance() {
     if (instance==null) {
       instance=new BindSecuritySharedPreferences();
     }
