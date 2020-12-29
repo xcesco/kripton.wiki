@@ -41,8 +41,8 @@ android {
 }
 
 dependencies {
-    annotationProcessor "com.abubusoft:kripton-processor:6.0.0"
-    implementation "com.abubusoft:kripton:6.0.0"
+    annotationProcessor "com.abubusoft:kripton-processor:7.0.0"
+    implementation "com.abubusoft:kripton:7.0.0"
     ...
 }
 ```
@@ -61,8 +61,8 @@ android {
 }
 
 dependencies {
-    kapt "com.abubusoft:kripton-processor:6.0.0"
-    implementation "com.abubusoft:kripton-android-library:6.0.0"
+    kapt "com.abubusoft:kripton-processor:7.0.0"
+    implementation "com.abubusoft:kripton-android-library:7.0.0"
     ...
 }
 ```
