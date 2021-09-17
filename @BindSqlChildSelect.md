@@ -1,4 +1,4 @@
-DAOs work with associated entities, so usually it can be used to insert/update/select/delete a specific type of bean. Suppose you have a data source which data model is composed by two entities: album and song. There is a one-2-many relation between them.
+DAOs work with associated entities, so usually it can be used to insert/update/select/delete a specific type of bean. Suppose you have a data source which data model is composed by two entities: `album` and `song`. There is a one-2-many relation between them.
 
 ```java
 @BindTable
