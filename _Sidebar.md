@@ -34,6 +34,7 @@
 ## [[SQLite ORM|Persist on SQLite]] 
 * [[Data model, DAOs and data source|Data model, DAOs and data source]]
 * [[Data source options|Data source options]]
+* [[Use SQLCipher|Use SQLCipher]]
 
 ### Query definition
 
