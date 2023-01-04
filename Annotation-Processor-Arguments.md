@@ -14,7 +14,7 @@ android {
           "kripton.debug"         : "true",
           "kripton.log"           : "true",
           "kripton.schemaLocation": "${projectDir}/schemas".toString(),
-          "kripton.schemaGenerateDate": "true"
+          "kripton.schemaIncludeDate": "true"
         ]
     }
   }
@@ -29,7 +29,7 @@ kapt {
      arg("kripton.debug", "true"),
      arg("kripton.logger", "true"),
      arg("kripton.schemaLocation","${projectDir}/schemas".toString()),
-     arg("kripton.schemaGenerateDate": "true")
+     arg("kripton.schemaIncludeDate": "true")
    }
 }
 ```
@@ -61,7 +61,7 @@ It allows specifying in which folder are generated DataSource schemas. If not de
 The default value is `"${projectDir}/schemas".toString()`.
 
 
-## kripton.schemaGenerateDate = "true"/"false" (@since 8.2.0-rc.4)
+## kripton.schemaIncludeDate = "true"/"false"
 This argument is `true`, allow to include in the generated schema file the date of generation. If `false`, no date is inserted in file.
 
 ```
@@ -77,7 +77,7 @@ CREATE TABLE user (id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, name TEXT)
 
 ```
 
-The default value is `true`.
+The default value is `true`. Since version 8.2.0-rc.4.
 
 
 ## kripton.log = "true"/"false" (default true)
@@ -112,6 +112,6 @@ javaCompileOptions {
 
 It's particularly useful when you want to generate a release apk and you need to control logs generation in a centralized way.
 
-Since Version 6.0.0
+Since version 6.0.0
 
 The default value is `true`.
