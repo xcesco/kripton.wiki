@@ -61,7 +61,7 @@ It allows specifying in which folder are generated DataSource schemas. If not de
 The default value is `"${projectDir}/schemas".toString()`.
 
 
-## kripton.schemaGenerateDate = "true"/"false"
+## kripton.schemaGenerateDate = "true"/"false" (@since 8.2.0-rc.4)
 This argument is `true`, allow to include in the generated schema file the date of generation. If `false`, no date is inserted in file.
 
 ```
