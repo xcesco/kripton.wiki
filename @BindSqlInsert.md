@@ -3,10 +3,10 @@ Allow inserting a bean into the database. You can use bean as the unique method 
 ### Attributes
 
  - **conflictAlgorithm**: specifies the conflict algorithm to apply during the insert operation. See <a href="https://www.sqlite.org/lang_conflict.html">here</a> for more information.
- - **excludedFields**: properties to exclude into INSERT command. **To use only if the method has only one parameter and its type is the same of supported bean**.
+ - **excludedFields**: properties to exclude into `INSERT` command. **To use only if the method has only one parameter and its type is the same of supported bean**.
  - **fields**: allows to specify which fields method need to take from bean used as input parameter. 
- - **value**: bean properties to include into INSERT command. **To use only if method has only one parameter and its type is the same of supported bean**.
- - **includePrimaryKey**: Allow to include primary key into INSERT command. **To use only if the method has only one parameter and its type is the same of supported bean**.
+ - **value**: bean properties to include into `INSERT` command. **To use only if method has only one parameter and its type is the same of supported bean**.
+ - **includePrimaryKey**: Allow to include primary key into `INSERT` command. **To use only if the method has only one parameter and its type is the same of supported bean**.
  - **jql**: allows specifying the entire query with [JQL](JQL).
 
 ### Usage
